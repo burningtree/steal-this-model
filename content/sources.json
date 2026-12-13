@@ -490,5 +490,29 @@
       "source": "Wikipedie · o knize Ivana Illiche z roku 1973",
       "note": "Prvnímu druhu říkal Illich konviviální nástroje. Chtěl také, aby moc nástrojů měla meze, a k tomuhle by možná byl nedůvěřivý."
     }
+  },
+  "publicenemy": {
+    "url": "https://www.alternet.org/2004/06/how_copyright_law_changed_hip_hop/",
+    "title": "How Copyright Law Changed Hip Hop",
+    "en": {
+      "source": "Kembrew McLeod · Stay Free!, AlterNet · 2004",
+      "note": "Interviews with Chuck D and Hank Shocklee of Public Enemy. The album is It Takes a Nation of Millions to Hold Us Back."
+    },
+    "cs": {
+      "source": "Kembrew McLeod · Stay Free!, AlterNet · 2004",
+      "note": "Rozhovory s Chuckem D a Hankem Shockleem z Public Enemy. To album se jmenuje It Takes a Nation of Millions to Hold Us Back."
+    }
+  },
+  "bizmarkie": {
+    "url": "https://en.wikipedia.org/wiki/Grand_Upright_Music,_Ltd._v._Warner_Bros._Records_Inc.",
+    "title": "Grand Upright Music v. Warner Bros. Records",
+    "en": {
+      "source": "Wikipedia · ruling of 17 December 1991",
+      "note": "The sample came from Gilbert O’Sullivan’s Alone Again (Naturally). No criminal charges followed. Biz Markie called his next album All Samples Cleared!"
+    },
+    "cs": {
+      "source": "Wikipedie · rozsudek ze 17. prosince 1991",
+      "note": "Sampl pocházel z písně Gilberta O’Sullivana Alone Again (Naturally). K trestnímu stíhání nedošlo. Své další album Biz Markie nazval All Samples Cleared!"
+    }
   }
 }

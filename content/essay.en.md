@@ -28,8 +28,6 @@ We have rules about who owns a guitar because there’s only one of it. If you t
 
 Copies have a better record than originals. Most of the great Greek bronzes were lost long ago, many of them melted down for the metal. We know what they looked like because the Romans made copies in marble, thousands of them, for gardens and bathhouses.[^roman] A good deal of any hall of Greek sculpture was made by people who’d be sued today.
 
-The opposite case is *Nosferatu*. In 1922 a small German studio filmed *Dracula* without asking Bram Stoker’s widow. She went to court, and in 1925 a judge ordered every print and negative to be destroyed. By then copies had travelled abroad, beyond the reach of the order, and one of the great films of the century survives because some people didn’t do as they were told.[^nosferatu]
-
 Artists hardly need telling. When Vivaldi’s concertos reached Weimar, the young Johann Sebastian Bach took them apart and rebuilt them for the organ.[^bach] The Walt Disney studio built its fortune on *Snow White*, *Cinderella* and *Pinocchio*, stories it found lying open, and later joined the push to make sure that nothing of its own would be left open for another twenty years.[^disney] Everyone who makes things starts inside someone else’s. The argument has only ever been about who gets to shut the door behind them.
 
 > Nobody can own a song. You can only own other people’s permission to sing it.
@@ -48,9 +46,21 @@ In 1939 Solomon Linda walked into a studio in Johannesburg and improvised a melo
 
 His story is usually told as a failure of copyright. It worked as designed. Copyright turns a song into something that can be sold, and the person selling usually needs the money by Friday, while the person buying can wait thirty years. A right that can be taken from you with ten shillings and a pen isn’t protecting you. It’s the handle by which you’re picked up.
 
-Today anyone can make a record in a bedroom, a film on a telephone or a book at a kitchen table and send it round the world before supper. The work the company did is gone, and the gate is still there. It doesn’t even keep things safe. In 2005 a study for the Library of Congress looked at American recordings made before 1965 and found that their owners had put only 14 per cent of them back on sale.[^reissues] The rest were locked up by people who had no use for them.
+Today anyone can make a record in a bedroom, a film on a telephone or a book at a kitchen table and send it round the world before supper. The work the company did is gone, and the gate is still there.
 
 We’re told that this is what it costs to look after musicians. In 2025 music from the three major labels, together with the independents that bargain jointly through an agency called Merlin, made up 72 per cent of listening on Spotify.[^share] But a study of more than five thousand American musicians, published in 2013, found that, taken together, 78 per cent of what they earned had little or nothing to do with copyright. Only in the highest income bracket did copyright bring in most of the money.[^income] The artist standing in front of the gate isn’t the one it was built for.
+
+## What it does to culture
+
+It wasn’t built for the rest of us either, and what it does to us is worse. A culture isn’t a warehouse of finished things. It’s a habit of taking what you were given, changing it and passing it on, and it dies when the habit does. A work stays alive because somebody copies it. The right to forbid the copying is also the right to let it die.
+
+Sometimes the law kills on purpose. In 1922 a small German studio filmed *Dracula* as *Nosferatu*, without asking Bram Stoker’s widow. She went to court, and in 1925 a judge ordered every print and negative to be destroyed. By then copies had travelled abroad, beyond the reach of the order, and one of the great films of the century survives because some people didn’t do as they were told.[^nosferatu]
+
+More often it only has to wait. In 2005 a study for the Library of Congress looked at American recordings made before 1965 and found that their owners had put only 14 per cent of them back on sale.[^reissues] Most of the others belonged to people who had no use for them and could still take you to court if you did. Meanwhile the discs went on getting older.
+
+And sometimes it gets there before the work does. In 1988 Public Enemy built an album out of hundreds of scraps of other people’s records, packed so tightly that most of them couldn’t be recognised. By 1991, Chuck D said later, they’d had to change their whole style, because it cost too much to defend themselves against a claim.[^publicenemy] That December a judge in New York ruled against another rapper, Biz Markie, over a single sample. He opened with “Thou shalt not steal” and passed the matter to the public prosecutor.[^bizmarkie] You can still play the album from 1988. You can’t play the ones that nobody dared to make after it, and there’s no list of them anywhere.
+
+The deepest damage is the quietest. A child who hears a song and sings it back wrong is doing what every composer has ever done. We teach that child to ask first. After a few generations of asking, people stop thinking of culture as something they make and start thinking of it as something they’re sold.
 
 ## The best case against us
 

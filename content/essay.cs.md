@@ -28,8 +28,6 @@ Pravidla o tom, komu patří kytara, máme proto, že je jen jedna. Když mi ji 
 
 Kopie mívají lepší osud než originály. Většina velkých řeckých bronzů se dávno ztratila a mnohé z nich skončily v tavicí peci. Jak vypadaly, víme díky tomu, že si je Římané kopírovali do mramoru, po tisících, do zahrad a do lázní.[^roman] Dobrou část každého sálu řeckého sochařství udělali lidé, které by dnes někdo zažaloval.
 
-Opačný případ je *Upír Nosferatu*. V roce 1922 natočilo malé německé studio *Drákulu* a nezeptalo se vdovy po Bramu Stokerovi. Šla k soudu a ten v roce 1925 nařídil zničit všechny kopie i negativy. Film už ale mezitím doputoval do ciziny, kam rozsudek nesahal, a jedno z velkých děl století přežilo jen proto, že někteří lidé neudělali, co se jim řeklo.[^nosferatu]
-
 Umělcům to nikdo vykládat nemusí. Když do Výmaru dorazily Vivaldiho koncerty, mladý Johann Sebastian Bach je rozebral a znovu složil pro varhany.[^bach] Studio Walta Disneyho zbohatlo na *Sněhurce*, *Popelce* a *Pinocchiovi*, na příbězích, které našlo volně ležet, a později se přidalo k těm, kdo prosadili, aby z jeho vlastních dalších dvacet let nezůstalo volně ležet nic.[^disney] Každý, kdo něco tvoří, začíná uvnitř cizího díla. Spor se vždycky vedl jen o to, kdo za sebou smí zavřít dveře.
 
 > Písničku nikdo vlastnit nemůže. Vlastnit se dá jen svolení, že ji ostatní smějí zpívat.
@@ -48,9 +46,21 @@ V roce 1939 přišel Solomon Linda do studia v Johannesburgu a nad sborem, kter�
 
 Jeho příběh se obvykle vypráví jako selhání autorského práva. Jenže ono fungovalo, jak mělo. Autorské právo mění píseň v něco, co se dá prodat, a ten, kdo prodává, obvykle potřebuje peníze do pátku, zatímco ten, kdo kupuje, může třicet let čekat. Právo, o které vás připraví deset šilinků a pero, vás nechrání. Je to držadlo, za které vás někdo zvedne.
 
-Dnes může kdokoli natočit desku v ložnici, film na telefon nebo napsat knihu u kuchyňského stolu a do večeře ji poslat do celého světa. Práce, kterou dělala společnost, zmizela, ale brána stojí dál. Ani neuchovává, co je za ní. V roce 2005 prošla studie pro Knihovnu Kongresu americké nahrávky z doby před rokem 1965 a zjistila, že jejich majitelé z nich vrátili do prodeje jen 14 procent.[^reissues] Zbytek drželi pod zámkem lidé, kteří pro něj neměli využití.
+Dnes může kdokoli natočit desku v ložnici, film na telefon nebo napsat knihu u kuchyňského stolu a do večeře ji poslat do celého světa. Práce, kterou dělala společnost, zmizela, ale brána stojí dál.
 
 Říkají nám, že tolik prostě stojí postarat se o muzikanty. V roce 2025 tvořila hudba tří největších vydavatelství a nezávislých firem, které společně vyjednávají přes agenturu Merlin, 72 procent poslechu na Spotify.[^share] Jenže studie z roku 2013, která se ptala více než pěti tisíc amerických hudebníků, zjistila, že z toho, co si dohromady vydělali, mělo 78 procent s autorským právem společného málo, nebo vůbec nic. Většinu peněz přinášelo jen těm s nejvyššími příjmy.[^income] Umělec, který před bránou stojí, není ten, pro kterého ji postavili.
+
+## Co to dělá s kulturou
+
+Nepostavili ji ani pro nás ostatní a nám škodí ještě víc. Kultura není sklad hotových věcí. Je to zvyk vzít, co jsme dostali, změnit to a předat dál, a když zmizí ten zvyk, zemře i ona. Dílo žije díky tomu, že ho někdo kopíruje. Kdo má právo kopírování zakázat, má i právo nechat ho umřít.
+
+Někdy zákon zabíjí schválně. V roce 1922 natočilo malé německé studio *Drákulu* jako *Upíra Nosferatu* a nezeptalo se vdovy po Bramu Stokerovi. Šla k soudu a ten v roce 1925 nařídil zničit všechny kopie i negativy. Film už ale mezitím doputoval do ciziny, kam rozsudek nesahal, a jedno z velkých děl století přežilo jen proto, že někteří lidé neudělali, co se jim řeklo.[^nosferatu]
+
+Častěji mu stačí čekat. V roce 2005 prošla studie pro Knihovnu Kongresu americké nahrávky z doby před rokem 1965 a zjistila, že jejich majitelé z nich vrátili do prodeje jen 14 procent.[^reissues] Většina ostatních patřila lidem, kteří pro ně neměli využití, ale kdyby je využil někdo jiný, mohli ho hnát k soudu. A desky mezitím stárly.
+
+A někdy zákon přijde dřív než dílo samo. V roce 1988 postavili Public Enemy album ze stovek útržků cizích desek, naskládaných tak hustě, že většinu z nich nešlo poznat. Do roku 1991 museli podle Chucka D změnit celý svůj styl, protože bránit se žalobě bylo příliš drahé.[^publicenemy] V prosinci téhož roku rozhodl newyorský soudce proti jinému rapperovi, Bizu Markiemu, kvůli jedinému samplu. Začal slovy „Nepokradeš“ a věc předal státnímu zástupci.[^bizmarkie] Album z roku 1988 si pustíte dodnes. Ta, která se po něm už nikdo neodvážil natočit, si nepustíte a jejich seznam nikde není.
+
+Největší škoda je nejtišší. Dítě, které slyší písničku a zazpívá ji po svém a špatně, dělá totéž, co kdy dělal každý skladatel. My ho učíme, že se má nejdřív zeptat. A když se lidé ptají několik generací, přestanou kulturu brát jako něco, co tvoří, a začnou ji brát jako něco, co se jim prodává.
 
 ## Nejlepší argument proti nám
 
