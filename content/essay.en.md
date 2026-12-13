@@ -2,7 +2,7 @@ In January 1575 Elizabeth I gave two of her favourite composers a present that c
 
 Nobody had stolen anything from them. The blank page contained no work of theirs to protect. The Queen had simply looked at a new machine, the printing press, and at all the things her subjects might do with it, and handed one corner of the future to people she liked.
 
-Everything we now call intellectual property is descended from paperwork of this kind. We’ve been taught to think of it as the natural reward for making things. It began as a permit to use a machine, and underneath it has never been anything else. Each time a new machine has let people copy, somebody has asked for a gate to be put in front of it. This essay follows the gate from the printing press to the machine that has just arrived, which can learn every picture, book and song we have. The people who hold the keys want to do with it what Elizabeth did with the paper. We have no reason to let them, and no need to ask anyone for a kinder set of keys.
+Everything we now call intellectual property is descended from paperwork of this kind. We’ve been taught to think of it as the natural reward for making things. It began as a permit to use a machine, and underneath it has never been anything else. Each time a new machine has let people copy, somebody has asked for a gate to be put in front of it. This essay follows the gate from the printing press to the machine that has just arrived, which can learn every picture, book and song we have. The people who hold the keys want to do with it what Elizabeth did with the paper. Either it will be held in common, by everyone, or we’ll spend our lives renting our own culture back from the companies that own the machine. We have no reason to let them, and no need to ask anyone for a kinder set of keys.
 
 ## A favour from the Queen
 
@@ -105,6 +105,12 @@ The looking has begun. Anna’s Archive, a group that copies libraries so that t
 Aaron Swartz downloaded several million academic articles through the network at MIT. The library he took them from settled with him and didn’t want him charged. Federal prosecutors went ahead. He was twenty-six when he died, in January 2013, before the trial.[^jstor]
 
 That’s where the middle leads. In 1902 somebody at least had to come to the door.
+
+So there are two ways this can end, and it’s better to say them plainly. In one, the machine that has learnt everything we ever made is a commons. Anyone can run it, change it and pass it on, and nobody can take it back. In the other it belongs to a handful of companies, and we live in it as their tenants. We pay by the month to sing, to draw and, before long, to write a letter. They decide what may be made, who may make it and whether it can leave the building. They can raise the rent, change the rules or lock the door. The people who used Udio had forty-eight hours to pack.
+
+Nobody will have to force us. It’ll be convenient, it’ll be cheap at first, and one day there’ll be nothing left to make things with that doesn’t have a landlord. Everything human beings have ever sung, painted and written will have gone into that machine, and we’ll need the owner’s leave to touch it. People who can work only with somebody else’s tools, on somebody else’s terms, have never been called free.
+
+> Either it belongs to everyone, or we belong to whoever owns it.
 
 ## A name is something else
 

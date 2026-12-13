@@ -2,7 +2,7 @@ V lednu 1575 dala Alžběta I. dvěma ze svých oblíbených skladatelů dárek,
 
 Nikdo jim přitom nic neukradl. Na prázdném listu nebyl ani kousek jejich práce, který by bylo třeba chránit. Královna se prostě podívala na nový stroj, tiskařský lis, představila si všechno, co by s ním její poddaní mohli dělat, a jeden cíp budoucnosti rozdala lidem, které měla ráda.
 
-Všechno, čemu dnes říkáme duševní vlastnictví, pochází z listin tohoto druhu. Naučili jsme se je brát jako přirozenou odměnu za tvorbu. Začalo to jako povolenka k používání stroje a v jádru to nikdy nic jiného nebylo. Pokaždé když nějaký nový stroj umožnil lidem kopírovat, někdo požádal, aby se před něj postavila brána. Tenhle text jde po stopách té brány od tiskařského lisu až ke stroji, který se právě objevil a dokáže se naučit každý obraz, knihu i písničku, které máme. Lidé, kteří od nich drží klíče, s ním chtějí udělat totéž, co Alžběta s papírem. Nemáme důvod jim to dovolit a nemusíme nikoho prosit o hodnější klíčníky.
+Všechno, čemu dnes říkáme duševní vlastnictví, pochází z listin tohoto druhu. Naučili jsme se je brát jako přirozenou odměnu za tvorbu. Začalo to jako povolenka k používání stroje a v jádru to nikdy nic jiného nebylo. Pokaždé když nějaký nový stroj umožnil lidem kopírovat, někdo požádal, aby se před něj postavila brána. Tenhle text jde po stopách té brány od tiskařského lisu až ke stroji, který se právě objevil a dokáže se naučit každý obraz, knihu i písničku, které máme. Lidé, kteří od nich drží klíče, s ním chtějí udělat totéž, co Alžběta s papírem. Buď bude ten stroj společný, nás všech, nebo si budeme do smrti pronajímat vlastní kulturu od firem, kterým bude patřit. Nemáme důvod jim to dovolit a nemusíme nikoho prosit o hodnější klíčníky.
 
 ## Přízeň od královny
 
@@ -105,6 +105,12 @@ Dívat se už začali. Anna’s Archive, skupina, která kopíruje knihovny, aby
 Aaron Swartz stáhl přes síť univerzity MIT několik milionů odborných článků. Knihovna, ze které pocházely, se s ním dohodla a o jeho stíhání nestála. Federální žalobci pokračovali dál. Když v lednu 2013, ještě před procesem, zemřel, bylo mu dvacet šest let.[^jstor]
 
 Tam vede ta cesta prostředkem. V roce 1902 k vám aspoň musel někdo přijít ke dveřím.
+
+Skončit to tedy může dvojím způsobem a je lepší říct to rovnou. V prvním případě je stroj, který se naučil všechno, co jsme kdy vytvořili, společný. Každý ho může spustit, změnit a předat dál a nikdo ho nemůže vzít zpátky. Ve druhém patří hrstce firem a my v něm bydlíme v nájmu. Platíme měsíčně za to, že smíme zpívat, kreslit a zanedlouho i napsat dopis. Firmy rozhodují, co se smí vytvořit, kdo to smí vytvořit a jestli to smí ven z domu. Můžou zvednout nájem, změnit pravidla nebo zamknout dveře. Uživatelé Udia měli na sbalení čtyřicet osm hodin.
+
+Nikdo nás k tomu nebude muset nutit. Bude to pohodlné, zpočátku i levné, a jednoho dne nezbude nic, čím by se dalo tvořit a co by nemělo svého domácího. Všechno, co lidé kdy zazpívali, namalovali a napsali, bude v tom stroji a my budeme potřebovat svolení majitele, abychom se toho směli dotknout. Lidem, kteří můžou pracovat jen s cizími nástroji a za cizích podmínek, se nikdy neříkalo svobodní.
+
+> Buď patří všem, nebo my patříme tomu, kdo ho vlastní.
 
 ## Jméno je něco jiného
 
