@@ -1,16 +1,16 @@
-V lednu 1575 dala Alžběta I. dvěma ze svých oblíbených skladatelů dárek, který ji nic nestál. Příštích jedenadvacet let směli v Anglii tisknout vícehlasou hudbu jen Thomas Tallis a William Byrd. Kdo by si z toho nic nedělal, měl zaplatit čtyřicet šilinků a o noty přijít. Dárek se vztahoval i na papír. Kdo si chtěl koupit tištěný arch, na kterém nebylo nic než prázdná osnova čekající na melodii, co ještě nikoho nenapadla, musel za Tallisem a Byrdem.[^patent]
+V lednu 1575 dala Alžběta I. dvěma ze svých oblíbených skladatelů dárek, který ji nic nestál. Příštích jedenadvacet let směli v Anglii tisknout vícehlasou hudbu jen Thomas Tallis a William Byrd. Kdo by si z toho nic nedělal, měl zaplatit čtyřicet šilinků a o noty přijít. Dárek se vztahoval i na papír. Kdo si chtěl koupit tištěný arch, na kterém nebylo nic než prázdná osnova čekající na melodii, co ještě nikoho nenapadla, musel za Tallisem a Byrdem nebo za někým, komu to povolili.[^patent]
 
 Nikdo jim přitom nic neukradl. Na prázdném listu nebyl ani kousek jejich práce, který by bylo třeba chránit. Královna se prostě podívala na nový stroj, tiskařský lis, představila si všechno, co by s ním její poddaní mohli dělat, a jeden cíp budoucnosti rozdala lidem, které měla ráda.
 
-Všechno, čemu dnes říkáme duševní vlastnictví, pochází z listin tohoto druhu. Naučili jsme se je brát jako přirozenou odměnu za tvorbu. Začalo to jako povolenka k používání stroje a v jádru to nikdy nic jiného nebylo.
+Pořád ještě jste mohli vzít pero a udělat těch pět linek sami. Královnu jste začali zajímat ve chvíli, kdy jste chtěli, aby to za vás udělal stroj.
 
-Teď je tu nový stroj. Dokáže se naučit každý obraz, knihu i písničku, které máme, a lidé, kteří od nich drží klíče, s ním chtějí udělat totéž, co Alžběta s papírem. Tenhle text jde po stopách jejich brány od tiskařského lisu až ke stroji, který máme před sebou. Jestli se tentokrát zavře, budeme si do smrti pronajímat vlastní kulturu od toho, komu ten stroj patří. Jestli ne, bude nás všech. Hodnější klíčníky nám nikdo posílat nemusí.
+O čtyři a půl století později máme na stole další stroj. Může se učit ze všech obrazů, knih a písniček, které jsme kdy vytvořili. Hrstka lidí by s ním ráda udělala totéž, co Alžběta s papírem. Jestli se jim to povede, budeme si od nich do smrti pronajímat vlastní kulturu.
 
 ## Přízeň od královny
 
 Před vynálezem tisku se kniha nebo píseň šířily jen tak rychle, jak rychle je někdo stačil opsat nebo odnést v hlavě. A pak najednou pár lidí s dílnou dokázalo vyrobit tisíc pamfletů dřív, než si kdokoli z vrchnosti přečetl ten první.
 
-Jako první s tím něco udělala Alžbětina starší sestra. V roce 1557 udělila Marie I. královskou listinu londýnskému cechu knihkupců a tiskařů, takzvané Stationers’ Company. Úvod si stěžuje na buřičské a kacířské knihy. Potom následuje obchod. Až na pár výjimek směli v Anglii tisknout jen členové cechu a cech mohl vyhledat, zabavit a spálit všechno, co se vytisklo bez jeho požehnání. Koruna doufala, že bude klid. Cech dostal monopol a na tom mu záleželo podstatně víc.[^charter]
+Osmnáct let předtím, než Alžběta obdarovala oba skladatele, uzavřela výhodný obchod její starší sestra. V roce 1557 udělila Marie I. královskou listinu londýnskému cechu knihkupců a tiskařů, takzvané Stationers’ Company. Úvod si stěžuje na buřičské a kacířské knihy. Až na pár výjimek směli v Anglii tisknout jen členové cechu a cech mohl vyhledat, zabavit a spálit všechno, co se vytisklo bez jeho požehnání. Koruna doufala, že bude klid. Cech dostal monopol a na tom mu záleželo podstatně víc.[^charter]
 
 Uvnitř cechu to fungovalo tak, že kdo si knihu zapsal do rejstříku, měl právo tisknout ji navždycky. Říkalo se tomu *copy* a odtud pochází slovo copyright. Spisovatelé do cechu nesměli, takže *copy* vlastního díla vlastnit nemohli. Celá věc existovala půldruhého století, než někoho napadlo dát ji autorům. Byla to dohoda mezi lidmi, kteří měli moc, a lidmi, kteří měli stroje, o tom, kdo další smí stroj používat.
 
@@ -26,7 +26,7 @@ Tím dostal ten příběh svůj tvar a od té doby se nezměnil. Nový stroj umo
 
 ## K čemu je kopie
 
-Stojí za to se zeptat, co vlastně ta brána měla chránit. Pravidla o tom, komu patří kytara, máme proto, že je jen jedna. Když mi ji vezmete, nezahraju si. S písničkou je to jinak. Když se naučíte tu moji, máme ji oba. Žádný spor tu nikdy nebyl, takže si ho zákon musel vymyslet: věc, které sdílením přibývá, donutil chovat se jako věc, která dochází.
+Pravidla o tom, komu patří kytara, máme proto, že je jen jedna. Když mi ji vezmete, nezahraju si. S písničkou je to jinak. Když se naučíte tu moji, máme ji oba. A když mi ji za dvacet let zazpíváte a já už si tou dobou nebudu pamatovat, jak byla, budu vám vděčný, že jste mi ji vrátili.
 
 Kopie mívají lepší osud než originály. Většina velkých řeckých bronzů se dávno ztratila a mnohé z nich skončily v tavicí peci. Jak vypadaly, víme díky tomu, že si je Římané kopírovali do mramoru, po tisících, do zahrad a do lázní.[^roman] Dobrou část každého sálu řeckého sochařství udělali lidé, které by dnes někdo zažaloval.
 
@@ -40,21 +40,21 @@ Anarchisté si toho všimli brzy. V roce 1888 sepsal Američan Benjamin Tucker v
 
 ## Vrátní
 
-Další stroj stál v obývacím pokoji. Kolem roku 1900 chtěla v Británii piano každá rodina, řádné noty byly drahé a piráti s levným lisem prodávali stejné písničky na ulici za pár pencí. Vydavatelé si najali vysloužilé policisty a muže, kteří uměli boxovat. Když jich půl tuctu vtrhlo jednomu pirátovi do domu, nazval to soudce „organizovaným chuligánstvím“. Parlament jim tedy postavil pořádnou bránu. Od října 1902 směla policie zabavovat noty na ulici bez povolení soudu a do tří měsíců jich na služebnách čekalo na spálení 750 tisíc. James Frederick Willetts, kterému noviny říkaly král pirátů, předstoupil před parlamentní výbor a hájil tam, že pracující lidé mají mít hudbu, na kterou jim stačí peníze. Šel na devět měsíců do vězení a s piráty byl konec.[^willetts]
+Další stroj stál v obývacím pokoji. Kolem roku 1900 chtěla v Británii piano každá rodina, řádné noty byly drahé a piráti s levným lisem prodávali stejné písničky na ulici za pár pencí. Vydavatelé si najali vysloužilé policisty a muže, kteří uměli boxovat. Když jich půl tuctu vtrhlo jednomu pirátovi do domu, nazval to soudce „organizovaným chuligánstvím“. Od října 1902 směla policie zabavovat noty na ulici bez povolení soudu a do tří měsíců jich na služebnách čekalo na spálení 750 tisíc. James Frederick Willetts, kterému noviny říkaly král pirátů, předstoupil před parlamentní výbor a hájil tam, že pracující lidé mají mít hudbu, na kterou jim stačí peníze. Šel na devět měsíců do vězení a s piráty byl konec.[^willetts]
 
-Pak přišla gramofonová deska. Teď už za bránou aspoň něco bylo. Lisovat desky bylo drahé a společnost, která to platila, si za to vzala práva. Ukázalo se, že práva mají cenu mnohem vyšší než to lisování.
+Pak přišla gramofonová deska. Lisovat desky bylo drahé a společnost, která to platila, si za to vzala práva. Ukázalo se, že práva mají cenu mnohem vyšší než to lisování.
 
 V roce 1939 přišel Solomon Linda do studia v Johannesburgu a nad sborem, který zpíval *Mbube*, zaimprovizoval melodii. Znáte ji jako *The Lion Sleeps Tonight*. Práva přepsal na svou nahrávací společnost za deset šilinků. Různým majitelům prý ta píseň vydělala přes patnáct milionů dolarů a Disney ji dal do *Lvího krále*. Linda zemřel tak chudý, že rodina neměla ani na náhrobek.[^linda] Ve Spojených státech je jeho nahrávka chráněná do konce roku 2039, sedmasedmdesát let po jeho smrti.[^recordings]
 
 Jeho příběh se obvykle vypráví jako selhání autorského práva. Jenže ono fungovalo, jak mělo. Autorské právo mění píseň v něco, co se dá prodat, a ten, kdo prodává, obvykle potřebuje peníze do pátku, zatímco ten, kdo kupuje, může třicet let čekat. Právo, o které vás připraví deset šilinků a pero, vás nechrání. Je to držadlo, za které vás někdo zvedne.
 
-Dnes může kdokoli natočit desku v ložnici, film na telefon nebo napsat knihu u kuchyňského stolu a do večeře ji poslat do celého světa. Práce, kterou dělala společnost, zmizela, ale brána stojí dál.
+Dnes můžete natočit desku v ložnici, film na telefon nebo napsat knihu u kuchyňského stolu a do večeře ji poslat do celého světa. Dostat kopii na druhý konec světa už skoro nic nestojí. Kolik z té původní dohody mělo tu cestu přežít?
 
-Říkají nám, že tolik prostě stojí postarat se o muzikanty. V roce 2025 tvořila hudba tří největších vydavatelství a nezávislých firem, které vyjednávají společně, 72 procent poslechu na Spotify.[^share] Jenže studie z roku 2013, která se ptala více než pěti tisíc amerických hudebníků, zjistila, že z toho, co si dohromady vydělali, mělo 78 procent s autorským právem společného málo, nebo vůbec nic. Většinu peněz přinášelo jen těm s nejvyššími příjmy.[^income] Umělec, který před bránou stojí, není ten, pro kterého ji postavili.
+Říkají nám, že tolik prostě stojí postarat se o muzikanty. V roce 2025 tvořila hudba tří největších vydavatelství a nezávislých firem, které vyjednávají společně, 72 procent poslechu na Spotify.[^share] Jenže studie z roku 2013, která se ptala více než pěti tisíc amerických hudebníků, zjistila, že z toho, co si dohromady vydělali, mělo 78 procent s autorským právem společného málo, nebo vůbec nic. Většinu peněz přinášelo jen těm s nejvyššími příjmy.[^income] Docela by nás zajímalo, koho z těch muzikantů si zvou, když má někdo promluvit za všechny ostatní.
 
 ## Co to dělá s kulturou
 
-Nepostavili ji ani pro nás ostatní a nám škodí ještě víc. Kultura není sklad hotových věcí. Je to zvyk vzít, co jsme dostali, změnit to a předat dál, a když zmizí ten zvyk, zemře i ona. Dílo žije díky tomu, že ho někdo kopíruje. Kdo má právo kopírování zakázat, má i právo nechat ho umřít.
+O co přicházíme my ostatní, se hůř počítá. Kultura je zvyk vzít, co jsme dostali, změnit to a předat dál, a když zmizí ten zvyk, zemře i ona. Dílo žije díky tomu, že ho někdo kopíruje. Kdo má právo kopírování zakázat, má i právo nechat ho umřít.
 
 Někdy zákon zabíjí schválně. V roce 1922 natočilo malé německé studio *Drákulu* jako *Upíra Nosferatu* a nezeptalo se vdovy po Bramu Stokerovi. Šla k soudu a ten v roce 1925 nařídil zničit všechny kopie i negativy. Film už ale mezitím doputoval do ciziny, kam rozsudek nesahal, a jedno z velkých děl století přežilo jen proto, že někteří lidé neudělali, co se jim řeklo.[^nosferatu]
 
@@ -62,21 +62,27 @@ Někdy zákon zabíjí schválně. V roce 1922 natočilo malé německé studio 
 
 A někdy zákon přijde dřív než dílo samo. V roce 1988 postavili Public Enemy album ze stovek útržků cizích desek, naskládaných tak hustě, že většinu z nich nešlo poznat. Do roku 1991 museli podle Chucka D změnit celý svůj styl, protože bránit se žalobě bylo příliš drahé.[^publicenemy] V prosinci téhož roku rozhodl newyorský soudce proti jinému rapperovi, Bizu Markiemu, kvůli jedinému samplu. Začal slovy „Nepokradeš“ a věc předal státnímu zástupci.[^bizmarkie] Album z roku 1988 si pustíte dodnes. Ta, která se po něm už nikdo neodvážil natočit, si nepustíte a jejich seznam nikde není.
 
+![Vedle hromádky desek stojí obal. Tam, kde měla být deska, zůstal bílý kruh.](missing-record.webp)
+
 Největší škoda je nejtišší. Dítě, které slyší písničku a zazpívá ji po svém a špatně, dělá totéž, co kdy dělal každý skladatel. My ho učíme, že se má nejdřív zeptat. A když se lidé ptají několik generací, přestanou kulturu brát jako něco, co tvoří, a začnou ji brát jako něco, co se jim prodává.
 
 ## Nejlepší argument proti nám
 
-Kdyby brána způsobila tohle všechno a nic za to nedala, mohli bychom skončit. Druhá strana má ale v ruce skutečné důkazy a ten nejlepší pochází z italské opery.
+Co kdyby nám někdo dokázal, že díky autorskému právu přišla na svět spousta krásných věcí, o které bychom jinak přišli? Co bychom si s tím počali? Dvě ekonomky se vypravily do opery a vrátily se s odpovědí.
 
-Když Napoleon dobyl severní Itálii, přišlo s ním francouzské právo a skladatelé v Lombardii a Benátsku získali v roce 1801 autorská práva, na která jejich kolegové ve zbytku Itálie čekali ještě desítky let. Dva ekonomové ty opery spočítali. Tam, kde skladatelé nové právo měli, jich napsali víc než dvakrát tolik, než by napsali bez něj, a byly lepší, nebo je aspoň lidé hráli déle.[^opera]
+Když Napoleon dobyl severní Itálii, přišlo s ním francouzské právo a skladatelé v Lombardii a Benátsku získali v roce 1801 autorská práva, na která se jinde v Itálii čekalo ještě desítky let. Michela Giorcelli a Petra Moser spočítaly nové opery. Podle jejich odhadu jich tam, kde skladatelé nové právo měli, napsali víc než dvakrát tolik, než by jich napsali bez něj. Víc se jich také udrželo na repertoáru po řadu let. Když se později doba ochrany prodloužila, srovnatelný přínos už ekonomky nenašly.[^opera]
 
-Právo dostat zaplaceno tedy dokáže přivést na svět díla, která by jinak nevznikla, a kdo chce autorské právo zrušit, musí se na to podívat a neuhnout. Jenže se na to podívejme pořádně. Opera se odehrávala v několika málo divadlech a každé mělo dveře a někoho, komu se dal poslat účet. A když státy to právo prodloužily až za skladatelovu smrt, srovnatelný přínos už ekonomové nenašli. Lidé psali kvůli penězům za příští operu. Hlídání těch starých nepřineslo nic.
+To je dobrý argument pro krátkou dobu ochrany. Proč se jí vzdávat?
 
-Pokus proběhl i opačně. Od roku 1999 mohl díky Napsteru a jeho nástupcům kdokoli zkopírovat kteroukoli desku a příjmy průmyslu se zhroutily. Jiný ekonom pak v žebříčcích kritiků, v rozhlasovém vysílání a v prodejích hledal, jak to poškodilo hudbu, a žádné známky, že by se zhoršila, nenašel.[^napster]
+Zkusme si představit pokus, o jehož výsledku nám ta čísla nic neřeknou. Na novou operu se složí dvanáct divadel. První splátku dostane skladatelka v den, kdy si sedne k práci. O premiéře se ve foyer začne prodávat partitura a na jaře může operu uvést i to nejmenší divadlo v Itálii.
 
-Jednou nechal bránu pootevřenou i sám zákon. Když přišlo mechanické piano, američtí vydavatelé se soudili kvůli děrovaným papírovým rolím a prohráli a v roce 1909 jim Kongres přiznal právo na peníze.[^rolls] Jakmile ale píseň jednou vyšla na nahrávce, mohl ji za pevný poplatek nahrát znovu kdokoli, ať se to majiteli líbilo, nebo ne.[^covers] A přišlo století coververzí. Jimi Hendrix vydal *All Along the Watchtower* půl roku po Bobu Dylanovi a Dylan ji od té doby sám hraje tak trochu po hendrixovsku.[^watchtower] Když právo veta zmizí, přijde Hendrix. Když zůstane, jako zůstalo u samplů, přijdeme o desky, které Public Enemy nikdy nenatočili.
+Háček je nasnadě. Proč by kterékoli z těch dvanácti divadel platilo, když může počkat, až se složí ostatních jedenáct? Celá myšlenka zrušit autorské právo stojí a padá s tím, jestli se lidé dokážou složit na něco, co pak cizí lidé dostanou zadarmo. Na tu otázku si vzpomeňme, až dojdeme k nejdražšímu stroji v tomhle příběhu.
 
-Nejlepší argument pro autorské právo tedy mluví pro to, abychom lidem platili za další dílo. Pro bránu nikdy nemluvil.
+Něco už víme o tom, co se stane, když je najednou snadné kopírovat. V roce 1999 se objevil Napster. Během pár let přišel nahrávací průmysl o velkou část příjmů. Jiný ekonom pak v žebříčcích kritiků, v rozhlasovém vysílání a v prodejích hledal, jak to poškodilo hudbu, a žádné známky, že by se zhoršila, nenašel.[^napster]
+
+Jednou se americkému zákonodárci dokonce podařilo oddělit právo dostat zaplaceno od práva říct ne. Když přišlo mechanické piano, američtí vydavatelé se soudili kvůli děrovaným papírovým rolím a prohráli a v roce 1909 jim Kongres přiznal právo na peníze.[^rolls] Jakmile ale píseň jednou vyšla na nahrávce, mohl ji za pevný poplatek nahrát znovu kdokoli, ať se to majiteli líbilo, nebo ne.[^covers] A přišlo století coververzí. Jimi Hendrix vydal *All Along the Watchtower* ani ne rok po Bobu Dylanovi a Dylan ji od té doby sám hraje tak trochu po hendrixovsku.[^watchtower]
+
+Na tom posledním detailu je něco nádherného. Člověk, který tu písničku napsal, dostal něco zpátky od člověka, který si ji vypůjčil. Do které kolonky ve vyúčtování honorářů by se tohle asi psalo?
 
 ## Stroje, které tvoří
 
@@ -84,47 +90,65 @@ Všechny dosavadní stroje kopírovaly. Ty, které tvoří nové věci, vyvolaly
 
 V roce 1975 sepsali dva studenti bostonské hudební školy Berklee ručně skladby, které musí mladý jazzman umět, i s akordy, jak se doopravdy hrály, a v copycentru je rozmnožili. Nikoho se neptali. *The Real Book* se pak třicet let prodávala z kufrů aut a pod pultem a naučily se z ní jazz celé generace.[^realbook] Byla to nelegální trénovací data, jen pro lidi.
 
-V roce 1981 se začaly prodávat malé japonské klávesy Casio MT-40. Jeden z vestavěných rytmů naprogramovala Hiroko Okuda, která měla čerstvě po hudební škole. O pár let později zmáčkli to tlačítko na Jamajce dva muzikanti, Noel Davey a Wayne Smith, zalíbilo se jim, co slyší, a udělali na to desku. *Under Mi Sleng Teng* přitáhla reggae do digitálního věku a písní na stejném rytmu je až 450. Když někdo napíše do Casia a žádá o svolení, odpovědí mu, ať si poslouží a zmíní se o klávesách.[^casio] Jedno tlačítko, žádná brána, a vznikla z toho celá nová hudba.
+V roce 1981 se začaly prodávat malé japonské klávesy Casio MT-40. Jeden z vestavěných rytmů naprogramovala Hiroko Okuda, která měla čerstvě po hudební škole. O pár let později zmáčkli to tlačítko na Jamajce dva muzikanti, Noel Davey a Wayne Smith, zalíbilo se jim, co slyší, a udělali na to desku. *Under Mi Sleng Teng* přitáhla reggae do digitálního věku a písní na stejném rytmu je až 450. Když někdo napíše do Casia a žádá o svolení, odpovědí mu, ať si poslouží a zmíní se o klávesách.[^casio] Zkuste lidem v konstrukční kanceláři vysvětlit, co všechno do toho tlačítka dali.
 
-Teď si to dejte všechno dohromady: fotoaparát, který může držet kdokoli, studenta, který prošel celou knihovnu, a tlačítko, za kterým je celá hudba. To je model. Ze všeho, čím prošel, si většinou nechal jen cit pro to, jak věci chodí: jak se basa opírá o bicí, jak padá světlo na mokrou ulici, co udělá věta, než se zlomí. Výsledek se vejde na flashku.
+![Malé klávesy spojuje červený kabel s reproduktory na jamajské pouliční taneční zábavě.](one-button.webp)
 
-Autorské právo si s ním neví rady. V listopadu 2025 rozhodl soud v Londýně, že obrazový model neobsahuje obrázky, ze kterých se učil. O týden později rozhodl soud v Mnichově, že jazykový model texty písní, ze kterých se učil, obsahuje, protože je z něj šlo dostat zpátky.[^courts] Oba popsali něco pravdivého. Model hlavně chápe a někdy si pamatuje, jako každý muzikant. Ale řekněme, že by si pamatoval všechno. To dobrý sbor taky a ještě nikdo nevysvětlil, proč by mělo být na pamatování písničky potřeba povolení. A co stroj vytvoří sám, to ve Spojených státech, kde soudy trvají na lidském autorovi, nepatří vůbec nikomu.[^thaler]
+Dejte dohromady fotoaparát, sešit jazzového studenta a ty malé klávesy a dostanete se docela blízko tomu, co by nám mohla přinést umělá inteligence. Dejte člověku do ruky nástroj tak malý, aby si ho mohl odnést domů, a za ním celou knihovnu. A nechte ho přijít na to, co se s ním dá ještě dělat.
+
+Muzikant, který si říká cocktail peanut, nedávno popsal jeden ze svých pokusů s umělou inteligencí. Šla by dát dohromady bossa nova s francouzským housem? Při jiném pokusu se hudba pořád vracela domů ke stejnému tónu, k déčku, zatímco tóny kolem něj se měnily. Jako by po každém návratu stál na téže adrese jiný dům.[^experiments]
+
+Tohle všechno mohl muzikant zkusit už dřív. Čím dál levněji se ale dá přijít na to, že jste se spletli. První verzi si můžete poslechnout, dokud vás to ještě zajímá. Vzpomeňte si na všechny ty nápady, kterým byste věnovali deset minut života, ale týden asi těžko.
+
+Většina z nich si těch deset minut zaslouží a víc ani ťuk. Jenže jednou za čas se v půlce deváté minuty stane něco, čemu byste s chutí věnovali příštích deset let, jen abyste tomu přišli na kloub. Kolik lidí se té minuty vůbec dočká? A kolik takových nápadů přežije poradu, na které má někdo předem vysvětlit, jak bude deska znít?
+
+A teď chcete, aby to, co se v té deváté minutě přihodilo, slyšel ještě někdo. Čí desky jste vlastně použili? Co z nich ve stroji zůstalo? V listopadu 2025 rozhodl soud v Londýně, že obrazový model neobsahuje obrázky, ze kterých se učil. O týden později rozhodl soud v Mnichově, že jazykový model texty písní, ze kterých se učil, obsahuje, protože je z něj šlo dostat zpátky.[^courts] Oba popsali něco pravdivého. Model hlavně chápe a někdy si pamatuje, jako každý muzikant. Ale řekněme, že by si pamatoval všechno. To dobrý sbor taky a ještě nikdo nevysvětlil, proč by mělo být na pamatování písničky potřeba povolení. Na dílo, které vytvoří jen stroj, se ve Spojených státech autorské právo nevztahuje. Soudy trvají na lidském autorovi.[^thaler]
 
 ## Jméno je něco jiného
 
-Ne každého umělce před bránu někdo postavil. Někteří k ní došli sami a mají k tomu důvod.
+Umělec může mít dobrý důvod, proč chce někomu zabránit v kopírování. Zeptejte se grafika, který si léta budoval jméno, co se stane, když se kopie začne prodávat s jeho podpisem.
 
 Někdy kolem roku 1506 zjistil Albrecht Dürer, že rytec Marcantonio Raimondi kopíruje jeho dřevoryty ze života Panny Marie, a to i se slavným monogramem, kde se D schovává pod A. Podle Vasariho, který měl rád dobré historky, odpověděly benátské úřady moudře. Obrázky může Raimondi kopírovat dál. Podpis kopírovat přestane.[^venice] Dürerovi moudrost nestačila. V roce 1511 už měl privilegium od císaře a na konec knihy dal vytisknout varování. Zloději cizích mozků přijdou o majetek a vystaví svá těla smrtelnému nebezpečí.[^durer] Benátky ochránily pravdu o tom, kdo co udělal. Císař byl připravený poslat vojáky.
 
-V roce 2022 se to stalo znovu, polskému malíři draků Gregu Rutkowskému. Uživatelé modelu Stable Diffusion přišli na to, že když k zadání připíšou jeho jméno, všechno vypadá velkolepě. Během pár týdnů to udělali asi 93tisíckrát. Když si pak sám sebe vyhledal, našel obrázky, které nikdy nenamaloval, a pod nimi své jméno. Lidem, kteří si s tím hráli, to za zlé neměl. Bál se, že jeho samotného už brzy nikdo nenajde.[^rutkowski]
+V roce 2022 se to stalo znovu, polskému malíři draků Gregu Rutkowskému. Uživatelé modelu Stable Diffusion přišli na to, že když k zadání připíšou jeho jméno, všechno vypadá velkolepě. Za pár týdnů se jeho jméno objevilo asi v 93 tisících zadání. Když si pak sám sebe vyhledal, našel obrázky, které nikdy nenamaloval, a pod nimi své jméno. Lidem, kteří si s tím hráli, to za zlé neměl. Bál se, že jeho samotného už brzy nikdo nenajde.[^rutkowski]
 
 Má pravdu a je to ta nejlepší výtka, jakou kdo proti těm strojům vznesl. Všimněte si ale, o co přišel. O draky ne a o styl také ne, ten autorské právo nikdy nechránilo. Přišel o jméno a o cestu, která od něj vede k jeho práci. To mu dlužíme a nikdo kvůli tomu nemusí vlastnit žádný obraz. Vydávat stroj za něj je lež, a co si počít se lháři, věděli lidé dávno předtím, než vznikl první autorský úřad.
 
-Jiné stížnosti jsou ve skutečnosti o něčem jiném. Obraz nebo desku umělo dlouho udělat jen málo lidí a ti dostávali zaplaceno zčásti za práci a zčásti za to, že jich bylo málo. Když to druhé zmizí, bolí to a je přirozené říkat, že se ničí umění. Písaři to říkali o knihtisku. Jenže vzácnost nikdy nebyla umění, a kdo ji chce zpátky, nemá ještě důvod držet všechny ostatní dál od nástroje.
+Studiová bubenice může přijít o něco jiného. Deset let hrála na cizích deskách a jednoho dne přestal zvonit telefon. Producent už dostane, co potřebuje, ze stroje, který se učil mimo jiné z její hry. Když bude po vůli vydavatelům, dostanou za to zaplaceno oni. Když bude po našem, dostane bubenice kopii stroje. O práci přišla v obou případech.
 
-Bubenice přichází o něco víc. Deset let hrála na cizích deskách a možná zjistí, že telefon přestal zvonit. Můžeme jí aspoň říct pravdu o tom, co se jí nabízí místo toho. Desky, na kterých hrála, patří vydavatelstvím. Když brána vydrží, vydavatelství prodají licenci na její hru stroji, ten jí vezme práci a ona si ho bude moct měsíčně pronajímat. Když brána padne, nepřijde o nic víc, a stroj bude mít.
+Řekněte jí, že jí posluchači zaplatí příští desku, a možná se docela po právu zeptá, kdo z těch lidí v sále ví, jak se jmenuje. Lístek si koupili na zpěvačku. Deset let věděl, co v ní je, hlavně ten producent, který jí teď přestal volat.
 
-A má i to, co měli operní skladatelé, totiž příští dílo. Písničku, kterou ještě nezahrála, nikdo nezkopíruje, a kdo ji chce slyšet, může jí za ni zaplatit. Brána vybírá jiné peníze, totiž za to, že někdo pustí lidi k tomu, co už existuje, a většina z nich jde někomu jinému. V Belému na severu Brazílie dávají hudebníci, kteří hrají tecnobrega, své nahrávky pouličním prodejcům sami a rozdávají je i na internetu, protože právě to jim plní koncerty.[^belem] Je to nejistá obživa. Většině umělců ji ale brána nikdy nijak nezajistila.
+V Belému na severu Brazílie dávají hudebníci, kteří hrají tecnobrega, své nahrávky pouličním prodejcům a rozdávají je na internetu, protože právě to jim plní koncerty.[^belem] To funguje, když máte jméno na plakátě. Co by muselo být jinak, aby do toho měla co mluvit i bubenice?
+
+Řekněme, že muzikantům studio patří společně. Práce, která dřív zabrala pět dní, je teď za dva dny hotová. Komu připadnou ty tři dny? Možná půjdou ve středu domů s výplatou za celý týden. Možná nechají studio až do pátku kapele, která ještě nikdy nic nenatočila. Pro bubenici je důležité, že až se o tom bude rozhodovat, bude u toho.
+
+Jedna věc je mít vlastní kopii stroje. Druhá je rozhodovat o čase, který nám ušetří. Budeme potřebovat obojí.
 
 ![Ruce si podávají gramofonové desky.](hands.webp)
 
 ## Tlačítko, které zmizelo
 
-Pro vrátné je stroj, který vyrábí věci bez majitele, nejhorší zpráva od roku 1695. Udělali to, co dělají vždycky. Firmy, které ho staví, zažalovali a potom jim dali nabídku.
+Zatímco jsme přemýšleli, co si s těmi stroji počít, nahrávací společnosti nezahálely. Firmy, které je staví, nejdřív zažalovaly. Pak jim udělaly nabídku.
 
-V říjnu 2025 se Universal dohodl s hudebním generátorem Udio. Lidé, kteří si ho platili, zjistili, že si vlastní písničky nemůžou stáhnout. Po pozdvižení dostali čtyřicet osm hodin na to, aby si vyzvedli své věci. Od té doby platí, že co uvnitř vytvoříte, uvnitř zůstane.[^udio] V květnu 2026 Universal se Spotify oznámily, že fanoušci budou moct za příplatek vytvářet pomocí umělé inteligence covery a remixy. Umělci se prý zapojí a dostanou zaplaceno.[^remix] A už zase stáli před bránou.
+V říjnu 2025 se Universal dohodl s hudebním generátorem Udio. Lidé, kteří si ho platili, zjistili, že si vlastní písničky nemůžou stáhnout. Po pozdvižení dostali čtyřicet osm hodin na to, aby si vyzvedli své věci. Od té doby platí, že co uvnitř vytvoříte, uvnitř zůstane.[^udio] V květnu 2026 Universal se Spotify oznámily, že fanoušci budou moct za příplatek vytvářet pomocí umělé inteligence covery a remixy. Umělci se prý zapojí a dostanou zaplaceno.[^remix]
 
-Vydavatelství dostala do ruky nástroj, který zná každou písničku, a ze všeho nejdřív je napadlo odstranit tlačítko „stáhnout“. Je to ten prázdný list z roku 1575. Vlastnit hudbu, která ještě neexistuje, nemůžou, a tak se snaží vlastnit jediné místo, kde ji bude dovoleno vytvářet. Technologické firmy s tím dokážou žít, protože na to mají. Když vyšlo najevo, že si Anthropic pořídil knihovnu z pirátských knih, vyrovnal se s autory za 1,5 miliardy dolarů.[^anthropic] Znělo to jako trest a byla to zároveň cena vstupenky. Kdo začíná doma v pokojíku, ten si ji nekoupí nikdy.
+Jen si představte, kolik důvtipu bylo potřeba na to, aby vznikl stroj, který umí skládat hudbu. A kolik dalšího důvtipu padlo na to, aby si člověk tu písničku nemohl odnést domů. Je to ten prázdný list z roku 1575. Vydavatelství nemůžou vlastnit hudbu, která ještě neexistuje, a tak se snaží vlastnit místo, kde ji tvoříte. Technologické firmy s tím dokážou žít, protože na to mají. Když vyšlo najevo, že si Anthropic pořídil knihovnu z pirátských knih, vyrovnal se s autory za 1,5 miliardy dolarů.[^anthropic] Znělo to jako trest a byla to zároveň cena vstupenky. Kdo začíná doma v pokojíku, ten si ji nekoupí nikdy.
 
-Rozumný člověk namítne, že přece musí existovat něco mezi tím: spravedlivější brána s lepší otevírací dobou. Autorské právo se koneckonců špatně vymáhá už tři sta let a nebe nespadlo. Jenže vymáhat se vůbec dalo jen proto, že kopie odněkud pocházely. Byl tu lis, sklad, kino, web nebo král pirátů. Model ve vašem počítači žádnou takovou adresu nemá. To, co vytvoří, většinou není kopie ničeho určitého a nikdo si toho nevšimne. Kdo ho chce uhlídat, musí přijít dřív. Musí rozhodnout, co se stroje smějí naučit a které z nich smějí lidé spouštět, a pak se musí dívat.
+Nějaký rozumný kompromis se přece musí najít. Autorské právo se koneckonců špatně vymáhá už tři sta let a nebe nespadlo. Jenže vymáhat se vůbec dalo jen proto, že kopie odněkud pocházely. Byl tu lis, sklad, kino, web nebo král pirátů. Model ve vašem počítači žádnou takovou adresu nemá. To, co vytvoří, většinou není kopie ničeho určitého a nikdo si toho nevšimne. Kdo ho chce uhlídat, musí přijít dřív. Musí rozhodnout, co se stroje smějí naučit a které z nich smějí lidé spouštět, a pak se musí dívat.
 
-Dívat se už začali. Anna’s Archive, skupina, která kopíruje knihovny, aby se nemohly ztratit, zkopírovala ze Spotify 86 milionů souborů. V dubnu 2026 jí newyorský soud vyměřil odškodné 322,2 milionu dolarů, z toho 22,2 milionu za hudbu a 300 milionů za rozbitý zámek. Nařídil zničit všechny kopie a firmám, které web provozovaly na svých serverech, uložil uchovat všechno, z čeho by se dalo poznat, kdo za ním stojí.[^judgment] Knihy spálit a jména si nechat. V londýnském cechu by ten formulář poznali.
+Dívat se už začali. Anna’s Archive, skupina, která kopíruje knihovny, aby se nemohly ztratit, oznámila, že ze Spotify zkopírovala 86 milionů souborů. V dubnu 2026 jí newyorský soud rozsudkem pro zmeškání vyměřil odškodné 322,2 milionu dolarů, z toho 22,2 milionu za hudbu a 300 milionů za rozbitý zámek. Nařídil zničit všechny kopie a firmám, které web provozovaly na svých serverech, uložil uchovat všechno, z čeho by se dalo poznat, kdo za ním stojí.[^judgment] Knihy spálit a jména si nechat. V londýnském cechu by ten formulář poznali.
 
-Aaron Swartz stáhl přes síť univerzity MIT několik milionů odborných článků. Knihovna, ze které pocházely, se s ním dohodla a o jeho stíhání nestála. Federální žalobci pokračovali dál. Když v lednu 2013, ještě před procesem, zemřel, bylo mu dvacet šest let.[^jstor]
+V červenci 2008 napsal mladý programátor Aaron Swartz krátký manifest. Obracel se v něm na lidi, kterým stačilo zajít do univerzitní knihovny, otevřít notebook a mohli si přečíst věci, na které většina světa neměla peníze. Co dluží člověk s průkazkou do knihovny těm, kteří zůstali venku? Swartzovi stačila na odpověď jediná věta. „Máte povinnost podělit se o ně se světem.“[^manifesto]
 
-Tam vede ta cesta prostředkem. V roce 1902 k vám aspoň musel někdo přijít ke dveřím.
+O dva roky později začal Swartz přes síť univerzity MIT stahovat z digitální knihovny JSTOR odborné články. Stáhl jich 4,8 milionu. JSTOR se s ním dohodl a federálním žalobcům oznámil, že o jeho stíhání nestojí. Žalobci pokračovali dál. Když v lednu 2013, ještě před procesem, Swartz zemřel, bylo mu dvacet šest let.[^jstor]
 
-V roce 1973 rozlišil Ivan Illich nástroje, které rozšiřují to, co sami dokážete, a nástroje, které vás dělají závislými na tom, kdo je provozuje.[^illich] Tentýž model může být obojí, takže to může skončit dvojím způsobem a je lepší říct to rovnou. V prvním případě je stroj, který se naučil všechno, co jsme kdy vytvořili, společný. Každý ho může spustit, změnit a předat dál a nikdo ho nemůže vzít zpátky. Ve druhém patří hrstce firem a my v něm bydlíme v nájmu. Platíme měsíčně za to, že smíme zpívat, kreslit a zanedlouho i napsat dopis. Firmy rozhodují, co se smí vytvořit, kdo to smí vytvořit a jestli to smí ven z domu. Můžou zvednout nájem, změnit pravidla nebo zamknout dveře. Uživatelé Udia měli na sbalení čtyřicet osm hodin.
+Co by si Swartz myslel o generativní umělé inteligenci, nevíme. Jeho otázku ale můžeme položit někomu jinému. Představte si, že pracujete na vývoji modelu, který stál celé jmění a učil se z práce milionů neznámých lidí. Teď ho máte hotový před sebou a za pár dní se k němu dostanou jen předplatitelé. Co dlužíte těm, kteří zůstali venku?
+
+A když se rozhodnete dát jim kopii, co vám dlužíme my ostatní?
+
+V roce 1973 rozlišil Ivan Illich nástroje, které rozšiřují to, co sami dokážete, a nástroje, které vás dělají závislými na tom, kdo je provozuje.[^illich] Tentýž model může být obojí.
+
+V jedné z možných budoucností je stroj, který se učil ze všeho, co jsme kdy vytvořili, společný. Každý ho může spustit, změnit a předat dál a nikdo ho nemůže vzít zpátky. V té druhé patří hrstce firem a my v něm bydlíme v nájmu. Platíme měsíčně za to, že smíme zpívat, kreslit a zanedlouho i napsat dopis. Firmy rozhodují, co se smí vytvořit, kdo to smí vytvořit a jestli to smí ven z domu. Můžou zvednout nájem, změnit pravidla nebo zamknout dveře. Uživatelé Udia měli na sbalení čtyřicet osm hodin.
 
 Nikdo nás k tomu nebude muset nutit. Bude to pohodlné, zpočátku i levné, a jednoho dne nezbude nic, čím by se dalo tvořit a co by nemělo svého domácího. Všechno, co lidé kdy zazpívali, namalovali a napsali, bude v tom stroji a my budeme potřebovat svolení majitele, abychom se toho směli dotknout.
 
@@ -132,9 +156,11 @@ Nikdo nás k tomu nebude muset nutit. Bude to pohodlné, zpočátku i levné, a 
 
 ## Bez dovolení
 
-Na tomhle místě podobné eseje obvykle vypočítávají reformy. Kratší ochranná doba, férovější licence, nový úřad, který na to všechno dohlédne. My žádné reformy nemáme. I lepší autorské právo by bylo pořád něčí svolení zpívat, za kterým stojí soud a za soudem policajt. Nechceme bránu nižší ani s hodnějšími vrátnými. Chceme ji pryč a souhlasit s tím nemusí nikdo kromě nás. Nesnažíme se v kulturní politice vyhrát. Byli bychom rádi, kdyby žádná nebyla.
+Kratší doba ochrany by byla zlepšení. Spravedlivější licence taky. Jenže ani jedno nám nezaručí, že na dílo budeme moct odpovědět ve chvíli, kdy k nám ještě promlouvá. Písnička o stávce se lidem před továrnou nejvíc hodí, dokud stávkují. Dát jim právo vydat ji s novou slokou za padesát let je docela povedená urážka.
 
-Taková brána není z ničeho. Drží proto, že k písničce, obrazu nebo stránce každý den přijdou miliony lidí, zastaví se a čekají, až je někdo pustí dál. Jinou sílu nemá. Soudy dokážou zničit jednoho člověka po druhém a dělají to, abychom my ostatní čekali dál. Všem to udělat nemůžou. V den, kdy přestane čekat dost lidí, nebude co rušit.
+Chceme zrušit duševní vlastnictví. U autorského práva to znamená, že jakmile někdo dílo zveřejní, má mít každý právo ho kopírovat, překládat, hrát, rozebrat, prodat nebo rozdat. Pro software velké firmy to platí zrovna tak jako pro desku písničkáře.
+
+Snadno se řekne, že potřebujeme dalšího Aarona Swartze, když tím myslíme, že bychom rádi, aby byl někdo statečný za nás. Knihovna se může rozhodnout, že mít kopii stojí za to, i kdyby ji měla hájit u soudu. Univerzita se může postavit za člověka, který ji zpřístupní. Odbory můžou zařídit, aby ten, kdo se v pondělí ozve, měl v pátek ještě práci.
 
 Začněte tedy tím, co je vaše. Když něco vytvoříte, pusťte to do světa, bez podmínek a bez seznamu schválených použití. Kdo si chce písničku nechat pro sebe, má k tomu odjakživa dokonalý způsob: nezpívat ji. Co po nás ale nikdo nemůže slušně chtít, je zazpívat ji celému světu a dál ji vlastnit v hlavách všech ostatních.
 
@@ -142,9 +168,17 @@ A pak se přestaňte chovat k zamčeným věcem, jako by byly zamčené. Kopíru
 
 Funguje to i u těch nejsložitějších věcí, jaké umíme. Hnutí svobodného softwaru píše od osmdesátých let programy, které smí každý spouštět, zkoumat, měnit a předávat dál,[^freesoftware] a lidé, kteří se nikdy nepotkají, z nich postavili pořádný kus internetu. Chránili se chytrou licencí, která autorským právem zakazuje dílo znovu zamknout. Byla geniální, a přece to byl pořád jen lístek od domácího. Lístky už nosit nemusíme.
 
-Další věc, kterou je třeba takhle udělat, je sám ten stroj. Vezměte všechny nahrávky na Spotify, až po třetí skladbu ze zapomenutého EP, kterou si za rok někdo pustí šestkrát. Vezměte obrazy, filmy a knihy. Vytrénujte z nich ten nejlepší nástroj, jaký z nich udělat jde, a pusťte ho do světa. Výpočetní výkon je drahý, ale platí se jen jednou a zaplatit se dá tak, jak se kdysi platily knihy, na subskripci: dlouhou listinou lidí, kteří se zapíšou a složí peníze, protože chtějí, aby ta věc existovala.
+Další věc, kterou bychom měli udělat společně, je sám ten stroj. Vezměte všechny nahrávky na Spotify, až po třetí skladbu ze zapomenutého EP, kterou si za rok někdo pustí šestkrát. Vezměte obrazy, filmy a knihy. Vytrénujte na nich ten nejlepší nástroj, jaký dokážete, a pusťte ho do světa.
 
-A pusťte ho úplně. Spoustě modelů se říká otevřené, protože se dají stáhnout. Jeden, který vyšel tento měsíc pro hudbu, vám v licenci zakazuje učit čímkoli, co zahraje, jiný model.[^acemusic] To je zase ta brána, jen přenesená dovnitř. Zveřejněte všechno: hotový model, kód, kterým vznikl, i seznam všeho, z čeho se učil, aby si každý mohl ověřit, co v něm je, a vyhodit to, co nemělo být nikdy v žádné sbírce. Žádná firma, žádné podmínky užití, žádný vypínač. Měl by nám patřit tak, jak nám patří jazyk.
+Vzpomeňte si na těch dvanáct divadel. Co kdyby se na takový nástroj složilo sto knihoven, univerzit a muzikantských družstev podle svých možností? Nikdo nezaplatí, dokud se nesejde dost příslibů na to, aby se dalo začít. Právě ta poslední knihovna, která se přidá, možná rozhodne o tom, jestli kopii dostanou všichni, nebo nikdo. Všichni získají nástroj, který by si sami nikdy nemohli dovolit, a všem se vyplatí, když ho budou mít i ostatní. Verze, která se vrátí z Belému, může být lepší než ta, kterou si zaplatili.
+
+Dokud se bude stroj používat, bude potřeba platit lidi a účty za elektřinu. Jakmile už ale někdo zaplatil trénování dobrého modelu, můžou další začít tam, kde ti první skončili.
+
+Dejte jim funkční kopii, kód, kterým model vznikl, i záznam o tom, z čeho se učil. Ať ho můžou měnit, učit novým věcem a konkurovat těm, kdo ho postavili. Jeden z novějších hudebních modelů si můžete stáhnout, ale jeho licence až na pár výjimek zakazuje použít hudbu, kterou vytvoří, k trénování dalšího modelu.[^acemusic] Představte si učitelku klavíru, která si vymíní, že nikdo z jejích žáků nesmí nikdy učit.
+
+![Lidé společně rozebírají velký stroj. Odnášejí si desky s plošnými spoji, kabely a malý počítač.](shared-machine.webp)
+
+Takový stroj by nám měl patřit tak, jako nám patří jazyk.
 
 Vzít zpátky to nejde, a to platí v dobrém i ve zlém. S obrazovými modely, které jsou venku, už lidé udělali odporné věci a někdo udělá odporné věci i s tímhle.[^stable] Zastavit je třeba ty lidi, a co dělají, je zločin, ať k tomu použijí cokoli. Jenže aby někdo zastavil model, musel by vědět, co je v každém počítači, rozhodovat, co v něm smí běžet, a dívat se dál, navždycky a na všechny. Takový stroj by nadělal víc škody než cokoli, čemu měl zabránit, a zdědil by ho každý, kdo se dostane k moci příště. Svobodní lidé vždycky žili s tím, že to, co druzí čtou, tisknou a staví, může být nebezpečné. Opačné uspořádání se zkusilo v roce 1557 a pálily se při něm knihy.
 
@@ -156,10 +190,12 @@ A řeknou nám totéž co Bizu Markiemu, totiž „Nepokradeš“. Jenže když 
 
 Tallis a Byrd na svém dárku nezbohatli. První kniha, kterou díky němu v roce 1575 vytiskli, prodělala a za dva roky prosili královnu o pomoc.[^losses] Ukázalo se, že z monopolu na notový papír se nikomu zpívat nezačne chtít.
 
-Co přetrvalo, byla hudba. Lidé ji ručně opisovali a nosili z domu do domu a něco z toho, co Byrd napsal později, zpívali za zavřenými dveřmi katolíci, jejichž bohoslužby byly proti zákonu. Sbory po celém světě ji zpívají dodnes a žádný z nich k tomu nepotřebuje dopis od královny.
+Známe dokonce jméno jednoho z lidí, kteří si ten papír koupili. Robert Dow měl osnovy vytištěné červeně. Černým inkoustem do nich opisoval hudbu a dovolil si ji tu a tam trochu pozměnit. Z několika skladeb se nám dochovala jen jeho verze.[^dow]
 
-Zase jsme dostali prázdný list, ten největší, jaký kdy byl, a tenhle umí odpovídat zpěvem. Někteří už spěchají, aby si ho nechali připsat, a přivedli si umělce, který se postaví před ně. Ať si ty formuláře vyplní.
+Něco z toho, co Byrd napsal později, zpívali za zavřenými dveřmi katolíci, jejichž bohoslužby byly proti zákonu. Sbory po celém světě jeho hudbu zpívají dodnes a žádný z nich k tomu nepotřebuje dopis od královny.
 
-Mezitím někdo sedí u kuchyňského stolu a v hlavě má melodii, která mu nedá pokoj. Má ji od babičky nebo z reklamy a zpívá ji špatně. Zabrouká ji stroji a ten, protože slyšel všechno, mu něco zabrouká zpátky. Není to ono, a tak to člověk změní. O půlnoci už je to jiná písnička. Pošle ji kamarádce, která ji zkazí, a někomu do Belému, kdo ji nezkazí. V tomhle příběhu není žádná královna, žádná firma ani licence a vlastně ani žádná esej. O nic jiného nám nešlo. Politika byla vždycky jen to, co tomu stálo v cestě. Bez ní zbude prázdný list a ten nepatří nikomu.
+Zase jsme dostali prázdný list, ten největší, jaký kdy byl, a tenhle umí odpovídat zpěvem. Někteří už spěchají, aby si ho nechali připsat. Ať si ty formuláře vyplní.
+
+Mezitím někdo sedí u kuchyňského stolu a v hlavě má melodii, která mu nedá pokoj. Má ji od babičky nebo z reklamy a zpívá ji špatně. Zabrouká ji stroji a ten, protože slyšel všechno, mu něco zabrouká zpátky. Není to ono, a tak to člověk změní. O půlnoci už je to jiná písnička. Pošle ji kamarádce, která ji zkazí, a někomu do Belému, kdo ji nezkazí. V tomhle příběhu není žádná královna, žádná firma ani licence a vlastně ani žádná esej. Víc jsme ani nechtěli. Prázdný list, který nepatří nikomu.
 
 *My už jsme na něj začali psát.*

@@ -514,5 +514,41 @@
       "source": "Wikipedie · rozsudek ze 17. prosince 1991",
       "note": "Sampl pocházel z písně Gilberta O’Sullivana Alone Again (Naturally). K trestnímu stíhání nedošlo. Své další album Biz Markie nazval All Samples Cleared!"
     }
+  },
+  "manifesto": {
+    "url": "https://openaccessmanifesto.wordpress.com/guerilla-open-access-manifesto/",
+    "title": "Guerilla Open Access Manifesto",
+    "en": {
+      "source": "Aaron Swartz · July 2008",
+      "note": "Swartz addressed people who had privileged access to academic literature. The question about AI is ours."
+    },
+    "cs": {
+      "source": "Aaron Swartz · červenec 2008",
+      "note": "Swartz se obracel na lidi s výsadním přístupem k odborné literatuře. Otázka o umělé inteligenci je naše."
+    }
+  },
+  "dow": {
+    "url": "https://www.diamm.ac.uk/documents/675/DowText_vol.pdf#page=12",
+    "title": "The Dow Partbooks · An introduction",
+    "en": {
+      "source": "John Milsom · Digital Image Archive of Medieval Music",
+      "note": "Milsom describes Dow’s changes to the music, the pieces found only in his copies and the printed red staves supplied under the Tallis and Byrd patent. See pages 7 and 12–13 of the PDF."
+    },
+    "cs": {
+      "source": "John Milsom · Digital Image Archive of Medieval Music",
+      "note": "Milsom popisuje Dowovy úpravy, skladby dochované jen v jeho opisech a papír s červenými osnovami, na jehož tisk se vztahovalo privilegium Tallise a Byrda. Viz strany 7 a 12–13 v PDF."
+    }
+  },
+  "experiments": {
+    "url": "https://x.com/cocktailpeanut/status/2132184049829502986",
+    "title": "Experiments in music production with AI",
+    "en": {
+      "source": "cocktail peanut · 13 December 2026",
+      "note": "The musician describes combining bossa nova and French house, and moving between several scales with D as the tonal centre. The account is a personal report."
+    },
+    "cs": {
+      "source": "cocktail peanut · 13. prosince 2026",
+      "note": "Muzikant popisuje vlastní pokusy s propojením bossa novy a francouzského housu i s přechody mezi několika stupnicemi se společným základním tónem D."
+    }
   }
 }

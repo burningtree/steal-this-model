@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 MIME = {".woff2": "font/woff2", ".webp": "image/webp"}
 WORDS_PER_MINUTE = {"en": 225, "cs": 210}
+STAFF = '<svg viewBox="0 0 680 116" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#cf341c" stroke-linecap="round"><path d="M 1 28 q 155 1.3 316 .1 t 361 -.1" stroke-width="1.4" /><path d="M 4 43 q 155 -0.7 316 .1 t 359 -.1" stroke-width="1.45" /><path d="M 2 58 q 155 1.1 316 .1 t 358 -.1" stroke-width="1.7" /><path d="M 1 73 q 155 -0.6 316 .1 t 362 -.1" stroke-width="1.5" /><path d="M 4 88 q 155 0.8 316 .1 t 357 -.1" stroke-width="1.7" /></svg>'
 SOURCE_LABEL = {"en": "Source", "cs": "Zdroj"}
 CITE = re.compile(r"\[\^(\w+)\]")
 
@@ -74,6 +75,8 @@ def essay(lang, order):
             contents.append(f'<li><a href="#{anchor}">{title}</a></li>')
         else:
             out.append(paragraph(block, lang, order))
+            if len(out) == 1:
+                out.append(f'<div class="paper-score empty" aria-hidden="true">{STAFF}</div>')
     return "\n".join(out), "".join(contents), round(words / WORDS_PER_MINUTE[lang])
 
 
@@ -102,7 +105,19 @@ def main():
     if len(set(order)) != len(order) or set(order) != set(sources):
         raise SystemExit(f"Cite every source exactly once. Check: {set(order) ^ set(sources) or 'repeats'}")
 
+    # The language switch and picture reuse both depend on matching block positions.
+    def layout(lang):
+        blocks = (ROOT / f"content/essay.{lang}.md").read_text("utf-8").strip().split("\n\n")
+        return [("picture", b.rsplit("](", 1)[-1]) if b.startswith("![") else
+                "heading" if b.startswith("## ") else "quote" if b.startswith("> ") else "p"
+                for b in blocks]
+
+    if layout("en") != layout("cs"):
+        raise SystemExit("Match the paragraphs, headings and illustrations in English and Czech.")
+
     values = {
+        "staff": STAFF,
+        "melody": (ROOT / "melody.js").read_text("utf-8").rstrip(),
         "sources": "\n".join(source_item(n, key) for n, key in enumerate(order, 1)),
         "font-licences": html.escape((ROOT / "assets/FONT-LICENCES.txt").read_text("utf-8")),
     }
