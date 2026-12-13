@@ -13,6 +13,41 @@ ROOT = Path(__file__).resolve().parent
 MIME = {".woff2": "font/woff2", ".webp": "image/webp"}
 WORDS_PER_MINUTE = {"en": 225, "cs": 210}
 SOURCE_LABEL = {"en": "Source", "cs": "Zdroj"}
+MBUBE = "https://www.youtube.com/watch?v=KOoyDZSQbXw"
+PLAYERS = {
+    "mbube": {
+        "en": {
+            "title": "Mbube",
+            "by": "Solomon Linda’s Original Evening Birds · Johannesburg, 1939",
+            "state": "Locked here until 31 December 2039",
+            "link": "Listen on YouTube",
+        },
+        "cs": {
+            "title": "Mbube",
+            "by": "Solomon Linda’s Original Evening Birds · Johannesburg, 1939",
+            "state": "Tady pod zámkem do 31. prosince 2039",
+            "link": "Poslechnout na YouTube",
+        },
+    },
+    "tallis": {
+        "en": {
+            "title": "O nata lux",
+            "by": "Thomas Tallis · London, 1575",
+            "play": "Play O nata lux",
+            "pause": "Pause O nata lux",
+            "alt": "Two empty staves. As the piece plays, its five voices are written onto them.",
+            "state": "Free. Sung by your browser.",
+        },
+        "cs": {
+            "title": "O nata lux",
+            "by": "Thomas Tallis · Londýn, 1575",
+            "play": "Přehrát O nata lux",
+            "pause": "Pozastavit O nata lux",
+            "alt": "Dvě prázdné osnovy. Jak skladba hraje, zapisuje se do nich jejích pět hlasů.",
+            "state": "Volné dílo. Zpívá váš prohlížeč.",
+        },
+    },
+}
 CITE = re.compile(r"\[\^(\w+)\]")
 
 sources = json.loads((ROOT / "content/sources.json").read_text("utf-8"))
@@ -51,6 +86,33 @@ def paragraph(text, lang, order):
     return f"<p>{text}</p>"
 
 
+def player(name, lang):
+    """A piece the page can play, or an empty stave for one it may not."""
+    words = {key: html.escape(tidy(value, lang)) for key, value in PLAYERS[name][lang].items()}
+    head = (
+        f'<div class="piece"><div class="piece-title">{words["title"]}</div>'
+        f'<div class="piece-by">{words["by"]}</div></div>'
+    )
+    if name == "mbube":
+        return (
+            '<div class="player locked"><div class="player-head"><span class="disc" aria-hidden="true">'
+            '<svg viewBox="0 0 24 24"><rect x="5.5" y="10.5" width="13" height="9" rx="1.2"/>'
+            '<path d="M8.5 10.5V7.6a3.5 3.5 0 0 1 7 0v2.9"/></svg></span>'
+            f'{head}</div><div class="stave" aria-hidden="true"></div>'
+            f'<div class="player-foot"><span>{words["state"]}</span>'
+            f'<a href="{MBUBE}" target="_blank" rel="noopener noreferrer">{words["link"]}</a></div></div>'
+        )
+    return (
+        '<div class="player"><div class="player-head">'
+        f'<button type="button" class="disc play" aria-label="{words["play"]}" '
+        f'data-play="{words["play"]}" data-pause="{words["pause"]}">'
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8.5 5.8v12.4L18.6 12z"/>'
+        '<path class="i-pause" d="M8 6h3v12H8zM13.4 6h3v12h-3z"/></svg></button>'
+        f'{head}</div><canvas class="score" role="img" aria-label="{words["alt"]}"></canvas>'
+        f'<div class="player-foot"><span>{words["state"]}</span><span class="clock"></span></div></div>'
+    )
+
+
 def essay(lang, order):
     """Render one language. Returns its HTML and reading time in minutes."""
     blocks = (ROOT / f"content/essay.{lang}.md").read_text("utf-8").strip().split("\n\n")
@@ -64,6 +126,10 @@ def essay(lang, order):
             tail = "" if lang != "en" else f' loading="lazy" src="{asset(name)}"'
             out.append(f'<figure><img class="ink" {attrs}alt="{html.escape(alt)}" width="1942" height="809"{tail}></figure>')
             pictures += 1
+            continue
+        piece = re.fullmatch(r"\{\{player:(\w+)\}\}", block)
+        if piece:
+            out.append(player(piece[1], lang))
             continue
         words += len(CITE.sub("", block).split())
         if block.startswith("> "):
@@ -101,6 +167,7 @@ def main():
         raise SystemExit(f"Cite every source exactly once. Check: {set(order) ^ set(sources) or 'repeats'}")
 
     values = {
+        "notes": (ROOT / "content/o-nata-lux.json").read_text("utf-8").replace("\n", ""),
         "sources": "\n".join(source_item(n, key) for n, key in enumerate(order, 1)),
         "font-licences": html.escape((ROOT / "assets/FONT-LICENCES.txt").read_text("utf-8")),
     }

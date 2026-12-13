@@ -167,18 +167,6 @@
       "note": "Nejvyšší soud se odmítl zabývat rozsudkem, podle kterého musí být autorem člověk. Díla, na kterých se podílel člověk i stroj, mohou být zčásti chráněna."
     }
   },
-  "melodies": {
-    "url": "https://allthemusic.info/",
-    "title": "All the Music",
-    "en": {
-      "source": "Damien Riehl and Noah Rubin · 2020",
-      "note": "The project and its dataset. Lawyers doubt that it would decide a real infringement case."
-    },
-    "cs": {
-      "source": "Damien Riehl a Noah Rubin · 2020",
-      "note": "Projekt a jeho data. Právníci pochybují, že by rozhodl skutečný spor o porušení práv."
-    }
-  },
   "udio": {
     "url": "https://www.clickorlando.com/business/2025/11/02/ai-song-generator-udio-offers-brief-window-for-downloads-after-universal-settlement-upsets-users/",
     "title": "AI song generator Udio offers brief window for downloads",
@@ -189,18 +177,6 @@
     "cs": {
       "source": "Associated Press · 2. listopadu 2025",
       "note": "Udio po dohodě s Universalem zastavilo stahování a potom ho na čtyřicet osm hodin povolilo."
-    }
-  },
-  "suno": {
-    "url": "https://thenextweb.com/news/suno-v6-warner-bmg-believe-licensed-models",
-    "title": "Suno launches AI music models trained on licensed Warner and BMG catalogue",
-    "en": {
-      "source": "The Next Web · 2026",
-      "note": "The new models replace the earlier ones under an agreement that followed the Warner settlement."
-    },
-    "cs": {
-      "source": "The Next Web · 2026",
-      "note": "Nové modely nahrazují ty dřívější podle dohody, která následovala po vyrovnání s Warnerem."
     }
   },
   "remix": {
@@ -261,6 +237,306 @@
     "cs": {
       "source": "Wikipedie",
       "note": "O neúspěchu sbírky Cantiones z roku 1575, petici z roku 1577 a Byrdově hudbě pro katolíky, kteří se scházeli potají."
+    }
+  },
+  "roman": {
+    "url": "https://www.metmuseum.org/essays/roman-copies-of-greek-statues",
+    "title": "Roman Copies of Greek Statues",
+    "en": {
+      "source": "Metropolitan Museum of Art",
+      "note": "How Greek bronzes were lost and how Roman marble copies preserved their appearance."
+    },
+    "cs": {
+      "source": "Metropolitní muzeum v New Yorku",
+      "note": "Jak se řecké bronzy ztratily a jak jejich podobu zachovaly římské mramorové kopie."
+    }
+  },
+  "nosferatu": {
+    "url": "https://www.mentalfloss.com/entertainment/movies/how-nosferatu-vampire-movie-went-worldwide",
+    "title": "How Nosferatu went worldwide",
+    "en": {
+      "source": "Mental Floss",
+      "note": "Florence Stoker’s lawsuit, the 1925 order to destroy the film and the prints that had already left Germany."
+    },
+    "cs": {
+      "source": "Mental Floss",
+      "note": "Žaloba Florence Stokerové, příkaz ke zničení filmu z roku 1925 a kopie, které už mezitím opustily Německo."
+    }
+  },
+  "disney": {
+    "url": "https://web.law.duke.edu/cspd/mickey/",
+    "title": "Mickey, Disney and the Public Domain: a 95-year love triangle",
+    "en": {
+      "source": "Duke University · Center for the Study of the Public Domain",
+      "note": "On the stories Disney took from the public domain and its part in the 1998 extension. The centre notes that the lobbying was much broader than Disney."
+    },
+    "cs": {
+      "source": "Duke University · Centrum pro studium volných děl",
+      "note": "O příbězích, které si Disney vzal z volných děl, a o jeho podílu na prodloužení ochrany v roce 1998. Centrum upozorňuje, že lobbistů bylo mnohem víc."
+    }
+  },
+  "opera": {
+    "url": "https://www.nber.org/papers/w26885",
+    "title": "Copyright and Creativity: Evidence from Italian Opera During the Napoleonic Age",
+    "en": {
+      "source": "Michela Giorcelli and Petra Moser · NBER · 2020",
+      "note": "The authors estimate that basic copyright raised the number and quality of new operas, and found no evidence of comparable benefits from longer terms."
+    },
+    "cs": {
+      "source": "Michela Giorcelli a Petra Moser · NBER · 2020",
+      "note": "Podle odhadu autorek zvýšila základní ochrana počet i kvalitu nových oper. Doklady o srovnatelném přínosu delší ochrany nenašly."
+    }
+  },
+  "fashion": {
+    "url": "https://virginialawreview.org/articles/piracy-paradox-innovation-and-intellectual-property-fashion-design/",
+    "title": "The Piracy Paradox",
+    "en": {
+      "source": "Kal Raustiala and Christopher Sprigman · Virginia Law Review · 2006",
+      "note": "Why fashion stays inventive although its designs are copied freely. Trademarks still protect the labels, and other legal scholars dispute the argument."
+    },
+    "cs": {
+      "source": "Kal Raustiala a Christopher Sprigman · Virginia Law Review · 2006",
+      "note": "Proč je móda pořád vynalézavá, i když se její střihy volně kopírují. Značky chrání známkové právo a jiní právníci s tím výkladem nesouhlasí."
+    }
+  },
+  "covers": {
+    "url": "https://www.copyright.gov/circs/circ73a.pdf",
+    "title": "Compulsory License for Making and Distributing Phonorecords",
+    "en": {
+      "source": "US Copyright Office · Circular 73A",
+      "note": "The present form of the rule from 1909. It applies once a song has been released on a recording, and it doesn’t allow changes to the song’s basic melody or character. PDF."
+    },
+    "cs": {
+      "source": "Americký úřad pro autorské právo · Circular 73A",
+      "note": "Dnešní podoba pravidla z roku 1909. Platí od chvíle, kdy píseň vyšla na nahrávce, a nedovoluje měnit základní melodii ani povahu písně. PDF."
+    }
+  },
+  "watchtower": {
+    "url": "https://en.wikipedia.org/wiki/All_Along_the_Watchtower",
+    "title": "All Along the Watchtower",
+    "en": {
+      "source": "Wikipedia",
+      "note": "On Hendrix’s version and its influence on Dylan’s concerts."
+    },
+    "cs": {
+      "source": "Wikipedie",
+      "note": "O Hendrixově verzi a o tom, jak ovlivnila Dylanovy koncerty."
+    }
+  },
+  "mbube": {
+    "url": "https://www.dailymaverick.co.za/article/2022-06-07-in-the-copyright-jungle-the-lion-sleeps-tonight/",
+    "title": "In the copyright jungle, the lion sleeps tonight",
+    "en": {
+      "source": "Daily Maverick · 7 June 2022",
+      "note": "On Mbube entering the public domain in South Africa. Later versions of the song have their own owners."
+    },
+    "cs": {
+      "source": "Daily Maverick · 7. června 2022",
+      "note": "O tom, jak se Mbube stala v Jihoafrické republice volným dílem. Pozdější verze písně mají vlastní majitele."
+    }
+  },
+  "recordings": {
+    "url": "https://www.copyright.gov/music-modernization/pre1972-soundrecordings/",
+    "title": "Protection for pre-1972 sound recordings",
+    "en": {
+      "source": "US Copyright Office",
+      "note": "Recordings first published between 1923 and 1946 are protected for 95 years and five more. For a record from 1939 that means the end of 2039."
+    },
+    "cs": {
+      "source": "Americký úřad pro autorské právo",
+      "note": "Nahrávky vydané v letech 1923 až 1946 jsou chráněné 95 let a k tomu dalších pět. U desky z roku 1939 to vychází na konec roku 2039."
+    }
+  },
+  "sarony": {
+    "url": "https://www.law.cornell.edu/supremecourt/text/111/53",
+    "title": "Burrow-Giles Lithographic Co. v. Sarony",
+    "en": {
+      "source": "US Supreme Court · 17 March 1884",
+      "note": "The photograph is Oscar Wilde No. 18. The printer argued that a photograph is a mechanical reproduction without an author."
+    },
+    "cs": {
+      "source": "Nejvyšší soud USA · 17. března 1884",
+      "note": "Jde o snímek Oscar Wilde č. 18. Tiskárna tvrdila, že fotografie je mechanická reprodukce bez autora."
+    }
+  },
+  "courts": {
+    "url": "https://www.osler.com/en/insights/updates/german-and-u-k-courts-diverge-on-whether-ai-models-infringe-copyright/",
+    "title": "German and UK courts diverge on whether AI models infringe copyright",
+    "en": {
+      "source": "Osler · November 2025",
+      "note": "A law firm’s comparison of Getty Images v. Stability AI in London and GEMA v. OpenAI in Munich."
+    },
+    "cs": {
+      "source": "Osler · listopad 2025",
+      "note": "Právnická firma srovnává londýnský spor Getty Images v. Stability AI a mnichovský spor GEMA v. OpenAI."
+    }
+  },
+  "anthropic": {
+    "url": "https://techcrunch.com/2026/07/20/anthropics-landmark-1.5b-copyright-settlement-is-approved/",
+    "title": "Anthropic’s landmark $1.5B copyright settlement is approved",
+    "en": {
+      "source": "TechCrunch · 20 July 2026",
+      "note": "Anthropic didn’t admit liability. An earlier ruling had found that training on lawfully acquired books was fair use and that keeping a pirated library wasn’t."
+    },
+    "cs": {
+      "source": "TechCrunch · 20. července 2026",
+      "note": "Anthropic svou odpovědnost neuznal. Soud předtím rozhodl, že učit model na řádně získaných knihách je v pořádku, držet si pirátskou knihovnu ne."
+    }
+  },
+  "venice": {
+    "url": "https://engelsbergideas.com/notebook/durer-in-venice/",
+    "title": "Dürer in Venice",
+    "en": {
+      "source": "Engelsberg Ideas",
+      "note": "A short account of the complaint and its outcome. Historians disagree about the dates, and the story rests mainly on Vasari."
+    },
+    "cs": {
+      "source": "Engelsberg Ideas",
+      "note": "Stručně o stížnosti a o tom, jak dopadla. Historici se přou o datování a příběh stojí hlavně na Vasarim."
+    }
+  },
+  "durer": {
+    "url": "https://exhibitions.psu.edu/s/recent-acquisitions/item/4791",
+    "title": "Angel Appearing to Joachim, from the Life of the Virgin",
+    "en": {
+      "source": "Palmer Museum of Art · Penn State",
+      "note": "On Raimondi’s copies, the silence of the Venetian archives and the full text of Dürer’s warning of 1511."
+    },
+    "cs": {
+      "source": "Palmer Museum of Art · Penn State",
+      "note": "O Raimondiho kopiích, o mlčení benátských archivů a celé znění Dürerova varování z roku 1511."
+    }
+  },
+  "rutkowski": {
+    "url": "https://www.technologyreview.com/2022/09/16/1059598/this-artist-is-dominating-ai-generated-art-and-hes-not-happy-about-it/",
+    "title": "This artist is dominating AI-generated art. And he’s not happy about it.",
+    "en": {
+      "source": "MIT Technology Review · 16 September 2022",
+      "note": "Rutkowski’s own account of finding pictures under his name. The count of 93,000 comes from the website Lexica."
+    },
+    "cs": {
+      "source": "MIT Technology Review · 16. září 2022",
+      "note": "Rutkowski sám popisuje, jak pod svým jménem našel cizí obrázky. Číslo 93 tisíc pochází z webu Lexica."
+    }
+  },
+  "stable": {
+    "url": "https://spectrum.ieee.org/stable-diffusion",
+    "title": "Stable Diffusion 1.5 and child sexual abuse material",
+    "en": {
+      "source": "IEEE Spectrum · 2024",
+      "note": "Two AI safety researchers on how the model was misused, what was found in its training data and its removal from Hugging Face. They argue against releasing such models openly."
+    },
+    "cs": {
+      "source": "IEEE Spectrum · 2024",
+      "note": "Dva odborníci na bezpečnost umělé inteligence o zneužívání modelu, o nálezech v jeho trénovacích datech a o jeho zmizení z Hugging Face. Oni sami jsou proti volnému vydávání takových modelů."
+    }
+  },
+  "tallis": {
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=949",
+    "title": "O nata lux de lumine",
+    "en": {
+      "source": "Thomas Tallis · 1575 · Mutopia Project",
+      "note": "The score in an edition typed by David Wake and dedicated to the public domain under CC0."
+    },
+    "cs": {
+      "source": "Thomas Tallis · 1575 · Mutopia Project",
+      "note": "Noty, které přepsal David Wake a pod CC0 je věnoval všem."
+    }
+  },
+  "napster": {
+    "url": "https://www.nber.org/digest/feb12/copyright-protection-and-quality-recorded-music-napster",
+    "title": "Copyright Protection and the Quality of Recorded Music Since Napster",
+    "en": {
+      "source": "Joel Waldfogel · NBER · 2012",
+      "note": "Two of the three measures suggest that quality rose after 1999. Making and releasing music also became cheaper, and the author says nobody can know what would have been made without file sharing."
+    },
+    "cs": {
+      "source": "Joel Waldfogel · NBER · 2012",
+      "note": "Podle dvou ze tří měřítek kvalita po roce 1999 dokonce rostla. Natáčet a vydávat hudbu ale mezitím také zlevnilo a autor říká, že nikdo neví, co by vzniklo bez sdílení souborů."
+    }
+  },
+  "reissues": {
+    "url": "https://clirdlf.github.io/publications/reports/pub133/",
+    "title": "Survey of Reissues of U.S. Recordings",
+    "en": {
+      "source": "Tim Brooks · Council on Library and Information Resources and Library of Congress · 2005",
+      "note": "Figures for reissues on CD from a sample of 1,500 recordings issued between 1890 and 1964. The study predates streaming."
+    },
+    "cs": {
+      "source": "Tim Brooks · Council on Library and Information Resources a Knihovna Kongresu · 2005",
+      "note": "Údaje o reedicích na CD ze vzorku 1 500 nahrávek vydaných v letech 1890 až 1964. Studie vznikla před nástupem streamování."
+    }
+  },
+  "realbook": {
+    "url": "https://99percentinvisible.org/episode/438-the-real-book/",
+    "title": "The Real Book",
+    "en": {
+      "source": "99% Invisible · 2021",
+      "note": "The story of the illegal book and of the licensed edition that followed in 2004. While it was illegal, the composers in it weren’t paid."
+    },
+    "cs": {
+      "source": "99% Invisible · 2021",
+      "note": "Příběh nelegální knihy i licencovaného vydání z roku 2004. Dokud byla nelegální, skladatelé z ní nic neměli."
+    }
+  },
+  "million": {
+    "url": "http://millionsongdataset.com/",
+    "title": "Million Song Dataset",
+    "en": {
+      "source": "Columbia University and The Echo Nest · 2011",
+      "note": "It contains measurements and descriptions of a million tracks, and no audio."
+    },
+    "cs": {
+      "source": "Columbia University a The Echo Nest · 2011",
+      "note": "Obsahuje změřené vlastnosti a popisy milionu skladeb, zvuk ne."
+    }
+  },
+  "willetts": {
+    "url": "https://www.amacad.org/publication/daedalus/pop-music-pirate-hunters",
+    "title": "Pop music pirate hunters",
+    "en": {
+      "source": "Adrian Johns · Dædalus · 2002",
+      "note": "A historian’s account of the sheet music war of 1902 to 1906. Willetts was convicted of conspiracy. The pirates also pushed the publishers into bringing out cheap editions."
+    },
+    "cs": {
+      "source": "Adrian Johns · Dædalus · 2002",
+      "note": "Historik o válce o noty z let 1902 až 1906. Willetts byl odsouzen za spolčení. Piráti také donutili vydavatele, aby začali vydávat levné noty."
+    }
+  },
+  "belem": {
+    "url": "https://theworld.org/stories/2016/08/02/brazil-how-make-profit-giving-music-away",
+    "title": "In Brazil, how to make a profit by giving music away",
+    "en": {
+      "source": "The World",
+      "note": "On the musicians of Belém, who earn their living from live shows."
+    },
+    "cs": {
+      "source": "The World",
+      "note": "O hudebnících z Belému, kteří se živí koncerty."
+    }
+  },
+  "grey": {
+    "url": "https://en.wikipedia.org/wiki/The_Grey_Album",
+    "title": "The Grey Album",
+    "en": {
+      "source": "Wikipedia",
+      "note": "On the protest of 24 February 2004 and McCartney’s remark of 2011. The number of downloads is an estimate, and the organisers wanted a statutory licence for sampling, not an end to copyright."
+    },
+    "cs": {
+      "source": "Wikipedie",
+      "note": "O protestu z 24. února 2004 a McCartneyho poznámce z roku 2011. Počet stažení je odhad a organizátoři chtěli spíš zákonnou licenci na samplování než konec autorského práva."
+    }
+  },
+  "acemusic": {
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE",
+    "title": "ACE Music v1 Flash Community License",
+    "en": {
+      "source": "TimeDomain · December 2026",
+      "note": "Section 5.3. The company claims no rights in the music itself. Its own model, the models derived from it and tools that detect AI music are exempt from the ban."
+    },
+    "cs": {
+      "source": "TimeDomain · prosinec 2026",
+      "note": "Článek 5.3. Na samotnou hudbu si firma práva nedělá. Zákaz se netýká jejího vlastního modelu, modelů z něj odvozených a nástrojů na rozpoznávání umělé hudby."
     }
   }
 }
