@@ -192,15 +192,15 @@
     }
   },
   "judgment": {
-    "url": "https://www.musicbusinessworldwide.com/files/2026/04/DEFAULT-JUDGMENT-.pdf",
-    "title": "Atlantic Recording Corporation et al. v. Anna’s Archive",
+    "url": "https://torrentfreak.com/annas-archive-loses-322-million-spotify-piracy-case-without-a-fight/",
+    "title": "Anna’s Archive loses $322 million Spotify piracy case without a fight",
     "en": {
-      "source": "US District Court · Southern District of New York · 14 April 2026",
-      "note": "The default judgment awards $300 million to Spotify and $22.2 million to the record companies. It concerns copyright infringement and circumvention. PDF, eight pages."
+      "source": "TorrentFreak · 15 April 2026",
+      "note": "A report on the default judgment of the court in New York, with a link to its text. Nobody appeared for the defence, and the people behind the site are still unidentified."
     },
     "cs": {
-      "source": "Federální soud pro jižní obvod New Yorku · 14. dubna 2026",
-      "note": "Rozsudek pro zmeškání přiznává 300 milionů dolarů Spotify a 22,2 milionu nahrávacím společnostem. Týká se porušení autorských práv a obcházení ochrany. PDF, osm stran."
+      "source": "TorrentFreak · 15. dubna 2026",
+      "note": "Zpráva o rozsudku newyorského soudu s odkazem na jeho text. Obhajoba se k soudu nedostavila a lidé, kteří za webem stojí, zůstávají neznámí."
     }
   },
   "jstor": {
@@ -287,18 +287,6 @@
       "note": "Podle odhadu autorek zvýšila základní ochrana počet i kvalitu nových oper. Doklady o srovnatelném přínosu delší ochrany nenašly."
     }
   },
-  "fashion": {
-    "url": "https://virginialawreview.org/articles/piracy-paradox-innovation-and-intellectual-property-fashion-design/",
-    "title": "The Piracy Paradox",
-    "en": {
-      "source": "Kal Raustiala and Christopher Sprigman · Virginia Law Review · 2006",
-      "note": "Why fashion stays inventive although its designs are copied freely. Trademarks still protect the labels, and other legal scholars dispute the argument."
-    },
-    "cs": {
-      "source": "Kal Raustiala a Christopher Sprigman · Virginia Law Review · 2006",
-      "note": "Proč je móda pořád vynalézavá, i když se její střihy volně kopírují. Značky chrání známkové právo a jiní právníci s tím výkladem nesouhlasí."
-    }
-  },
   "covers": {
     "url": "https://www.copyright.gov/circs/circ73a.pdf",
     "title": "Compulsory License for Making and Distributing Phonorecords",
@@ -321,18 +309,6 @@
     "cs": {
       "source": "Wikipedie",
       "note": "O Hendrixově verzi a o tom, jak ovlivnila Dylanovy koncerty."
-    }
-  },
-  "mbube": {
-    "url": "https://www.dailymaverick.co.za/article/2022-06-07-in-the-copyright-jungle-the-lion-sleeps-tonight/",
-    "title": "In the copyright jungle, the lion sleeps tonight",
-    "en": {
-      "source": "Daily Maverick · 7 June 2022",
-      "note": "On Mbube entering the public domain in South Africa. Later versions of the song have their own owners."
-    },
-    "cs": {
-      "source": "Daily Maverick · 7. června 2022",
-      "note": "O tom, jak se Mbube stala v Jihoafrické republice volným dílem. Pozdější verze písně mají vlastní majitele."
     }
   },
   "recordings": {
@@ -431,18 +407,6 @@
       "note": "Dva odborníci na bezpečnost umělé inteligence o zneužívání modelu, o nálezech v jeho trénovacích datech a o jeho zmizení z Hugging Face. Oni sami jsou proti volnému vydávání takových modelů."
     }
   },
-  "tallis": {
-    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=949",
-    "title": "O nata lux de lumine",
-    "en": {
-      "source": "Thomas Tallis · 1575 · Mutopia Project",
-      "note": "The score in an edition typed by David Wake and dedicated to the public domain under CC0."
-    },
-    "cs": {
-      "source": "Thomas Tallis · 1575 · Mutopia Project",
-      "note": "Noty, které přepsal David Wake a pod CC0 je věnoval všem."
-    }
-  },
   "napster": {
     "url": "https://www.nber.org/digest/feb12/copyright-protection-and-quality-recorded-music-napster",
     "title": "Copyright Protection and the Quality of Recorded Music Since Napster",
@@ -479,18 +443,6 @@
       "note": "Příběh nelegální knihy i licencovaného vydání z roku 2004. Dokud byla nelegální, skladatelé z ní nic neměli."
     }
   },
-  "million": {
-    "url": "http://millionsongdataset.com/",
-    "title": "Million Song Dataset",
-    "en": {
-      "source": "Columbia University and The Echo Nest · 2011",
-      "note": "It contains measurements and descriptions of a million tracks, and no audio."
-    },
-    "cs": {
-      "source": "Columbia University a The Echo Nest · 2011",
-      "note": "Obsahuje změřené vlastnosti a popisy milionu skladeb, zvuk ne."
-    }
-  },
   "willetts": {
     "url": "https://www.amacad.org/publication/daedalus/pop-music-pirate-hunters",
     "title": "Pop music pirate hunters",
@@ -515,18 +467,6 @@
       "note": "O hudebnících z Belému, kteří se živí koncerty."
     }
   },
-  "grey": {
-    "url": "https://en.wikipedia.org/wiki/The_Grey_Album",
-    "title": "The Grey Album",
-    "en": {
-      "source": "Wikipedia",
-      "note": "On the protest of 24 February 2004 and McCartney’s remark of 2011. The number of downloads is an estimate, and the organisers wanted a statutory licence for sampling, not an end to copyright."
-    },
-    "cs": {
-      "source": "Wikipedie",
-      "note": "O protestu z 24. února 2004 a McCartneyho poznámce z roku 2011. Počet stažení je odhad a organizátoři chtěli spíš zákonnou licenci na samplování než konec autorského práva."
-    }
-  },
   "acemusic": {
     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE",
     "title": "ACE Music v1 Flash Community License",
@@ -537,6 +477,18 @@
     "cs": {
       "source": "TimeDomain · prosinec 2026",
       "note": "Článek 5.3. Na samotnou hudbu si firma práva nedělá. Zákaz se netýká jejího vlastního modelu, modelů z něj odvozených a nástrojů na rozpoznávání umělé hudby."
+    }
+  },
+  "illich": {
+    "url": "https://en.wikipedia.org/wiki/Tools_for_Conviviality",
+    "title": "Tools for Conviviality",
+    "en": {
+      "source": "Wikipedia · on Ivan Illich’s book of 1973",
+      "note": "Illich called the first kind convivial tools. He also wanted limits on how powerful tools could become, and he might well have been suspicious of this one."
+    },
+    "cs": {
+      "source": "Wikipedie · o knize Ivana Illiche z roku 1973",
+      "note": "Prvnímu druhu říkal Illich konviviální nástroje. Chtěl také, aby moc nástrojů měla meze, a k tomuhle by možná byl nedůvěřivý."
     }
   }
 }

@@ -149,23 +149,6 @@ html[lang=cs] .deck{font-size:clamp(1.28rem,1.88vw,1.86rem);line-height:1.28}
 @media(max-width:950px){html[lang=cs] .prose{font-size:1.2rem}html[lang=cs] .deck{font-size:1.24rem}}
 @media(max-width:730px){html[lang=cs] .prose{font-size:1.13rem;line-height:1.62}html[lang=cs] .deck{font-size:clamp(1.18rem,5vw,1.45rem)}}
 @media(max-width:560px){.mast .save{display:none}}
-.player{hyphens:manual;margin:1.9em 0 2em;padding:1.05rem 0 .95rem;border-top:1.4px solid var(--ink);border-bottom:1px solid var(--ink);font:500 .94rem/1.4 var(--ui);letter-spacing:-.01em}
-.player-head,.player-foot{display:flex;align-items:center;gap:1rem}
-.player-foot{justify-content:space-between;flex-wrap:wrap;gap:.2rem 1.4rem;color:var(--muted);font-size:.88rem}
-.player-foot a{color:var(--darkred);font-weight:600;padding:.35rem 0}
-.piece-title{font:italic 400 1.6rem/1.1 var(--display);letter-spacing:-.02em}
-.piece-by{color:var(--muted);font-size:.88rem;margin-top:.22rem}
-.disc{flex:none;display:grid;place-items:center;width:3.1rem;height:3.1rem;border-radius:50%;border:1.4px solid var(--ink)}
-.disc svg{width:1.5rem;height:1.5rem;display:block}
-.locked .disc svg{fill:none;stroke:currentColor;stroke-width:1.5}
-.play{background:var(--red);border-color:var(--red);color:#fff;transition:background .2s}
-.play:hover{background:var(--darkred);border-color:var(--darkred)}
-.play svg{fill:currentColor}
-.play .i-pause,.play.on .i-play{display:none}
-.play.on .i-pause{display:inline}
-.stave{height:49px;margin:1.6rem 0 1.5rem;background:repeating-linear-gradient(var(--rule) 0 1px,transparent 1px 12px)}
-.score{display:block;width:100%;height:190px;margin:.9rem 0 .7rem}
-.clock{font-variant-numeric:tabular-nums}
 .closing p a{font-weight:600}
 </style><script id="lang-init">(()=>{let l;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('essay-lang')}catch(e){}
 if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'cs':'en';document.documentElement.lang=l==='cs'?'cs':'en-GB'})()</script></head>
@@ -182,7 +165,7 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
 </div><img class="ink" alt="A flock of vinyl records flies out of a gramophone horn and turns into birds." data-cs-alt="Hejno gramofonových desek vylétá z trouby gramofonu a mění se v ptáky." width="1254" height="1254" fetchpriority="high" src="{{asset:gramophone.webp}}"></header>
 <div id="essay"><div class="prose" data-l="en">{{essay:en}}</div>
 <div class="prose" data-l="cs" lang="cs">{{essay:cs}}</div></div></article>
-<section class="endmatter"><div class="closing" data-l="en"><h2>Don’t ask.</h2><p>Copy something you love and put it in somebody’s hands. Let your own work go without conditions. Build on what you hear and say where you heard it. When someone makes something you can’t do without, pay them for the next one.</p><p>You can start with this essay. The text, the pictures and the code are yours under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0</a>. Translate it, rewrite it, take it apart, argue with it.</p></div><div class="closing" data-l="cs" lang="cs"><h2>Neptejte se.</h2><p>Zkopírujte něco, co máte rádi, a dejte to někomu do ruky. Vlastní práci pusťte do světa bez podmínek. Stavte na tom, co slyšíte, a říkejte, kde jste to slyšeli. A když někdo vytvoří něco, bez čeho se neobejdete, zaplaťte mu za to další.</p><p>Začít můžete touhle esejí. Text, obrázky i kód jsou vaše pod <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.cs" rel="license">CC0</a>. Přeložte ji, přepište, rozeberte, hádejte se s ní.</p></div></section>
+<section class="endmatter"><div class="closing" data-l="en"><h2>Don’t ask.</h2><p>Copy something you love and put it in somebody’s hands. Build on it and say where you heard it. When someone makes something you can’t do without, pay them for the next one.</p><p>You can start with this essay. The text, the pictures and the code are yours under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0</a>. Translate it, rewrite it, take it apart, argue with it.</p></div><div class="closing" data-l="cs" lang="cs"><h2>Neptejte se.</h2><p>Zkopírujte něco, co máte rádi, a dejte to někomu do ruky. Stavte na tom a říkejte, kde jste to slyšeli. A když někdo vytvoří něco, bez čeho se neobejdete, zaplaťte mu za to další.</p><p>Začít můžete touhle esejí. Text, obrázky i kód jsou vaše pod <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.cs" rel="license">CC0</a>. Přeložte ji, přepište, rozeberte, hádejte se s ní.</p></div></section>
 </main>
 <footer class="bottom wrap"><p><span data-l="en">No rights reserved (CC0), except that the fonts keep their own open licence. Illustrations generated with AI.</span><span data-l="cs" lang="cs">Žádná práva vyhrazena (CC0), jen písma mají vlastní otevřenou licenci. Ilustrace vytvořila umělá inteligence.</span></p><nav aria-label="More" data-cs-aria-label="Další"><button type="button" class="save" title="Download the complete illustrated essay as an offline HTML file" data-cs-title="Stáhnout celou ilustrovanou esej jako soubor HTML pro čtení bez připojení"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7.5" width="12.8" height="13.8" rx="1.9"/><path d="M5 16.4H4.4A1.5 1.5 0 0 1 3 15V4.5a1.8 1.8 0 0 1 1.8-1.8H14a1.6 1.6 0 0 1 1.6 1.6v.4"/></svg><span aria-live="polite" class="savelabel">Keep a copy</span></button><button type="button" class="textbutton" data-sources aria-haspopup="dialog"><span data-l="en">Sources</span><span data-l="cs" lang="cs">Zdroje</span></button><a href="#top"><span data-l="en">Back to top</span><span data-l="cs" lang="cs">Zpět nahoru</span></a></nav></footer>
 <dialog class="info" id="sources" aria-labelledby="source-title">
@@ -245,7 +228,6 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
     const top = inside ? from[at].getBoundingClientRect().top : 0;
     root.lang = lang === 'cs' ? 'cs' : 'en-GB';
     applyLang();
-    show();
     if (inside) {
       const to = document.querySelectorAll('.prose[data-l='+(isCs()?'cs':'en')+'] > *')[at];
       window.scrollBy({top: to.getBoundingClientRect().top - Math.max(top, -to.offsetHeight + 80), behavior:'instant'});
@@ -256,93 +238,6 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
   }
   langButtons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
   applyLang();
-  // O nata lux: five voices as [midi pitch, start, length], counted in crotchets
-  const notes = {{notes}};
-  const beat = 60/78, length = 123*beat;
-  const plays = [...document.querySelectorAll('.play')], scores = [...document.querySelectorAll('.score')];
-  let sound = null;
-  const time = () => sound ? Math.min(length, Math.max(0, sound.ctx.currentTime - sound.start)) : 0;
-  const playing = () => !!sound && !sound.held && time() < length;
-  function choir(ctx) {
-    const out = ctx.createDynamicsCompressor(), dry = ctx.createGain(), wet = ctx.createGain(), hall = ctx.createConvolver();
-    const size = Math.round(ctx.sampleRate*2.6), echo = ctx.createBuffer(2, size, ctx.sampleRate);
-    for (let c = 0; c < 2; c++) { const d = echo.getChannelData(c); for (let i = 0; i < size; i++) d[i] = (Math.random()*2-1)*Math.pow(1-i/size, 3.2) }
-    hall.buffer = echo; dry.gain.value = .75; wet.gain.value = .5;
-    dry.connect(out); hall.connect(wet).connect(out); out.connect(ctx.destination);
-    return [-.5,.45,-.15,.2,0].map((pan, v) => {
-      // a sung "ah": two formants over a soft low-pass
-      const a = ctx.createBiquadFilter(), b = ctx.createBiquadFilter(), top = ctx.createBiquadFilter(), side = ctx.createStereoPanner();
-      a.type = b.type = 'peaking'; a.frequency.value = v < 2 ? 820 : 640; a.gain.value = 9; a.Q.value = 2;
-      b.frequency.value = v < 2 ? 1200 : 1060; b.gain.value = 6; b.Q.value = 3;
-      top.type = 'lowpass'; top.frequency.value = 1900; side.pan.value = pan;
-      a.connect(b).connect(top).connect(side); side.connect(dry); side.connect(hall);
-      const sway = ctx.createOscillator(), depth = ctx.createGain();
-      sway.frequency.value = 4.6+v*.23; depth.gain.value = 5; sway.connect(depth); sway.start();
-      return {to: a, depth};
-    });
-  }
-  function sing(ctx, voice, pitch, at, long) {
-    const g = ctx.createGain(), end = at+long;
-    g.gain.setValueAtTime(0, at); g.gain.linearRampToValueAtTime(.05, at+.09);
-    g.gain.setValueAtTime(.05, Math.max(at+.1, end-.06)); g.gain.linearRampToValueAtTime(0, end+.14);
-    g.connect(voice.to);
-    for (const tune of [-6,5]) {
-      const o = ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = 440*Math.pow(2,(pitch-69)/12); o.detune.value = tune;
-      voice.depth.connect(o.detune); o.connect(g); o.start(at); o.stop(end+.2);
-    }
-  }
-  function begin() {
-    const ctx = new (window.AudioContext || window.webkitAudioContext)(), voices = choir(ctx);
-    const queue = notes.flatMap((part, v) => part.map(n => [n[1]*beat, v, n[0], n[2]*beat])).sort((x, y) => x[0]-y[0]);
-    sound = {ctx, start: ctx.currentTime+.15, held: false};
-    const mine = sound;
-    const feed = () => {
-      while (queue.length && mine.start+queue[0][0] < ctx.currentTime+3) { const [at, v, pitch, long] = queue.shift(); sing(ctx, voices[v], pitch, mine.start+at, long) }
-      if (ctx.currentTime > mine.start+length+3) { clearInterval(mine.timer); ctx.close(); if (sound === mine) { sound = null; full = true; show() } }
-    };
-    mine.timer = setInterval(feed, 500); feed();
-  }
-  let full = false;
-  function toggle() {
-    if (sound && time() >= length) { clearInterval(sound.timer); sound.ctx.close(); sound = null }
-    if (!sound) { full = false; begin() }
-    else { sound.held = !sound.held; sound.held ? sound.ctx.suspend() : sound.ctx.resume() }
-    frame();
-  }
-  const steps = [0,0,1,2,2,3,3,4,5,5,6,6];
-  function draw(canvas) {
-    const w = canvas.clientWidth, h = canvas.clientHeight, dpr = window.devicePixelRatio || 1;
-    if (!w) return;
-    if (canvas.width !== Math.round(w*dpr)) { canvas.width = Math.round(w*dpr); canvas.height = Math.round(h*dpr) }
-    const c = canvas.getContext('2d'), now = full ? length : time(), px = w/length, half = 7;
-    c.setTransform(dpr,0,0,dpr,0,0); c.clearRect(0,0,w,h);
-    const y = step => h/2-(step-35)*half; // 35 is middle C
-    c.fillStyle = '#a19f96';
-    for (const s of [25,27,29,31,33,37,39,41,43,45]) c.fillRect(0, Math.round(y(s)), w, 1);
-    for (const part of notes) for (const [pitch, at, long] of part) {
-      const from = at*beat, to = (at+long)*beat;
-      if (from > now || !now) continue;
-      c.fillStyle = now < to && now < length ? '#d43319' : '#171612';
-      c.fillRect(from*px, y(Math.floor(pitch/12)*7+steps[pitch%12])-2, Math.max(1.5, (Math.min(now,to)-from)*px-1), 5);
-    }
-  }
-  const clock = t => Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
-  function show() {
-    const on = playing();
-    plays.forEach(b => { b.classList.toggle('on', on); b.setAttribute('aria-label', on ? b.dataset.pause : b.dataset.play) });
-    document.querySelectorAll('.clock').forEach(el => el.textContent = (sound ? clock(time())+' / ' : '')+clock(length));
-    scores.forEach(draw);
-  }
-  let ticking = false;
-  function frame() {
-    show();
-    if (ticking || !playing()) return;
-    ticking = true;
-    requestAnimationFrame(() => { ticking = false; frame() });
-  }
-  plays.forEach(b => b.addEventListener('click', toggle));
-  window.addEventListener('resize', show);
-  show();
   const buttons = [...document.querySelectorAll('.save')];
   let timer;
   function keep() {
