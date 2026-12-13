@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf8f1">
+<title>Steal This Model — Public Copy</title>
+<meta name="description" content="How music came to be owned, who holds the keys, and why the lock won’t survive a machine that can learn. An anarchist history of intellectual property.">
+<meta property="og:title" content="Steal This Model"><meta property="og:description" content="How music came to be owned, who holds the keys, and why the lock won’t survive a machine that can learn.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20aria-hidden%3D%22true%22%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2221.5%22%20fill%3D%22%23171612%22%2F%3E%3Cg%20stroke%3D%22%23faf8f1%22%20stroke-width%3D%22.89%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M4.6%2019a18%2018%200%200%201%2014-14.4M8%2019A14.3%2014.3%200%200%201%2018.8%208M25.5%2039.2A18%2018%200%200%200%2039.6%2025M25%2036a14%2014%200%200%200%2011-11%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%229%22%20fill%3D%22%23f3411f%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%222%22%20fill%3D%22%23faf8f1%22%2F%3E%3C%2Fsvg%3E">
+<style>@font-face{font-family:'DM Sans';src:url({{asset:dm-sans.woff2}}) format('woff2');font-display:swap;font-weight:100 900;font-style:normal}
+@font-face{font-family:'DM Serif Display';src:url({{asset:dm-serif-display.woff2}}) format('woff2');font-display:swap;font-weight:400;font-style:normal}
+@font-face{font-family:'DM Serif Display';src:url({{asset:dm-serif-display-italic.woff2}}) format('woff2');font-display:swap;font-weight:400;font-style:italic}
+@font-face{font-family:'Newsreader';src:url({{asset:newsreader.woff2}}) format('woff2');font-display:swap;font-weight:400;font-style:normal}
+@font-face{font-family:'Newsreader';src:url({{asset:newsreader-italic.woff2}}) format('woff2');font-display:swap;font-weight:400;font-style:italic}
+:root {
+  --paper: #faf8f1;
+  --ink: #171612;
+  --red: #d43319;
+  --darkred:#b12a12;
+  --muted: #605e57;
+  --rule: #a19f96;
+  --book: Newsreader, Georgia, serif;
+  --display: 'DM Serif Display', Georgia, serif;
+  --ui: 'DM Sans', Helvetica, Arial, sans-serif;
+  --wrap: min(86.7%, 84rem);
+}
+* {box-sizing:border-box}
+html {scroll-padding-top:1.75rem;background:var(--paper);color:var(--ink);font:100% var(--ui);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body,h1,h2,p,figure,blockquote {margin:0}
+::selection {background:#ffc2ac;color:#1c1713}
+button,a {color:inherit;font:inherit;touch-action:manipulation;text-underline-offset:.18em}
+button {border:0;background:transparent;padding:0;cursor:pointer}
+a {text-decoration-thickness:1px}
+button:focus-visible,a:focus-visible {outline:3px solid var(--red);outline-offset:.25rem}
+a:hover,.textbutton:hover {color:var(--darkred)}
+.hide {border:0;clip-path:inset(50%);height:1px;width:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;white-space:nowrap}
+.skip:focus {clip-path:none;top:.7rem;left:.7rem;z-index:6;background:white;padding:1rem;height:auto;width:auto}
+.wrap,.mast {width:var(--wrap);margin:0 auto}
+.mast {display:flex;align-items:center;justify-content:space-between;padding:1.22rem 0 1.18rem; border-bottom:1.4px solid}
+.logo,.tools,.save,.closing,.stamp,.kicker,.metadata,.sourcehead {display:flex;align-items:center}
+.logo {font:900 1.14rem/1 var(--ui);text-decoration:none;letter-spacing:-.043em;gap:.65rem}
+.logo:hover{color:inherit}
+.logo svg {width:2.1rem;height:2.1rem;flex:none}
+.tools {gap:2rem;font-size:.95rem;font-weight:600;letter-spacing:-.02em}
+.textbutton {min-height:44px}
+.save {background:var(--ink);color:var(--paper);border:1px solid var(--ink);font-weight:600;font-size:.94rem;line-height:1;letter-spacing:-.018em;gap:.58rem;padding:.76rem 1.12rem;border-radius:4rem;transition:background .25s,border-color .25s}
+.save svg{height:1.14rem;width:1.14rem}
+.save:hover {background:var(--darkred);border-color:var(--darkred)}
+.progress {position:fixed;top:0;left:0;right:0;height:3px;z-index:5;pointer-events:none;background:var(--red);transform:scaleX(0);transform-origin:left;will-change:transform}
+.hero {display:grid;grid-template-columns:52% 48%;align-items:center;padding:clamp(2rem,3.8vw,4.7rem) 0 clamp(2.6rem,4vw,4rem);position:relative;border-bottom:1px solid}
+.cover {align-self:center;z-index:1}
+.kicker,.stamp,.metadata {font-size:.813rem;font-weight:680;line-height:1.4;letter-spacing:.108em;text-transform:uppercase;gap:.82rem}
+.kicker {color:var(--darkred);margin-bottom:clamp(1.7rem,2.4vw,2.6rem)}
+.kicker::before {content:'';width:2.35rem;height:2px;background:var(--red)}
+h1 {font-family:var(--display);font-size:min(10.24vw,10rem);font-weight:400;line-height:.89;letter-spacing:-.039em;margin-left:-.035em}
+h1 span,h1 em {display:block;white-space:nowrap}
+h1 em {font-size:1.065em;color:var(--red);letter-spacing:-.045em;margin-left:-.045em;font-style:italic;line-height:.95}
+.deck {max-width:18.3em;width:92%;font:400 clamp(1.44rem,2.15vw,2.12rem)/1.21 var(--book);letter-spacing:-.018em;margin:clamp(1.6rem,2.35vw,2.7rem) 0 1.65rem; text-wrap:pretty}
+.metadata{color:var(--muted);gap:1.1rem;font-weight:550;letter-spacing:.071em;font-size:.805rem}
+.metadata span{background:var(--rule);width:1.6rem;height:1px;display:inline-block}
+.hero img {display:block;width:100%;height:auto}
+.ink{mix-blend-mode:multiply}
+.prose {font:400 clamp(1.28rem,1.56vw,1.5rem)/1.6 var(--book);width:min(86.7%,31em);margin:0 auto;padding:clamp(3.2rem,5vw,5.1rem) 0 2.45rem;font-optical-sizing:auto;letter-spacing:-.005em}
+.prose p {margin:0 0 1.23em;text-wrap:pretty}
+.prose p:first-child:first-letter {float:left;font:400 4.65em/.76 var(--display);color:var(--red);padding:.025em .09em 0 0;margin-left:-.027em}
+.prose figure {display:block;mix-blend-mode:multiply;position:relative;width:min(78vw,41em);left:50%;transform:translateX(-50%);margin:2em 0 2.1em}
+.prose img {width:100%;height:auto;display:block}
+.ref {border:0;vertical-align:super;font:650 .61em/1 var(--ui);margin:0 0 0 .11em;padding:.1em .14em;position:relative;cursor:pointer;text-decoration:none;color:var(--darkred)}
+.ref:after {content:"";position:absolute;inset:-.25rem}
+.ref:hover {text-decoration:underline}
+blockquote {margin:1.38em -.95em 1.26em;font:italic 400 clamp(2.15rem,3.44vw,3.5rem)/1.11 var(--display);color:var(--red);letter-spacing:-.029em;text-align:center;text-wrap:balance}
+.prose p:last-child::after {content:'';display:inline-block;width:.46em;height:.46em;background:var(--red);margin-left:.5em;transform:translateY(-.04em);border-radius:50%}
+.endmatter {max-width:46rem;width:var(--wrap);margin:0 auto 5.2rem;padding-top:1.65rem;border-top:1px solid var(--ink)}
+.closing {flex-direction:column;align-items:flex-start;gap:.45rem}
+.closing h2 {font:400 clamp(1.86rem,3vw,2.4rem)/1.08 var(--display);letter-spacing:-.03em;text-wrap:balance}
+.closing p {font:400 1.08rem/1.63 var(--ui);margin-top:.45rem;text-wrap:pretty}
+.bottom .save {font-weight:600}
+.bottom {display:flex;align-items:center;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;border-top:1px solid var(--rule);padding:1.5rem 0 1.7rem; font-size:.94rem;font-weight:550}
+.bottom p{font-size:.88rem;color:var(--muted);font-weight:450}
+.bottom button {font:inherit}
+.bottom nav {display:flex;align-items:center;gap:2rem}
+.info {margin:0 0 0 auto;padding:0; color:var(--ink);background:var(--paper);width:min(33rem,100%);height:100dvh;max-height:100dvh;max-width:100%;border:0;overscroll-behavior:contain}
+.info[open]{animation:arrive .22s ease-out}
+.info::backdrop {background:rgba(21,19,17,.42)}
+@keyframes arrive{from{transform:translateX(100%)}}
+html:has(dialog[open]) {overflow:hidden;scrollbar-gutter:stable}
+.sourcehead {position:sticky;top:0;z-index:2;justify-content:space-between;margin:0;padding:1.35rem 1.7rem;background:var(--paper);border-bottom:1px solid var(--ink)}
+.sourcehead h2 {font:400 2.25rem/1 var(--display);letter-spacing:-.045em}
+.close {display:grid;place-items:center; width:2.65rem;height:2.65rem;border:1px solid currentColor;border-radius:50%}
+.close:hover{color:var(--red)}
+.info ol {list-style:none;padding:0 1.7rem;margin:0}
+.info li {position:relative;border-bottom:1px solid var(--rule);padding:1.59rem 0 1.54rem 2rem;scroll-margin-top:6rem}
+.info li:before {content:attr(data-index);position:absolute;left:0;top:1.59rem;font:700 1rem/1.1 var(--ui);color:var(--darkred)}
+.info li:last-child{border:0}
+.info li.focused:before {background:var(--darkred);color:white;display:grid;place-items:center;left:-.45rem;top:1.33rem;width:1.65rem;height:1.65rem;border-radius:50%}
+.info li a{font:400 1.32rem/1.22 var(--display);display:inline;text-decoration-thickness:1px;text-decoration-color:#938e86}
+.info li header {font:600 .85rem/1.5 var(--ui);margin:0 0 .45rem;color:var(--darkred)}
+.info li p{font:400 1rem/1.48 var(--ui);margin-top:.62rem;color:#544e46}
+@media(min-width:1650px){.hero{padding-block:3.75rem}}
+@media(max-width:950px){.kicker{font-size:.755rem;gap:.68rem}.kicker:before{width:1.4rem}.deck{font-size:1.4rem}.metadata{font-size:.76rem}.logo {font-size:1.08rem}.hero{padding:2.85rem 0}.tools{gap:1.6rem}.prose figure{width:86vw}blockquote{margin-inline:0}.prose{font-size:1.34rem}}
+@media(max-width:730px){
+ :root{--wrap:min(89%,33rem)}
+ .mast{padding:.75rem 0}
+ .logo{font-size:1rem;gap:.4rem}
+ .logo svg{width:1.75rem;height:1.75rem}
+ .tools{gap:1.1rem;font-size:.885rem}
+ .save{font-size:.89rem;gap:.45rem;padding:.69rem .94rem}
+ .save svg{width:1rem;height:1rem}
+ .hero{grid-template-columns:1fr;text-align:center;padding:2.3rem 0 1.85rem}
+ .kicker{margin-bottom:1.45rem;justify-content:center;letter-spacing:.095em}
+ .kicker:before{display:none}
+ h1{font-size:min(19.6vw,7.3rem);margin-inline:0}
+ h1 em{margin:0 0 0 -.03em}
+ .deck{font-size:clamp(1.3rem,5.65vw,1.67rem);margin:1.35rem auto 1.08rem;line-height:1.22;text-wrap:balance;width:100%}
+ .metadata{justify-content:center;gap:.79rem}
+ .hero img {margin:1.55rem auto 0;width:85%;max-width:20.5rem}
+ .prose{padding:2.45rem 0 1.4rem;width:var(--wrap);font-size:1.285rem;line-height:1.56}
+ .prose p:first-child:first-letter{font-size:4em}
+ .prose figure{margin-block:1.9em;width:min(98vw,37rem)}
+ blockquote{font-size:clamp(1.925rem,7.3vw,2.4rem);text-align:left;line-height:1.14}
+ .closing p{font-size:1rem}
+ .endmatter{margin-bottom:3rem}
+ .bottom{display:grid;gap:1rem;justify-items:start;padding:1.2rem 0 1.7rem}
+ .bottom p{order:2;font-size:.825rem}
+ .bottom nav{justify-self:stretch;justify-content:space-between;gap:.45rem;font-size:.86rem}.bottom .save{font-size:.84rem;padding:.7rem .85rem}
+ .info ol{padding:0 1.25rem}
+ .sourcehead{padding:1rem 1.25rem}
+}
+@media(max-width:395px){.logo{font-size:.86rem;gap:.325rem}.save svg{display:none}.mast .save{padding:.71rem .82rem}.tools{gap:.9rem}.kicker{font-size:.75rem}.prose{font-size:1.215rem}}
+@media(max-width:355px){.logo{letter-spacing:-.06em}.logo svg{width:1.35rem;height:1.35rem}.mast .save{padding:.68rem .66rem;font-size:.8rem}.mast .tools{gap:.57rem;font-size:.83rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.prose .ref{white-space:nowrap}.prose .cite-word{white-space:nowrap}
+.prose h2{font:400 clamp(1.9rem,2.7vw,2.7rem)/1.1 var(--display);letter-spacing:-.028em;margin:1.75em 0 .62em;text-wrap:balance}
+@font-face{font-family:'DM Serif Display CS';src:url({{asset:dm-serif-display-cs.woff2}}) format('woff2');font-display:swap;font-weight:400;font-style:normal}
+@font-face{font-family:'DM Serif Display CS';src:url({{asset:dm-serif-display-cs-italic.woff2}}) format('woff2');font-display:swap;font-weight:400;font-style:italic}
+@font-face{font-family:'Inter Tight CS';src:url({{asset:inter-tight.woff2}}) format('woff2');font-display:swap;font-weight:100 900}
+@font-face{font-family:'Inter Tight CS';src:url({{asset:inter-tight-latin-ext.woff2}}) format('woff2');font-display:swap;font-weight:100 900;unicode-range:U+010C-010F,U+011A-011B,U+0147-0148,U+0158-0159,U+0160-0161,U+0164-0165,U+016E-016F,U+017D-017E,U+201A,U+201E}
+html:not([lang=cs]) [data-l=cs],html[lang=cs] [data-l=en]{display:none!important}
+html[lang=cs]{--book:Georgia,'Times New Roman',serif;--display:'DM Serif Display CS',Georgia,serif;--ui:'Inter Tight CS',Helvetica,Arial,sans-serif}
+html[lang=cs] h1 span{font-size:.715em;line-height:1.08}
+html[lang=cs] .logo{letter-spacing:-.015em}
+html[lang=cs] .prose{font-size:clamp(1.14rem,1.38vw,1.33rem);line-height:1.66;hyphens:auto}
+html[lang=cs] .deck{font-size:clamp(1.28rem,1.88vw,1.86rem);line-height:1.28}
+.lang{display:flex;align-items:center;border:1px solid var(--ink);border-radius:4rem;padding:2px}
+.lang button{min-width:2.4rem;height:1.95rem;border-radius:4rem;font-size:.84rem;font-weight:650;letter-spacing:.02em;position:relative}
+.lang button:after{content:"";position:absolute;inset:-.5rem 0}
+.lang button:hover{color:var(--darkred)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+@media(max-width:950px){html[lang=cs] .prose{font-size:1.2rem}html[lang=cs] .deck{font-size:1.24rem}}
+@media(max-width:730px){html[lang=cs] .prose{font-size:1.13rem;line-height:1.62}html[lang=cs] .deck{font-size:clamp(1.18rem,5vw,1.45rem)}}
+@media(max-width:560px){.mast .save{display:none}}
+</style><script id="lang-init">(()=>{let l;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('essay-lang')}catch(e){}
+if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'cs':'en';document.documentElement.lang=l==='cs'?'cs':'en-GB'})()</script></head>
+<body id="top">
+<a href="#essay" class="hide skip"><span data-l="en">Skip to essay</span><span data-l="cs" lang="cs">Přejít k eseji</span></a>
+<div class="progress" aria-hidden="true"></div>
+<header class="mast"><a class="logo" href="#top" aria-label="Public Copy, top of page" data-cs-aria-label="Public Copy, začátek stránky"><svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="22" cy="22" r="21.5" fill="#171612"/><g stroke="#faf8f1" stroke-width=".89" stroke-linecap="round" fill="none"><path d="M4.6 19a18 18 0 0 1 14-14.4M8 19A14.3 14.3 0 0 1 18.8 8M25.5 39.2A18 18 0 0 0 39.6 25M25 36a14 14 0 0 0 11-11"/></g><circle cx="22" cy="22" r="9" fill="#f3411f"/><circle cx="22" cy="22" r="2" fill="#faf8f1"/></svg>PUBLIC COPY</a><nav class="tools" aria-label="Essay tools" data-cs-aria-label="Nástroje k eseji"><div class="lang" role="group" aria-label="Language / Jazyk"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="cs" lang="cs" aria-label="Čeština" aria-pressed="false">CS</button></div><button type="button" class="textbutton" data-sources aria-haspopup="dialog"><span data-l="en">Sources</span><span data-l="cs" lang="cs">Zdroje</span></button><button type="button" class="save" title="Download the complete illustrated essay as an offline HTML file" data-cs-title="Stáhnout celou ilustrovanou esej jako soubor HTML pro čtení bez připojení"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7.5" width="12.8" height="13.8" rx="1.9"/><path d="M5 16.4H4.4A1.5 1.5 0 0 1 3 15V4.5a1.8 1.8 0 0 1 1.8-1.8H14a1.6 1.6 0 0 1 1.6 1.6v.4"/></svg><span aria-live="polite" class="savelabel">Keep a copy</span></button></nav></header>
+<main><article aria-labelledby="title">
+<header class="hero wrap"><div class="cover">
+<div class="kicker" data-l="en">Against intellectual property</div><div class="kicker" data-l="cs" lang="cs">Proti duševnímu vlastnictví</div>
+<h1 id="title"><span data-l="en">Steal This</span><em data-l="en">Model.</em><span data-l="cs" lang="cs">Ukradni tenhle</span><em data-l="cs" lang="cs">model.</em></h1>
+<p class="deck" data-l="en">How music came to be owned, who holds the keys, and why the lock won’t survive a machine that can learn.</p><p class="deck" data-l="cs" lang="cs">Jak se stalo, že hudba někomu patří, kdo od ní má klíče a proč zámek nepřežije stroj, který se umí učit.</p>
+<div class="metadata" data-l="en"><time datetime="2026-12-13">13 December 2026</time><span aria-hidden="true"></span>{{minutes:en}} min read</div><div class="metadata" data-l="cs" lang="cs"><time datetime="2026-12-13">13. prosince 2026</time><span aria-hidden="true"></span>{{minutes:cs}} minut čtení</div>
+</div><img class="ink" alt="A flock of vinyl records flies out of a gramophone horn and turns into birds." data-cs-alt="Hejno gramofonových desek vylétá z trouby gramofonu a mění se v ptáky." width="1254" height="1254" fetchpriority="high" src="{{asset:gramophone.webp}}"></header>
+<div id="essay"><div class="prose" data-l="en">{{essay:en}}</div>
+<div class="prose" data-l="cs" lang="cs">{{essay:cs}}</div></div></article>
+<section class="endmatter"><div class="closing" data-l="en"><h2>Don’t ask.</h2><p>Copy something you love and put it in somebody’s hands. Let your own work go without conditions. Build on what you hear and say where you heard it. When someone makes something you can’t do without, pay them for the next one.</p></div><div class="closing" data-l="cs" lang="cs"><h2>Neptejte se.</h2><p>Zkopírujte něco, co máte rádi, a dejte to někomu do ruky. Vlastní práci pusťte do světa bez podmínek. Stavte na tom, co slyšíte, a říkejte, kde jste to slyšeli. A když někdo vytvoří něco, bez čeho se neobejdete, zaplaťte mu za to další.</p></div></section>
+</main>
+<footer class="bottom wrap"><p><span data-l="en">Illustrations generated with AI for this essay.</span><span data-l="cs" lang="cs">Ilustrace k této eseji vytvořila umělá inteligence.</span></p><nav aria-label="More" data-cs-aria-label="Další"><button type="button" class="save" title="Download the complete illustrated essay as an offline HTML file" data-cs-title="Stáhnout celou ilustrovanou esej jako soubor HTML pro čtení bez připojení"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7.5" width="12.8" height="13.8" rx="1.9"/><path d="M5 16.4H4.4A1.5 1.5 0 0 1 3 15V4.5a1.8 1.8 0 0 1 1.8-1.8H14a1.6 1.6 0 0 1 1.6 1.6v.4"/></svg><span aria-live="polite" class="savelabel">Keep a copy</span></button><button type="button" class="textbutton" data-sources aria-haspopup="dialog"><span data-l="en">Sources</span><span data-l="cs" lang="cs">Zdroje</span></button><a href="#top"><span data-l="en">Back to top</span><span data-l="cs" lang="cs">Zpět nahoru</span></a></nav></footer>
+<dialog class="info" id="sources" aria-labelledby="source-title">
+<div class="sourcehead"><h2 id="source-title"><span data-l="en">Sources</span><span data-l="cs" lang="cs">Zdroje</span></h2><button class="close" aria-label="Close sources" data-cs-aria-label="Zavřít zdroje" type="button" autofocus><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<ol>{{sources}}</ol></dialog>
+<template id="font-licences"><pre>{{font-licences}}</pre></template>
+<script id="reader">(() => {
+  const panel = document.querySelector('#sources');
+  const bar = document.querySelector('.progress');
+  const closeButton = panel.querySelector('.close');
+  function openSources(target) {
+    panel.querySelectorAll('.focused').forEach(el => el.classList.remove('focused'));
+    panel.showModal();
+    panel.scrollTop = 0;
+    if (target) {
+      target.classList.add('focused');
+      target.querySelector('a').focus({preventScroll:true});
+      target.scrollIntoView({block:'start', behavior:'instant'});
+    } else closeButton.focus({preventScroll:true});
+  }
+  document.querySelectorAll('[data-sources]').forEach(btn => btn.addEventListener('click', () => openSources()));
+  document.querySelectorAll('.ref').forEach(link => link.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    openSources(document.getElementById('ref-'+link.dataset.ref));
+  }));
+  panel.addEventListener('click', e => { if(e.target === panel && e.clientX < panel.getBoundingClientRect().left) panel.close() });
+  closeButton.addEventListener('click', () => panel.close());
+  function progress() {
+    const length = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX('+ Math.min(1,Math.max(0, window.scrollY/(length||1))) +')';
+  }
+  window.addEventListener('scroll',progress,{passive:true});
+  window.addEventListener('resize',progress);
+  window.addEventListener('pageshow',progress);
+  document.fonts.ready.then(progress);
+  const root = document.documentElement;
+  const isCs = () => root.lang === 'cs';
+  const words = {keep:['Keep a copy','Uložit kopii'], ready:['Copy ready','Kopie připravena'], title:['Steal This Model — Public Copy','Ukradni tenhle model — Public Copy']};
+  const say = key => words[key][isCs() ? 1 : 0];
+  const langButtons = [...document.querySelectorAll('[data-lang]')];
+  function applyLang() {
+    document.title = say('title');
+    langButtons.forEach(b => b.setAttribute('aria-pressed', String((b.dataset.lang === 'cs') === isCs())));
+    document.querySelectorAll('.savelabel').forEach(el => el.textContent = say('keep'));
+    for (const name of ['aria-label','title','alt']) document.querySelectorAll('[data-cs-'+name+']').forEach(el => {
+      if (!el.hasAttribute('data-en-'+name)) el.setAttribute('data-en-'+name, el.getAttribute(name));
+      el.setAttribute(name, el.getAttribute((isCs() ? 'data-cs-' : 'data-en-')+name));
+    });
+    if (isCs()) document.querySelectorAll('img[data-copy]').forEach(img => {
+      if (!img.hasAttribute('src')) img.src = document.querySelectorAll('.prose[data-l=en] figure img')[img.dataset.copy].src;
+    });
+  }
+  function setLang(lang) {
+    if ((lang === 'cs') === isCs()) return;
+    // keep the reader at the same paragraph
+    const from = [...document.querySelectorAll('.prose[data-l='+(isCs()?'cs':'en')+'] > *')];
+    const at = from.findIndex(el => el.getBoundingClientRect().bottom > 80);
+    const inside = from[0].getBoundingClientRect().top < 80 && at >= 0;
+    const top = inside ? from[at].getBoundingClientRect().top : 0;
+    root.lang = lang === 'cs' ? 'cs' : 'en-GB';
+    applyLang();
+    if (inside) {
+      const to = document.querySelectorAll('.prose[data-l='+(isCs()?'cs':'en')+'] > *')[at];
+      window.scrollBy({top: to.getBoundingClientRect().top - Math.max(top, -to.offsetHeight + 80), behavior:'instant'});
+    }
+    try { localStorage.setItem('essay-lang', lang) } catch (e) {}
+    try { const u = new URL(location.href); u.searchParams.set('lang', lang); history.replaceState(null, '', u) } catch (e) {}
+    progress();
+  }
+  langButtons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  applyLang();
+  const buttons = [...document.querySelectorAll('.save')];
+  let timer;
+  function keep() {
+    const copy = document.documentElement.cloneNode(true);
+    copy.querySelector('.progress').removeAttribute('style');
+    copy.querySelectorAll('.focused').forEach(el=>el.classList.remove('focused'));
+    copy.querySelectorAll('.save span').forEach(label=>label.textContent=say('keep'));
+    copy.querySelectorAll('img[data-copy]').forEach(el=>el.removeAttribute('src'));
+    copy.querySelectorAll('script:not(#reader):not(#lang-init)').forEach(el=>el.remove());
+    const html = '<!doctype html>\n'+copy.outerHTML;
+    const url = URL.createObjectURL(new Blob([html], {type:'text/html;charset=utf-8'}));
+    const a = document.createElement('a');
+    a.href = url; a.download = isCs() ? 'ukradni-tenhle-model.html' : 'steal-this-model.html';
+    document.body.appendChild(a); a.click(); a.remove();
+    window.setTimeout(()=>URL.revokeObjectURL(url),12000);
+    buttons.forEach(btn=>btn.querySelector('span').textContent=say('ready'));
+    clearTimeout(timer);
+    timer = setTimeout(()=>buttons.forEach(btn=>btn.querySelector('span').textContent=say('keep')),2500);
+  }
+  buttons.forEach(btn=>btn.addEventListener('click',keep));
+})();
+</script>
+</body></html>

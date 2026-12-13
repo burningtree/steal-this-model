@@ -1,0 +1,266 @@
+{
+  "patent": {
+    "url": "https://tedgioia.substack.com/p/when-a-single-person-controlled-the",
+    "title": "When a single person controlled the copyright on all music",
+    "en": {
+      "source": "Ted Gioia · The Honest Broker",
+      "note": "A music historian on the Tallis and Byrd patent, the forty-shilling fine and the blank paper."
+    },
+    "cs": {
+      "source": "Ted Gioia · The Honest Broker",
+      "note": "Hudební historik o patentu Tallise a Byrda, pokutě čtyřiceti šilinků a prázdném papíru."
+    }
+  },
+  "charter": {
+    "url": "https://copyrighthistory.org/cam/commentary/uk_1557/uk_1557_com_972007121517.html",
+    "title": "The Stationers’ Royal Charter",
+    "en": {
+      "source": "Primary Sources on Copyright · 1557",
+      "note": "Ronan Deazley’s commentary. Historians disagree about how far the charter was meant as censorship; he argues that the Crown relied mainly on other tools, and that trade and profit mattered most."
+    },
+    "cs": {
+      "source": "Primary Sources on Copyright · 1557",
+      "note": "Komentář Ronana Deazleyho. Historici se neshodnou, nakolik měla listina sloužit cenzuře. Deazley tvrdí, že koruna spoléhala hlavně na jiné nástroje a že šlo především o obchod a zisk."
+    }
+  },
+  "anne": {
+    "url": "https://copyrighthistory.org/cam/commentary/uk_1710/uk_1710_com_272007105424.html",
+    "title": "The Statute of Anne",
+    "en": {
+      "source": "Primary Sources on Copyright · 1710",
+      "note": "The stationers’ petition of December 1709, and how Parliament changed the bill they asked for. The statute limited the term and opened ownership to people outside the Company."
+    },
+    "cs": {
+      "source": "Primary Sources on Copyright · 1710",
+      "note": "Petice cechu z prosince 1709 a to, jak parlament návrh změnil. Zákon omezil dobu ochrany a umožnil vlastnit práva i lidem mimo cech."
+    }
+  },
+  "donaldson": {
+    "url": "https://www.copyrighthistory.org/cam/tools/request/showRecord.php?id=record_uk_1774",
+    "title": "Donaldson v. Becket",
+    "en": {
+      "source": "Primary Sources on Copyright · 1774",
+      "note": "The case in which the House of Lords rejected perpetual copyright in published books."
+    },
+    "cs": {
+      "source": "Primary Sources on Copyright · 1774",
+      "note": "Spor, v němž Sněmovna lordů odmítla věčné autorské právo k vydaným knihám."
+    }
+  },
+  "copyright": {
+    "url": "https://www.copyright.gov/what-is-copyright/",
+    "title": "What is copyright?",
+    "en": {
+      "source": "US Copyright Office · US law",
+      "note": "An introduction to the difference between ideas and expression, adaptations, exceptions, ownership and the length of protection. Laws vary by country."
+    },
+    "cs": {
+      "source": "US Copyright Office · právo USA",
+      "note": "Úvod do rozdílu mezi myšlenkou a jejím vyjádřením, do úprav, výjimek, vlastnictví a délky ochrany. Zákony se v jednotlivých zemích liší."
+    }
+  },
+  "tucker": {
+    "url": "https://theanarchistlibrary.org/library/charles-johnson-the-many-monopolies",
+    "title": "The Many Monopolies",
+    "en": {
+      "source": "Charles Johnson · The Anarchist Library",
+      "note": "An account of Tucker’s 1888 essay State Socialism and Anarchism, with his words on patents and copyrights."
+    },
+    "cs": {
+      "source": "Charles Johnson · The Anarchist Library",
+      "note": "Výklad Tuckerovy eseje State Socialism and Anarchism z roku 1888 včetně jeho slov o patentech a autorských právech."
+    }
+  },
+  "kropotkin": {
+    "url": "https://theanarchistlibrary.org/library/petr-kropotkin-the-conquest-of-bread",
+    "title": "The Conquest of Bread",
+    "en": {
+      "source": "Peter Kropotkin · 1892",
+      "note": "The passage comes from the first chapter. Tucker and Kropotkin disagreed about a great deal, including property in other things."
+    },
+    "cs": {
+      "source": "Petr Kropotkin · 1892",
+      "note": "Myšlenka pochází z první kapitoly knihy, česky známé jako Dobývání chleba. Tucker a Kropotkin se v mnohém neshodli, mimo jiné v pohledu na vlastnictví ostatních věcí."
+    }
+  },
+  "bach": {
+    "url": "https://www.thediapason.com/content/influence-antonio-vivaldi-j-s-bachs-organ-concerto-transcriptions",
+    "title": "The influence of Antonio Vivaldi on J. S. Bach’s organ concerto transcriptions",
+    "en": {
+      "source": "The Diapason",
+      "note": "How Bach reworked concertos from Vivaldi’s L’estro armonico."
+    },
+    "cs": {
+      "source": "The Diapason",
+      "note": "Jak Bach přepracoval koncerty z Vivaldiho sbírky L’estro armonico."
+    }
+  },
+  "rolls": {
+    "url": "https://www.law.cornell.edu/supremecourt/text/209/1",
+    "title": "White-Smith Music Publishing Co. v. Apollo Co.",
+    "en": {
+      "source": "US Supreme Court · 24 February 1908",
+      "note": "The court held that piano rolls weren’t copies of the sheet music. The Copyright Act of 1909 gave publishers and composers a right over mechanical reproduction, at a fixed rate."
+    },
+    "cs": {
+      "source": "Nejvyšší soud USA · 24. února 1908",
+      "note": "Soud rozhodl, že role pro mechanické piano nejsou kopiemi not. Zákon z roku 1909 pak dal vydavatelům a skladatelům právo k mechanické reprodukci za pevnou sazbu."
+    }
+  },
+  "linda": {
+    "url": "https://wipo.int/web/wipo-magazine/articles/copyright-in-the-courts-the-return-of-the-lion-35180",
+    "title": "Copyright in the courts: the return of the lion",
+    "en": {
+      "source": "World Intellectual Property Organization",
+      "note": "The history of Mbube. The $15 million figure is an estimate. Linda’s family reached a settlement in 2006 after a lawsuit involving Disney."
+    },
+    "cs": {
+      "source": "Světová organizace duševního vlastnictví",
+      "note": "Historie písně Mbube. Patnáct milionů dolarů je odhad. Rodina Solomona Lindy dosáhla v roce 2006 vyrovnání po žalobě, která se týkala i společnosti Disney."
+    }
+  },
+  "share": {
+    "url": "https://www.musicbusinessworldwide.com/the-empire-strikes-back-the-majors-and-merlin-gained-a-bit-of-market-share-on-spotify-last-year/",
+    "title": "The majors and Merlin gained a bit of market share on Spotify last year",
+    "en": {
+      "source": "Music Business Worldwide · 2026",
+      "note": "Based on Spotify’s annual report. Merlin negotiates licences for independent labels and distributors."
+    },
+    "cs": {
+      "source": "Music Business Worldwide · 2026",
+      "note": "Vychází z výroční zprávy Spotify. Merlin vyjednává licence za nezávislá vydavatelství a distributory."
+    }
+  },
+  "income": {
+    "url": "https://journals.librarypublishing.arizona.edu/arizlrev/article/7122/galley/6566/download",
+    "title": "Money from Music",
+    "en": {
+      "source": "Peter DiCola · Arizona Law Review · 2013",
+      "note": "In aggregate, 12 per cent of the musicians’ revenue was directly related to copyright, 10 per cent had a mixed relationship and 78 per cent was indirectly related or unrelated. In the top income bracket, 68 per cent was directly related. The survey predates the dominance of streaming. PDF."
+    },
+    "cs": {
+      "source": "Peter DiCola · Arizona Law Review · 2013",
+      "note": "V souhrnu souviselo s autorským právem přímo 12 procent příjmů hudebníků, 10 procent částečně a 78 procent nepřímo nebo vůbec. U nejvyšší příjmové skupiny to bylo přímo 68 procent. Průzkum je starší než nadvláda streamingu. PDF."
+    }
+  },
+  "casio": {
+    "url": "https://www.nippon.com/en/japan-topics/g02027/okuda-hiroko-the-casio-employee-behind-the-sleng-teng-riddim-that-revolutionized-reggae.html",
+    "title": "Okuda Hiroko: the Casio employee behind the Sleng Teng riddim",
+    "en": {
+      "source": "Nippon.com",
+      "note": "An interview with the programmer of the preset, including Casio’s answer to people who ask for permission."
+    },
+    "cs": {
+      "source": "Nippon.com",
+      "note": "Rozhovor s autorkou vestavěného rytmu a také to, co Casio odpovídá lidem, kteří žádají o svolení."
+    }
+  },
+  "thaler": {
+    "url": "https://www.scotusblog.com/cases/case-files/thaler-v-perlmutter",
+    "title": "Thaler v. Perlmutter",
+    "en": {
+      "source": "SCOTUSblog · 2 March 2026",
+      "note": "The Supreme Court declined to review a ruling that copyright requires a human author. Work that combines human and machine contributions can still be partly protected."
+    },
+    "cs": {
+      "source": "SCOTUSblog · 2. března 2026",
+      "note": "Nejvyšší soud se odmítl zabývat rozsudkem, podle kterého musí být autorem člověk. Díla, na kterých se podílel člověk i stroj, mohou být zčásti chráněna."
+    }
+  },
+  "melodies": {
+    "url": "https://allthemusic.info/",
+    "title": "All the Music",
+    "en": {
+      "source": "Damien Riehl and Noah Rubin · 2020",
+      "note": "The project and its dataset. Lawyers doubt that it would decide a real infringement case."
+    },
+    "cs": {
+      "source": "Damien Riehl a Noah Rubin · 2020",
+      "note": "Projekt a jeho data. Právníci pochybují, že by rozhodl skutečný spor o porušení práv."
+    }
+  },
+  "udio": {
+    "url": "https://www.clickorlando.com/business/2025/11/02/ai-song-generator-udio-offers-brief-window-for-downloads-after-universal-settlement-upsets-users/",
+    "title": "AI song generator Udio offers brief window for downloads",
+    "en": {
+      "source": "Associated Press · 2 November 2025",
+      "note": "Udio stopped downloads after its settlement with Universal, then allowed them for forty-eight hours."
+    },
+    "cs": {
+      "source": "Associated Press · 2. listopadu 2025",
+      "note": "Udio po dohodě s Universalem zastavilo stahování a potom ho na čtyřicet osm hodin povolilo."
+    }
+  },
+  "suno": {
+    "url": "https://thenextweb.com/news/suno-v6-warner-bmg-believe-licensed-models",
+    "title": "Suno launches AI music models trained on licensed Warner and BMG catalogue",
+    "en": {
+      "source": "The Next Web · 2026",
+      "note": "The new models replace the earlier ones under an agreement that followed the Warner settlement."
+    },
+    "cs": {
+      "source": "The Next Web · 2026",
+      "note": "Nové modely nahrazují ty dřívější podle dohody, která následovala po vyrovnání s Warnerem."
+    }
+  },
+  "remix": {
+    "url": "https://newsroom.spotify.com/2026-05-21/universal-music-group-spotify-licensing-agreements-fan-made-covers-remixes/",
+    "title": "Licensing agreements for fan-made covers and remixes",
+    "en": {
+      "source": "Spotify & Universal Music Group · 21 May 2026",
+      "note": "The companies describe a planned paid add-on, artist participation and compensation."
+    },
+    "cs": {
+      "source": "Spotify a Universal Music Group · 21. května 2026",
+      "note": "Firmy popisují chystaný placený doplněk, zapojení umělců a jejich odměny."
+    }
+  },
+  "judgment": {
+    "url": "https://www.musicbusinessworldwide.com/files/2026/04/DEFAULT-JUDGMENT-.pdf",
+    "title": "Atlantic Recording Corporation et al. v. Anna’s Archive",
+    "en": {
+      "source": "US District Court · Southern District of New York · 14 April 2026",
+      "note": "The default judgment awards $300 million to Spotify and $22.2 million to the record companies. It concerns copyright infringement and circumvention. PDF, eight pages."
+    },
+    "cs": {
+      "source": "Federální soud pro jižní obvod New Yorku · 14. dubna 2026",
+      "note": "Rozsudek pro zmeškání přiznává 300 milionů dolarů Spotify a 22,2 milionu nahrávacím společnostem. Týká se porušení autorských práv a obcházení ochrany. PDF, osm stran."
+    }
+  },
+  "jstor": {
+    "url": "https://docs.jstor.org/",
+    "title": "JSTOR’s account of the Swartz case",
+    "en": {
+      "source": "JSTOR · 30 July 2013",
+      "note": "JSTOR’s own figures and account of the proceedings. Swartz died before the case went to trial."
+    },
+    "cs": {
+      "source": "JSTOR · 30. července 2013",
+      "note": "Údaje a popis případu přímo od JSTORu. Swartz zemřel dřív, než se věc dostala k soudu."
+    }
+  },
+  "freesoftware": {
+    "url": "https://www.gnu.org/philosophy/free-sw.html",
+    "title": "What is Free Software?",
+    "en": {
+      "source": "GNU Project · Free Software Foundation",
+      "note": "The four freedoms: to run a program, to study and change it, to pass on copies and to pass on changed versions."
+    },
+    "cs": {
+      "source": "Projekt GNU · Free Software Foundation",
+      "note": "Čtyři svobody: program spouštět, zkoumat a měnit, předávat jeho kopie a předávat i upravené verze."
+    }
+  },
+  "losses": {
+    "url": "https://en.wikipedia.org/wiki/William_Byrd",
+    "title": "William Byrd",
+    "en": {
+      "source": "Wikipedia",
+      "note": "On the failure of the Cantiones of 1575, the petition of 1577 and Byrd’s music for Catholics who worshipped in secret."
+    },
+    "cs": {
+      "source": "Wikipedie",
+      "note": "O neúspěchu sbírky Cantiones z roku 1575, petici z roku 1577 a Byrdově hudbě pro katolíky, kteří se scházeli potají."
+    }
+  }
+}
