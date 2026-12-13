@@ -68,7 +68,7 @@ The deepest damage is the quietest. A child who hears a song and sings it back w
 
 ## The best case against us
 
-Suppose somebody could show that copyright had brought a great many beautiful things into the world that we’d otherwise have gone without. What would we do with that? Two economists went to the opera and came back with an answer.
+We’ve just asked you to imagine the records that copyright kept out of the world. In fairness, we owe the other side the same exercise. What would be missing from the shelves if there’d never been a copyright law?
 
 When Napoleon conquered northern Italy, French law came with him, and in 1801 composers in Lombardy and Venetia acquired a copyright that their colleagues elsewhere in Italy had to wait decades for. Michela Giorcelli and Petra Moser counted the new operas. They estimate that, where composers had the new right, they wrote more than twice as many as they otherwise would have. More of the operas went on being performed for years. Later extensions of the term showed no comparable benefit.[^opera]
 
@@ -114,7 +114,11 @@ In 2022 it happened again, to a Polish painter of dragons called Greg Rutkowski.
 
 He’s right, and it’s the best complaint anyone has made against these machines. But notice what he’s lost. It isn’t the dragons, and it isn’t a style, which copyright has never protected. It’s his name, and the way from his name to his work. We owe him that, and nobody needs to own a picture to give it to him. Passing off a machine as him is a lie, and people knew what to do about liars long before there was a copyright office.
 
-A session drummer stands to lose something else. For ten years she’s played on other people’s records. One day the telephone stops ringing. A producer can get what he needs out of a machine trained in part on her playing. Under the arrangement the labels have in mind they’ll collect a licence fee. Under ours she’ll get a copy of the machine. In either case she’s lost a job.
+Now give that ninth minute to a session drummer. She’s sitting at her kitchen table, long after she ought to have gone to bed, listening to a rhythm she’s been trying to get right for years. It turns out she needed a third hand. For the first time in her life she can hear what it would do.
+
+She’s due at the studio at ten. At half past nine the producer rings to say he won’t need her. He’s been up late with the same machine.
+
+For ten years she’s played on his records. Some of them went into the making of the instrument that’s delighted them both. Under the arrangement the labels have in mind they’ll collect a licence fee. Under ours she’ll get a copy of the machine. In either case she’s lost a job.
 
 Tell her the audience will pay for her next record and she might reasonably ask which of the people in the hall knows her name. They bought a ticket to hear the singer. For ten years the person who knew what she was worth was the producer who’s just stopped calling.
 
@@ -130,9 +134,13 @@ There’s a difference between owning a copy of the machine and having a say in 
 
 While we’ve been wondering what to do with these machines, the record companies have been busy. First they sued the companies building them. Then they made them an offer.
 
-In October 2025 Universal settled with a music generator called Udio. People who’d been paying for it found they couldn’t download the songs they’d made. After an uproar they were given forty-eight hours to collect their things. From then on, whatever you made inside would stay inside.[^udio] In May 2026 Universal and Spotify announced that fans would be able to make AI covers and remixes for an extra fee. The artists, they said, would be taking part and would be paid.[^remix]
+In October 2025 Universal settled with a music generator called Udio. People who’d been paying for it found they couldn’t download the songs they’d made. After an uproar they were given forty-eight hours to collect their things.[^udio]
 
-Think of the ingenuity it took to make a machine that can compose music. Now consider the further ingenuity required to make sure you can’t take the song home. It’s the blank page from 1575. The labels can’t own music that doesn’t exist yet, so they’re trying to own the place where you make it. The technology companies can live with that, because they can pay. When Anthropic was caught having built its library from pirated books, it settled with the authors for $1.5 billion.[^anthropic] It sounded like a punishment, and it was also the price of a ticket. Nobody starting out in a spare room will ever be able to buy one.
+An extraordinary little document turned up in Udio’s help centre. On the same page that explained that downloads had been switched off, the company announced that it had doubled the monthly allowance on its Standard plan from 1,200 credits to 2,400.[^udiocredits] You could make more music than ever. You could take less of it home.
+
+In May 2026 Universal and Spotify announced plans to let fans make AI covers and remixes for an extra fee. Participating artists and songwriters would be paid.[^remix]
+
+It’s the blank page from 1575. The labels can’t own music that doesn’t exist yet, so they’re trying to own the place where you make it. The technology companies can live with that, because they can pay. When Anthropic was caught having built its library from pirated books, it settled with the authors for $1.5 billion.[^anthropic] It sounded like a punishment, and it was also the price of a ticket. Nobody starting out in a spare room will ever be able to buy one.
 
 There must be a reasonable compromise somewhere, surely. Copyright has been badly enforced for three hundred years, after all, and the sky has stayed up. But it could be enforced at all only because copies came from somewhere. There was a press, a warehouse, a cinema, a website, a pirate king. A model in your own computer has no such address. What it makes is usually a copy of nothing in particular, and no one will notice it. If you want to control it, you have to arrive earlier. You have to decide what machines may learn, and which of them people may run, and then you have to look.
 
@@ -160,7 +168,13 @@ A shorter term would be an improvement. So would a fairer licence. What neither 
 
 We want to abolish intellectual property. In the case of copyright, that means that once a work has been published, anybody should be free to copy it, translate it, perform it, take it apart, sell it or give it away. That goes for a company’s software as surely as for a songwriter’s record.
 
-It’s easy to say we need another Aaron Swartz when what we mean is that we’d like somebody else to be brave for us. A library can decide that keeping a copy is worth defending in court. A university can stand behind the researcher who makes it available. A union can see to it that the person who speaks up on Monday still has a job on Friday.
+Suppose we get our way. At midnight every copyright in the world expires.
+
+At a minute past midnight the drummer signs in to collect her song. The download button is still missing.
+
+That ought to give an abolitionist pause. The law could give her back the freedom to copy the song in a single night. Who’s going to give her a copy?
+
+The question brings us back to the person with the library card. It’s easy to say we need another Aaron Swartz when what we mean is that we’d like somebody else to be brave for us. A library can decide that keeping a copy is worth defending in court. A university can stand behind the researcher who makes it available. A union can see to it that the person who speaks up on Monday still has a job on Friday.
 
 So begin with what’s yours. When you’ve made something, let it go, with no conditions and no list of approved uses. If you want to keep a song to yourself, there has always been a perfect way to do it, which is not to sing it. What nobody can fairly ask is to sing it to the whole world and go on owning it inside everyone else’s head.
 
@@ -194,8 +208,10 @@ We even know the name of a man who bought the paper. Robert Dow liked his staves
 
 Some of what Byrd wrote later was sung behind closed doors, by Catholics whose worship was against the law. Choirs all over the world still sing it, and not one of them needs a letter from the Queen.
 
-We’ve been handed a blank page again, the biggest there has ever been, and this one can sing back. There are people hurrying to have it declared theirs. Let them fill in the forms.
+There’s one small matter we left unsettled. Who got the three days?
 
-Meanwhile somebody is sitting at a kitchen table with a tune that won’t leave them alone. They got it from a grandmother, or an advert, and they’re singing it back wrong. They hum it to the machine, and the machine, which has heard everything, hums something back. They don’t like it, so they change it. By midnight it’s a different song. They send it to a friend, who ruins it, and to somebody in Belém, who doesn’t. There’s no Queen in this story, no company and no licence, and no essay either. That’s all we wanted. A blank page that belongs to nobody.
+Let’s give them to the drummer.
 
-*We’ve already started writing on it.*
+It’s Wednesday morning. She’s back at the kitchen table with a tune that won’t leave her alone. She got it from her grandmother, or an advert, and she’s singing it back wrong. She hums it to the machine. It hums something back. She doesn’t like it, so she changes it. By midnight it’s a different song. She sends it to a friend, who ruins it, and to somebody in Belém, who doesn’t.
+
+By Friday the bit her friend ruined is the bit everybody sings.

@@ -550,5 +550,17 @@
       "source": "cocktail peanut · 13. prosince 2026",
       "note": "Muzikant popisuje vlastní pokusy s propojením bossa novy a francouzského housu i s přechody mezi několika stupnicemi se společným základním tónem D."
     }
+  },
+  "udiocredits": {
+    "url": "https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership",
+    "title": "Changes associated with the Universal Music Group partnership",
+    "en": {
+      "source": "Udio Help Center · 17 February 2026",
+      "note": "Udio lists the increase in monthly credits for the Standard plan and the disabling of audio, video and stem downloads in the same notice."
+    },
+    "cs": {
+      "source": "Nápověda Udia · 17. února 2026",
+      "note": "V jednom oznámení Udio uvádí zvýšení měsíčního přídělu kreditů u tarifu Standard a vypnutí možnosti stahovat zvuk, video i jednotlivé zvukové stopy."
+    }
   }
 }

@@ -36,7 +36,7 @@ a:hover,.textbutton:hover {color:var(--darkred)}
 .skip:focus {clip-path:none;top:.7rem;left:.7rem;z-index:6;background:white;padding:1rem;height:auto;width:auto}
 .wrap,.mast {width:var(--wrap);margin:0 auto}
 .mast {display:flex;align-items:center;justify-content:space-between;padding:1.22rem 0 1.18rem; border-bottom:1.4px solid}
-.logo,.tools,.save,.closing,.stamp,.kicker,.metadata,.sourcehead {display:flex;align-items:center}
+.logo,.tools,.save,.stamp,.kicker,.metadata,.sourcehead {display:flex;align-items:center}
 .logo {font:900 1.14rem/1 var(--ui);text-decoration:none;letter-spacing:-.043em;gap:.65rem}
 .logo:hover{color:inherit}
 .logo svg {width:2.1rem;height:2.1rem;flex:none}
@@ -69,10 +69,8 @@ h1 em {font-size:1.065em;color:var(--red);letter-spacing:-.045em;margin-left:-.0
 .ref:hover {text-decoration:underline}
 blockquote {margin:1.38em -.95em 1.26em;font:italic 400 clamp(2.15rem,3.44vw,3.5rem)/1.11 var(--display);color:var(--red);letter-spacing:-.029em;text-align:center;text-wrap:balance}
 .prose p:last-child::after {content:'';display:inline-block;width:.46em;height:.46em;background:var(--red);margin-left:.5em;transform:translateY(-.04em);border-radius:50%}
-.endmatter {max-width:46rem;width:var(--wrap);margin:-1.3rem auto 5.2rem}
-.closing {flex-direction:column;align-items:flex-start;gap:.45rem}
-.closing h2 {font:400 clamp(1.86rem,3vw,2.4rem)/1.08 var(--display);letter-spacing:-.03em;text-wrap:balance}
-.closing p {font:400 1.08rem/1.63 var(--ui);margin-top:.45rem;text-wrap:pretty}
+.endmatter {max-width:46rem;width:var(--wrap);margin:0 auto 5.2rem;padding-top:1.8rem;border-top:1px solid var(--ink)}
+.endmatter p {font:400 1.08rem/1.63 var(--ui);margin-top:.45rem;text-wrap:pretty}
 .bottom .save {font-weight:600}
 .bottom {display:flex;align-items:center;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;border-top:1px solid var(--rule);padding:1.5rem 0 1.7rem; font-size:.94rem;font-weight:550}
 .bottom p{font-size:.88rem;color:var(--muted);font-weight:450}
@@ -117,7 +115,7 @@ html:has(dialog[open]) {overflow:hidden;scrollbar-gutter:stable}
  .prose p:first-child:first-letter{font-size:4em}
  .prose figure{margin-block:1.9em;width:min(98vw,37rem)}
  blockquote{font-size:clamp(1.925rem,7.3vw,2.4rem);text-align:left;line-height:1.14}
- .closing p{font-size:1rem}
+ .endmatter p{font-size:1rem}
  .endmatter{margin-bottom:3rem}
  .bottom{display:grid;gap:1rem;justify-items:start;padding:1.2rem 0 1.7rem}
  .bottom p{order:2;font-size:.825rem}
@@ -149,7 +147,6 @@ html[lang=cs] .deck{font-size:clamp(1.28rem,1.88vw,1.86rem);line-height:1.28}
 @media(max-width:950px){html[lang=cs] .prose{font-size:1.2rem}html[lang=cs] .deck{font-size:1.24rem}}
 @media(max-width:730px){html[lang=cs] .prose{font-size:1.13rem;line-height:1.62}html[lang=cs] .deck{font-size:clamp(1.18rem,5vw,1.45rem)}}
 @media(max-width:560px){.mast .save{display:none}}
-.closing p a{font-weight:600}
 .toc{display:none}
 /* Beside the text only where it clears the pictures, which are wider than the text. */
 @media screen and (min-width:1240px){
@@ -164,47 +161,10 @@ html[lang=cs] .deck{font-size:clamp(1.28rem,1.88vw,1.86rem);line-height:1.28}
  .toc a[aria-current]{color:var(--ink);font-weight:650}
  .toc a[aria-current]:before{content:'';position:absolute;left:-.95rem;top:.72rem;width:.42rem;height:.42rem;border-radius:50%;background:var(--red)}
 }
-.paper-score {position:relative;display:flex;align-items:stretch;width:100%;margin:1em auto 1.65em;height:116px;isolation:isolate}
-.paper-score.empty {width:75%;height:4em;max-height:90px;margin:1.55em auto 1.8em;pointer-events:none}
-.paper-score>svg {width:100%;height:100%;position:absolute;inset:0;pointer-events:none;z-index:-1}
-.paper-score .tone {width:12.5%;height:100%;position:absolute;left:var(--x);transform:translateX(-50%);display:flex;align-items:center;justify-content:center;outline-offset:-2px;border-radius:4px}
-.tone i {top:var(--y);position:absolute;height:13px;width:19px;border-radius:62% 47% 60% 48%;background:currentColor;transform:translateY(-50%) rotate(-18deg);display:block}
-.tone::before {content:'';position:absolute;top:calc(var(--y) - 42px);height:40px;margin-left:16px;background:currentColor;width:1.8px;transform:rotate(.4deg)}
-.tone[data-low="false"]:before {top:calc(var(--y) + 2px);margin-left:-16px}
-.tone[data-edited=true]{color:var(--darkred)}
-.tone:is(:hover,:focus-visible,.live) {color:var(--red);z-index:1}
-.tone.live i {scale:1.15;transform-origin:top}
-.endmatter .coda {margin:0 auto 2.8rem;border-bottom:1px solid var(--ink);padding:0 0 2rem}
-.coda .paper-score {margin:0 auto .65rem}
-.tune-tools,.tune-tools div,.play {display:flex;align-items:center}
-.tune-tools{font:600 .94rem/1.35 var(--ui);gap:.9rem 1rem;flex-wrap:wrap;justify-content:space-between}
-.tune-tools p{width:100%;font-size:1.04rem;font-weight:470}
-.tune-tools div{gap:1.3rem}
-.tune-tools button{min-height:44px}
-.play{background:var(--ink);color:var(--paper);border-radius:100px;padding:.65rem 1.25rem;gap:.6rem;letter-spacing:-.02em}
-.play:before{content:'';width:0;height:0;border-left:.65rem solid;border-top:.38rem solid transparent;border-bottom:.38rem solid transparent}
-.play.playing:before{height:.64rem;border:0;width:.64rem;background:currentcolor}
-.play:hover{background:var(--darkred)}
-.formats button{text-decoration:underline;text-underline-offset:.2em}
-.rhythm small{font-size:.83em;color:var(--darkred);margin-left:.22em;font-variant-numeric:tabular-nums}
-.tune-tools button:not(.play):hover{color:var(--red)}
+.paper-score{width:75%;height:4em;max-height:90px;margin:1.55em auto 1.8em}
+.paper-score svg{width:100%;height:100%;display:block}
+@media (max-width:730px){.paper-score{width:94%}}
 .chapters{display:none}
-@media (max-width:730px) {
- .tune-tools{gap:.4rem .8rem;font-size:.88rem}
- .tune-tools p {font-size:.95rem;line-height:1.42;text-wrap:pretty}
- .tune-tools div{gap:.88rem}
- .play{padding:.68rem .95rem}
- .paper-score .tone i{width:16px;height:11px}
- .tone::before{margin-left:13px}
- .tone[data-low=false]:before{margin-left:-13px}
- .endmatter .coda{padding:0 0 1.55rem;margin-bottom:1.8rem}
- .paper-score.empty{width:94%}
-}
-@media (max-width:480px){
- .tune-tools .perform{width:100%;justify-content:space-between}
- .tune-tools .formats{width:100%;gap:1.5rem}
- .tune-tools .formats:before{content:'';height:1px;background:var(--rule);flex:1}
-}
 @media screen and (max-width:1239px){
  .chapters {display:block;margin:auto;width:min(86.7%,41rem);border-bottom:1px solid var(--rule)}
  .chapters summary{display:flex;align-items:center;justify-content:space-between;font:600 .96rem/1.2 var(--ui);padding:1rem 0;cursor:pointer;list-style:none}
@@ -234,29 +194,10 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
 <nav class="toc" data-l="cs" lang="cs" aria-label="Obsah"><div><p>Obsah</p><ol>{{contents:cs}}</ol></div></nav>
 <div class="prose" data-l="en">{{essay:en}}</div>
 <div class="prose" data-l="cs" lang="cs">{{essay:cs}}</div></div></article>
-<section class="endmatter"><section id="coda" class="coda" aria-label="Melody" data-cs-aria-label="Melodie" data-score="24376532" data-rhythm="0">
-  <div class="paper-score" role="group" aria-label="Notes" data-cs-aria-label="Noty">{{staff}}</div>
-  <div class="tune-tools">
-    <p data-l="en">Tap a note to change it. Take the tune with you.</p>
-    <p data-l="cs" lang="cs">Klepnutím na notu ji změníte. Melodii si můžete odnést.</p>
-    <div class="perform">
-      <button type="button" class="play"><span data-l="en">Play</span><span data-l="cs">Přehrát</span></button>
-      <button type="button" class="rhythm"><span data-l="en">Change rhythm</span><span data-l="cs">Změnit rytmus</span> <small aria-live="polite"></small></button>
-    </div>
-    <div class="formats">
-      <button type="button" data-file="mid" aria-label="Download MIDI" data-cs-aria-label="Stáhnout MIDI">MIDI ↓</button>
-      <button type="button" data-file="wav" aria-label="Download WAV" data-cs-aria-label="Stáhnout WAV">WAV ↓</button>
-    </div>
-    <p class="audio-error" role="status" hidden><span data-l="en">Playback unavailable. Download the WAV to listen.</span><span data-l="cs">Přehrávání není dostupné. Melodii si můžete stáhnout ve formátu WAV.</span></p>
-  </div>
-</section>
-
-<div class="closing" data-l="en"><h2>Make the case for abolition.</h2>
-<p>The next time someone asks who should own a song, ask why anyone should. If you’re open to a world without intellectual property, make the case for it in your own words, at a rehearsal, in a classroom, at a union meeting or over dinner with friends.</p>
-<p>Ask the people there how they’d pay the drummer. Take their best answers into the next conversation.</p></div>
-<div class="closing" data-l="cs" lang="cs"><h2>Mluvme o zrušení duševního vlastnictví.</h2>
-<p>Až se příště někdo zeptá, komu by měla patřit písnička, zeptejte se, proč by vůbec měla někomu patřit. O tom, jak by se nám žilo bez duševního vlastnictví, se dá mluvit na zkoušce kapely, ve třídě, na schůzi odborů i u večeře s přáteli.</p>
-<p>Zeptejte se ostatních, jak by zaplatili bubenici. Až na to jinde přijde řeč, povězte tam, co vám řekli.</p></div></section>
+<aside class="endmatter">
+<p data-l="en">If you’re open to abolishing intellectual property, make the case for it in your own words. Ask the people you work with who ought to get those three days.</p>
+<p data-l="cs" lang="cs">Jestli vám dává smysl zrušit duševní vlastnictví, řekněte lidem kolem sebe vlastními slovy proč. Zeptejte se těch, se kterými pracujete, komu by měly připadnout ty tři dny.</p>
+</aside>
 </main>
 <footer class="bottom wrap"><p><span data-l="en">No rights reserved (<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0</a>), except that the fonts keep their own open licence. Illustrations generated with AI.</span><span data-l="cs" lang="cs">Žádná práva vyhrazena (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.cs" rel="license">CC0</a>), jen písma mají vlastní otevřenou licenci. Ilustrace vytvořila umělá inteligence.</span></p><nav aria-label="More" data-cs-aria-label="Další"><button type="button" class="save" title="Download the complete illustrated essay as an offline HTML file" data-cs-title="Stáhnout celou ilustrovanou esej jako soubor HTML pro čtení bez připojení"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7.5" width="12.8" height="13.8" rx="1.9"/><path d="M5 16.4H4.4A1.5 1.5 0 0 1 3 15V4.5a1.8 1.8 0 0 1 1.8-1.8H14a1.6 1.6 0 0 1 1.6 1.6v.4"/></svg><span aria-live="polite" class="savelabel">Keep a copy</span></button><button type="button" class="textbutton" data-sources aria-haspopup="dialog"><span data-l="en">Sources</span><span data-l="cs" lang="cs">Zdroje</span></button><a href="#top"><span data-l="en">Back to top</span><span data-l="cs" lang="cs">Zpět nahoru</span></a></nav></footer>
 <dialog class="info" id="sources" aria-labelledby="source-title">
@@ -340,14 +281,10 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
   document.querySelectorAll('.chapters a').forEach(link => link.addEventListener('click', () => {
     link.closest('details').open = false;
   }));
-  {{melody}}
   const buttons = [...document.querySelectorAll('.save')];
   let timer;
   function keep() {
-    stopMelody();
     const copy = document.documentElement.cloneNode(true);
-    copy.querySelectorAll('.tone').forEach(el=>el.remove());
-    copy.querySelector('.audio-error').hidden = true;
     copy.querySelectorAll('.chapters').forEach(el=>el.open=false);
     copy.querySelector('.progress').removeAttribute('style');
     copy.querySelectorAll('.focused').forEach(el=>el.classList.remove('focused'));

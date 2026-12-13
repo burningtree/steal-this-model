@@ -76,7 +76,7 @@ def essay(lang, order):
         else:
             out.append(paragraph(block, lang, order))
             if len(out) == 1:
-                out.append(f'<div class="paper-score empty" aria-hidden="true">{STAFF}</div>')
+                out.append(f'<div class="paper-score" aria-hidden="true">{STAFF}</div>')
     return "\n".join(out), "".join(contents), round(words / WORDS_PER_MINUTE[lang])
 
 
@@ -116,8 +116,6 @@ def main():
         raise SystemExit("Match the paragraphs, headings and illustrations in English and Czech.")
 
     values = {
-        "staff": STAFF,
-        "melody": (ROOT / "melody.js").read_text("utf-8").rstrip(),
         "sources": "\n".join(source_item(n, key) for n, key in enumerate(order, 1)),
         "font-licences": html.escape((ROOT / "assets/FONT-LICENCES.txt").read_text("utf-8")),
     }

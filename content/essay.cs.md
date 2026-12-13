@@ -68,7 +68,7 @@ Největší škoda je nejtišší. Dítě, které slyší písničku a zazpívá
 
 ## Nejlepší argument proti nám
 
-Co kdyby nám někdo dokázal, že díky autorskému právu přišla na svět spousta krásných věcí, o které bychom jinak přišli? Co bychom si s tím počali? Dvě ekonomky se vypravily do opery a vrátily se s odpovědí.
+Právě jsme vás požádali, abyste si představili desky, které kvůli autorskému právu nevznikly. Dlužíme druhé straně, že to zkusíme i obráceně. Co by dnes v regálech chybělo, kdyby autorské právo nikdy neexistovalo?
 
 Když Napoleon dobyl severní Itálii, přišlo s ním francouzské právo a skladatelé v Lombardii a Benátsku získali v roce 1801 autorská práva, na která se jinde v Itálii čekalo ještě desítky let. Michela Giorcelli a Petra Moser spočítaly nové opery. Podle jejich odhadu jich tam, kde skladatelé nové právo měli, napsali víc než dvakrát tolik, než by jich napsali bez něj. Víc se jich také udrželo na repertoáru po řadu let. Když se později doba ochrany prodloužila, srovnatelný přínos už ekonomky nenašly.[^opera]
 
@@ -114,7 +114,11 @@ V roce 2022 se to stalo znovu, polskému malíři draků Gregu Rutkowskému. Už
 
 Má pravdu a je to ta nejlepší výtka, jakou kdo proti těm strojům vznesl. Všimněte si ale, o co přišel. O draky ne a o styl také ne, ten autorské právo nikdy nechránilo. Přišel o jméno a o cestu, která od něj vede k jeho práci. To mu dlužíme a nikdo kvůli tomu nemusí vlastnit žádný obraz. Vydávat stroj za něj je lež, a co si počít se lháři, věděli lidé dávno předtím, než vznikl první autorský úřad.
 
-Studiová bubenice může přijít o něco jiného. Deset let hrála na cizích deskách a jednoho dne přestal zvonit telefon. Producent už dostane, co potřebuje, ze stroje, který se učil mimo jiné z její hry. Když bude po vůli vydavatelům, dostanou za to zaplaceno oni. Když bude po našem, dostane bubenice kopii stroje. O práci přišla v obou případech.
+A teď tu devátou minutu dopřejme studiové bubenici. Dávno už měla jít spát, ale pořád sedí u kuchyňského stolu a poslouchá rytmus, se kterým se už léta trápí. Ukázalo se, že jí chyběla třetí ruka. Poprvé v životě slyší, co by ta ruka hrála.
+
+V deset má být ve studiu. V půl desáté jí volá producent, že ji dnes nebude potřebovat. Taky byl vzhůru dlouho do noci. U stejného stroje.
+
+Deset let mu hrála na deskách. Z některých se učil i ten nástroj, který jim oběma udělal takovou radost. Když bude po vůli vydavatelům, dostanou za to zaplaceno oni. Když bude po našem, dostane bubenice kopii stroje. O práci přišla v obou případech.
 
 Řekněte jí, že jí posluchači zaplatí příští desku, a možná se docela po právu zeptá, kdo z těch lidí v sále ví, jak se jmenuje. Lístek si koupili na zpěvačku. Deset let věděl, co v ní je, hlavně ten producent, který jí teď přestal volat.
 
@@ -130,9 +134,13 @@ Jedna věc je mít vlastní kopii stroje. Druhá je rozhodovat o čase, který n
 
 Zatímco jsme přemýšleli, co si s těmi stroji počít, nahrávací společnosti nezahálely. Firmy, které je staví, nejdřív zažalovaly. Pak jim udělaly nabídku.
 
-V říjnu 2025 se Universal dohodl s hudebním generátorem Udio. Lidé, kteří si ho platili, zjistili, že si vlastní písničky nemůžou stáhnout. Po pozdvižení dostali čtyřicet osm hodin na to, aby si vyzvedli své věci. Od té doby platí, že co uvnitř vytvoříte, uvnitř zůstane.[^udio] V květnu 2026 Universal se Spotify oznámily, že fanoušci budou moct za příplatek vytvářet pomocí umělé inteligence covery a remixy. Umělci se prý zapojí a dostanou zaplaceno.[^remix]
+V říjnu 2025 se Universal dohodl s hudebním generátorem Udio. Lidé, kteří si ho platili, zjistili, že si vlastní písničky nemůžou stáhnout. Po pozdvižení dostali čtyřicet osm hodin na to, aby si vyzvedli své věci.[^udio]
 
-Jen si představte, kolik důvtipu bylo potřeba na to, aby vznikl stroj, který umí skládat hudbu. A kolik dalšího důvtipu padlo na to, aby si člověk tu písničku nemohl odnést domů. Je to ten prázdný list z roku 1575. Vydavatelství nemůžou vlastnit hudbu, která ještě neexistuje, a tak se snaží vlastnit místo, kde ji tvoříte. Technologické firmy s tím dokážou žít, protože na to mají. Když vyšlo najevo, že si Anthropic pořídil knihovnu z pirátských knih, vyrovnal se s autory za 1,5 miliardy dolarů.[^anthropic] Znělo to jako trest a byla to zároveň cena vstupenky. Kdo začíná doma v pokojíku, ten si ji nekoupí nikdy.
+V nápovědě Udia stojí za přečtení jedna krátká zpráva. Na téže stránce, kde firma oznamuje, že vypnula stahování, se dočtete, že u tarifu Standard zdvojnásobila měsíční příděl kreditů z 1 200 na 2 400.[^udiocredits] Hudby jste mohli udělat víc než kdy dřív. Domů jste si jí mohli odnést míň.
+
+V květnu 2026 Universal se Spotify oznámily, že fanoušci budou moct za příplatek vytvářet pomocí umělé inteligence covery a remixy. Zapojení interpreti a autoři mají dostat zaplaceno.[^remix]
+
+Je to ten prázdný list z roku 1575. Vydavatelství nemůžou vlastnit hudbu, která ještě neexistuje, a tak se snaží vlastnit místo, kde ji tvoříte. Technologické firmy s tím dokážou žít, protože na to mají. Když vyšlo najevo, že si Anthropic pořídil knihovnu z pirátských knih, vyrovnal se s autory za 1,5 miliardy dolarů.[^anthropic] Znělo to jako trest a byla to zároveň cena vstupenky. Kdo začíná doma v pokojíku, ten si ji nekoupí nikdy.
 
 Nějaký rozumný kompromis se přece musí najít. Autorské právo se koneckonců špatně vymáhá už tři sta let a nebe nespadlo. Jenže vymáhat se vůbec dalo jen proto, že kopie odněkud pocházely. Byl tu lis, sklad, kino, web nebo král pirátů. Model ve vašem počítači žádnou takovou adresu nemá. To, co vytvoří, většinou není kopie ničeho určitého a nikdo si toho nevšimne. Kdo ho chce uhlídat, musí přijít dřív. Musí rozhodnout, co se stroje smějí naučit a které z nich smějí lidé spouštět, a pak se musí dívat.
 
@@ -160,7 +168,13 @@ Kratší doba ochrany by byla zlepšení. Spravedlivější licence taky. Jenže
 
 Chceme zrušit duševní vlastnictví. U autorského práva to znamená, že jakmile někdo dílo zveřejní, má mít každý právo ho kopírovat, překládat, hrát, rozebrat, prodat nebo rozdat. Pro software velké firmy to platí zrovna tak jako pro desku písničkáře.
 
-Snadno se řekne, že potřebujeme dalšího Aarona Swartze, když tím myslíme, že bychom rádi, aby byl někdo statečný za nás. Knihovna se může rozhodnout, že mít kopii stojí za to, i kdyby ji měla hájit u soudu. Univerzita se může postavit za člověka, který ji zpřístupní. Odbory můžou zařídit, aby ten, kdo se v pondělí ozve, měl v pátek ještě práci.
+Řekněme, že se nám to povedlo. O půlnoci na celém světě zaniknou všechna autorská práva.
+
+Minutu po půlnoci se bubenice přihlásí ke svému účtu, aby si vyzvedla písničku. Tlačítko na stažení tam pořád není.
+
+Tady bychom se my, kdo chceme autorské právo zrušit, měli na chvíli zastavit. Zákon jí může přes noc vrátit svobodu udělat si kopii. Kdo jí dá tu kopii?
+
+A jsme zpátky u člověka s průkazkou do knihovny. Snadno se řekne, že potřebujeme dalšího Aarona Swartze, když tím myslíme, že bychom rádi, aby byl někdo statečný za nás. Knihovna se může rozhodnout, že mít kopii stojí za to, i kdyby ji měla hájit u soudu. Univerzita se může postavit za člověka, který ji zpřístupní. Odbory můžou zařídit, aby ten, kdo se v pondělí ozve, měl v pátek ještě práci.
 
 Začněte tedy tím, co je vaše. Když něco vytvoříte, pusťte to do světa, bez podmínek a bez seznamu schválených použití. Kdo si chce písničku nechat pro sebe, má k tomu odjakživa dokonalý způsob: nezpívat ji. Co po nás ale nikdo nemůže slušně chtít, je zazpívat ji celému světu a dál ji vlastnit v hlavách všech ostatních.
 
@@ -194,8 +208,10 @@ Známe dokonce jméno jednoho z lidí, kteří si ten papír koupili. Robert Dow
 
 Něco z toho, co Byrd napsal později, zpívali za zavřenými dveřmi katolíci, jejichž bohoslužby byly proti zákonu. Sbory po celém světě jeho hudbu zpívají dodnes a žádný z nich k tomu nepotřebuje dopis od královny.
 
-Zase jsme dostali prázdný list, ten největší, jaký kdy byl, a tenhle umí odpovídat zpěvem. Někteří už spěchají, aby si ho nechali připsat. Ať si ty formuláře vyplní.
+Jednu maličkost jsme ještě nedořešili. Komu připadly ty tři dny?
 
-Mezitím někdo sedí u kuchyňského stolu a v hlavě má melodii, která mu nedá pokoj. Má ji od babičky nebo z reklamy a zpívá ji špatně. Zabrouká ji stroji a ten, protože slyšel všechno, mu něco zabrouká zpátky. Není to ono, a tak to člověk změní. O půlnoci už je to jiná písnička. Pošle ji kamarádce, která ji zkazí, a někomu do Belému, kdo ji nezkazí. V tomhle příběhu není žádná královna, žádná firma ani licence a vlastně ani žádná esej. Víc jsme ani nechtěli. Prázdný list, který nepatří nikomu.
+Dejme je bubenici.
 
-*My už jsme na něj začali psát.*
+Je středa ráno. Zase sedí u kuchyňského stolu a v hlavě má melodii, která jí nedá pokoj. Má ji od babičky nebo z reklamy a zpívá ji špatně. Zabrouká ji stroji. Ten jí něco zabrouká zpátky. Není to ono, tak to změní. O půlnoci už je to jiná písnička. Pošle ji kamarádce, která ji zkazí, a někomu do Belému, kdo ji nezkazí.
+
+V pátek už si všichni zpívají zrovna ten kousek, který kamarádka zkazila.
