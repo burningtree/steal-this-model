@@ -10,7 +10,7 @@ An illustrated essay on how art came to be owned, who holds the keys, and why th
 | --- | --- |
 | `content/essay.en.md`, `content/essay.cs.md` | The text. `[^key]` cites a source. |
 | `content/sources.json` | The sources, with notes in both languages |
-| `template.html` | Layout, styles, the language switch and the sources panel |
+| `template.html` | Layout, styles, the language switch, the contents list and the sources panel |
 | `assets/` | Illustrations and fonts |
 
 Both languages need the same paragraphs in the same order, so that the switch keeps the reader's place.

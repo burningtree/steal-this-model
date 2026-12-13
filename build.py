@@ -52,9 +52,9 @@ def paragraph(text, lang, order):
 
 
 def essay(lang, order):
-    """Render one language. Returns its HTML and reading time in minutes."""
+    """Render one language. Returns its HTML, its contents list and reading time in minutes."""
     blocks = (ROOT / f"content/essay.{lang}.md").read_text("utf-8").strip().split("\n\n")
-    out, words, pictures = [], 0, 0
+    out, contents, words, pictures = [], [], 0, 0
     for block in blocks:
         picture = re.fullmatch(r"!\[(.*)\]\((.+)\)", block)
         if picture:
@@ -69,10 +69,12 @@ def essay(lang, order):
         if block.startswith("> "):
             out.append(f"<blockquote>{tidy(block[2:], lang)}</blockquote>")
         elif block.startswith("## "):
-            out.append(f"<h2>{tidy(block[3:], lang)}</h2>")
+            title, anchor = tidy(block[3:], lang), f"{lang}-{len(contents) + 1}"
+            out.append(f'<h2 id="{anchor}">{title}</h2>')
+            contents.append(f'<li><a href="#{anchor}">{title}</a></li>')
         else:
             out.append(paragraph(block, lang, order))
-    return "\n".join(out), round(words / WORDS_PER_MINUTE[lang])
+    return "\n".join(out), "".join(contents), round(words / WORDS_PER_MINUTE[lang])
 
 
 def source_item(number, key):
@@ -105,7 +107,7 @@ def main():
         "font-licences": html.escape((ROOT / "assets/FONT-LICENCES.txt").read_text("utf-8")),
     }
     for lang in ("en", "cs"):
-        values[f"essay:{lang}"], minutes = essay(lang, order)
+        values[f"essay:{lang}"], values[f"contents:{lang}"], minutes = essay(lang, order)
         values[f"minutes:{lang}"] = str(minutes)
 
     page = (ROOT / "template.html").read_text("utf-8")
