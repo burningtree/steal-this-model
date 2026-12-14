@@ -4,7 +4,9 @@ Nobody had stolen anything from them. The blank page contained no work of theirs
 
 You could still take a pen and rule five lines yourself. It was the moment you wanted a machine to do it that the Queen took an interest.
 
-Four and a half centuries later there’s another machine on the table. It can learn from every picture, book and song we’ve made. A handful of people would like to do with it what Elizabeth did with the paper. If they succeed, we’ll spend our lives renting our own culture back from them.
+Four and a half centuries later there’s another machine on the table. It can learn from every picture, book and song we’ve made, and then it can make new ones.
+
+For three hundred years copyright has been about what people may copy. Now it’s reaching for what their machines may learn. That’s a bigger thing to own than a song, because whoever owns it has a say in what the rest of us will be able to make. A handful of people would like to do with the new machine what Elizabeth did with the paper. If they succeed, we’ll spend our lives renting our own culture back from them.
 
 ## A favour from the Queen
 
@@ -14,6 +16,8 @@ Eighteen years before Elizabeth’s gift, her elder sister had struck a bargain 
 
 Inside the Company, a member who entered a book in the register owned the right to print it for ever. It was called his *copy*, and that’s where the word copyright comes from. Authors couldn’t join the Company, so they couldn’t own a copy of their own work. The thing existed for a century and a half before anyone thought of giving it to writers. It was an agreement between people with power and people with machines about who else could use a machine.
 
+![A hand in a lace cuff offers an enormous red key to two men at a printing press.](privilege.webp)
+
 ## Enter the author
 
 In 1695 Parliament let the law behind the arrangement lapse, and for the first time almost anyone in England could print almost anything. The stationers asked for their monopoly back, and were refused. Then they found a better way to ask. In December 1709 they told Parliament that piracy was ruining them and, what was worse, discouraging writers.[^anne]
@@ -22,7 +26,7 @@ A guild asking for its privileges looks greedy. A guild standing behind a hungry
 
 The booksellers spent decades in court trying to make the right eternal again, always in the name of the authors who had sold it to them. In 1774 the House of Lords said no.[^donaldson] It hardly mattered. They lost the case and won the next two centuries. In the United States a novel written today will generally stay locked until seventy years after its author is dead, which is a curious way to encourage someone.[^copyright]
 
-By now the story has its shape, and it hasn’t changed since. A new machine lets people copy. Someone who was doing well out of the old machine goes to the state and asks for a gate. An artist is brought out and stood in front of it.
+By now the story has its shape, and we’ll meet it again. A new machine lets people copy. Someone who was doing well out of the old machine goes to the state and asks for a gate. An artist is brought out and stood in front of it.
 
 ## What a copy is for
 
@@ -50,9 +54,7 @@ In 1939 Solomon Linda walked into a studio in Johannesburg and improvised a melo
 
 His story is usually told as a failure of copyright. It worked as designed. Copyright turns a song into something that can be sold, and the person selling usually needs the money by Friday, while the person buying can wait thirty years. A right that can be taken from you with ten shillings and a pen isn’t protecting you. It’s the handle by which you’re picked up.
 
-Today you can make a record in a bedroom, a film on a telephone or a book at a kitchen table and send it round the world before supper. The cost of getting a copy to the other side of the world has fallen almost to nothing. How much of the bargain should have survived the journey?
-
-We’re told that this is what it costs to look after musicians. In 2025 music from the three major labels, together with the independents that bargain as one, made up 72 per cent of listening on Spotify.[^share] But a study of more than five thousand American musicians, published in 2013, found that, taken together, 78 per cent of what they earned had little or nothing to do with copyright. Only in the highest income bracket did copyright bring in most of the money.[^income] It would be interesting to know which of those musicians gets invited to speak for the others.
+We’re told that this is what it costs to look after musicians. But a study of more than five thousand American musicians, published in 2013, found that, taken together, 78 per cent of what they earned had little or nothing to do with copyright. Only in the highest income bracket did copyright bring in most of the money.[^income] It would be interesting to know which of those musicians gets invited to speak for the others.
 
 ## What it does to culture
 
@@ -61,6 +63,8 @@ For the rest of us the loss is harder to put a figure on. A culture is a habit o
 Sometimes the law kills on purpose. In 1922 a small German studio filmed *Dracula* as *Nosferatu*, without asking Bram Stoker’s widow. She went to court, and in 1925 a judge ordered every print and negative to be destroyed. By then copies had travelled abroad, beyond the reach of the order, and one of the great films of the century survives because some people didn’t do as they were told.[^nosferatu]
 
 More often it only has to wait. In 2005 a study for the Library of Congress looked at American recordings made before 1965 and found that their owners had put only 14 per cent of them back on sale.[^reissues] Most of the others belonged to people who had no use for them and could still take you to court if you did. Meanwhile the discs went on getting older.
+
+Books go the same way. In 2014 the law professor Paul Heald published a study of the books you could buy new on Amazon. There were more from the 1880s than from the 1980s.[^heald] Anyone was free to print the old ones. Most of the newer ones had an owner, and the owner hadn’t bothered. Nobody had banned them. It was enough that one person had the right to print them and no reason to.
 
 And sometimes it gets there before the work does. In 1988 Public Enemy built an album out of hundreds of scraps of other people’s records, packed so tightly that most of them couldn’t be recognised. By 1991, Chuck D said later, they’d had to change their whole style, because it cost too much to defend themselves against a claim.[^publicenemy] That December a judge in New York ruled against another rapper, Biz Markie, over a single sample. He opened with “Thou shalt not steal” and passed the matter to the public prosecutor.[^bizmarkie] You can still play the album from 1988. You can’t play the ones that nobody dared to make after it, and there’s no list of them anywhere.
 
@@ -78,15 +82,22 @@ When Napoleon conquered northern Italy, French law came with him, and in 1801 co
 
 That’s a good argument for a short copyright. Why give it up?
 
-Here’s an experiment those figures leave open. A dozen theatres put up the money between them. The composer gets the first instalment on the day she sits down to write. On opening night the score goes on sale in the foyer, and the smallest theatre in Italy can put the opera on next spring.
+What the study can’t tell us is whether some other way of paying composers would have done as well. So imagine one. A dozen theatres put up the money between them. The composer gets the first instalment on the day she sits down to write. On opening night the score goes on sale in the foyer, and the smallest theatre in Italy can put the opera on next spring.
 
-The catch is obvious. Why should any of the twelve pay if it can wait for the other eleven? The whole case for abolition turns on whether people can be persuaded to pay together for something that strangers will get for nothing. It’s a question worth keeping in mind when we come to the most expensive machine in this story.
+The catch is obvious. Why should any of the twelve pay if it can wait for the other eleven? A good deal of the case for abolition turns on whether people can be persuaded to pay together for something that strangers will get for nothing. It’s a question worth keeping in mind when we come to the most expensive machine in this story.
+
+It comes down to what’s scarce. The composer’s evenings are, and so is the soprano’s voice, and the year it takes to write a novel. Copies of the finished thing aren’t scarce at all. Copyright charges us for the copies and hopes that some of the money will find its way back to the evenings. We could pay for the evenings. Paying somebody to make a thing is quite different from paying somebody to let a thing that’s already been made be passed on.
+
+It’ll be harder for some than for others. A singer can sell tickets. A novelist, an illustrator or somebody making a film has to find the money before there’s anything to show, from a publisher, a library, a few thousand readers or a friend with a good job. We can’t promise that this would make artists secure. Copyright hasn’t made them secure either. And when a copy does cost somebody a sale, the loss is real. It doesn’t follow that they should have a say in what everybody else may sing.
 
 We do know a little about what happens when copying suddenly becomes easy. In 1999 Napster came along. Within a few years the record industry had lost a great deal of its income. Another economist went looking for the damage to the music, in critics’ lists, airplay and sales, and found no sign that it had got worse.[^napster]
 
-Once, American law even managed to separate the right to be paid from the power to say no. When the player piano arrived, American publishers sued over the paper rolls and lost, and in 1909 Congress gave them a right to be paid.[^rolls] But once a song had been recorded, anyone could record it again for a fixed fee, whether its owner liked it or not.[^covers] What followed was the century of the cover version. Jimi Hendrix released *All Along the Watchtower* within a year of Bob Dylan’s version, and Dylan has played it rather like Hendrix ever since.[^watchtower]
+Once, American law even managed to separate the right to be paid from the power to say no. When the player piano arrived, American publishers sued over the paper rolls and lost, and in 1909 Congress gave them a right to be paid.[^rolls] But once a song had been recorded, anyone could record it again for a fixed fee, whether its owner liked it or not.[^covers] What followed was the century of the cover version. Jimi Hendrix released *All Along the Watchtower* within a year of Bob Dylan’s version, and Dylan took to playing it rather like Hendrix.
 
-There’s a small marvel in that last detail. The man who wrote the song got something back from the man who borrowed it. Nobody drawing up a royalty statement would have known where to enter it.
+> Strange how when I sing it, I always feel it’s a tribute to him in some kind of way.
+> — Bob Dylan, 1985[^watchtower]
+
+The man who wrote the song got something back from the man who borrowed it. Nobody drawing up a royalty statement would have known where to enter it.
 
 ## Machines that make things
 
@@ -106,7 +117,7 @@ A musician could have done all that before. What’s getting cheaper is finding 
 
 Most of them deserve the ten minutes and no more. Once in a while, halfway through the ninth, something happens that you’d happily spend the next ten years trying to understand. How many people ever get to hear that minute? And how many ideas like that survive a meeting at which somebody has to explain in advance what the record is going to sound like?
 
-Now suppose you want somebody else to hear what happened in the ninth minute. Whose records were you using? What did the machine keep of them? In November 2025 a court in London decided that an image model didn’t contain the pictures it had learnt from. A week later a court in Munich decided that a language model did contain the song lyrics it had learnt, because it could be made to recite them.[^courts] Both were describing something true. A model mostly understands and sometimes remembers, like any musician. But suppose it remembered everything. So does a good choir, and nobody has yet explained why remembering a song should need a permit. In the United States a work made entirely by a machine can’t get a copyright of its own. The courts insist on a human author.[^thaler]
+Now suppose you want somebody else to hear what happened in the ninth minute. Whose records were you using? What did the machine keep of them? In November 2025 a court in London decided that an image model didn’t contain the pictures it had learnt from, and on 10 December 2026 the Court of Appeal turned down the challenge.[^getty] Neither was asked to decide whether the learning itself had been lawful. A week after that first ruling a court in Munich decided that a language model did contain the song lyrics it had learnt, because it could be made to recite them.[^courts] London and Munich were each describing something true. What a model keeps is mostly patterns and sometimes the thing itself. Whether that counts as understanding is an argument for another day. But suppose it remembered everything. So does a good choir, and nobody has yet explained why remembering a song should need a permit.
 
 ## A name is something else
 
@@ -114,9 +125,17 @@ There are good reasons why an artist might want to stop somebody making a copy. 
 
 In 1506 or thereabouts Albrecht Dürer discovered that an engraver called Marcantonio Raimondi was copying his woodcuts of the life of the Virgin, right down to the famous monogram, the D sheltering under the A. According to Vasari, who loved a good story, the authorities in Venice gave a wise answer. Raimondi could go on copying the pictures. He had to stop copying the signature.[^venice] Dürer wasn’t satisfied with wisdom. By 1511 he had a privilege from the Emperor, and he printed a warning at the end of the book. Pilferers of other men’s brains would lose their goods and put their bodies in mortal danger.[^durer] Venice had protected the truth about who made a thing. The Emperor was prepared to send soldiers.
 
-In 2022 it happened again, to a Polish painter of dragons called Greg Rutkowski. People using an image model named Stable Diffusion discovered that adding his name made everything look magnificent. Within weeks they’d done it around 93,000 times. When he searched for himself he found pictures he’d never painted, with his name on them. He didn’t blame the people playing with it. He was afraid that soon nobody would be able to find him.[^rutkowski]
+In 2022 it happened again, to a Polish painter of dragons called Greg Rutkowski. People using an image model named Stable Diffusion discovered that adding his name made everything look magnificent. Within weeks they’d done it around 93,000 times. When he searched for himself he found pictures he’d never painted, with his name on them. He didn’t blame the people playing with it. He wondered how much longer he’d be able to find his own work.
 
-He’s right, and it’s the best complaint anyone has made against these machines. But notice what he’s lost. It isn’t the dragons, and it isn’t a style, which copyright has never protected. It’s his name, and the way from his name to his work. We owe him that, and nobody needs to own a picture to give it to him. Passing off a machine as him is a lie, and people knew what to do about liars long before there was a copyright office.
+> It’s been just a month. What about in a year?
+> — Greg Rutkowski, 2022[^rutkowski]
+
+He’s right to worry. It’s the best complaint anyone has made against these machines. But notice what he’s lost. It isn’t the dragons, and it isn’t a style, which copyright has never protected. It’s his name, and the way from his name to his work. We owe him that, and nobody needs to own a picture to give it to him. Passing off a machine as him is a lie, and people knew what to do about liars long before there was a copyright office.
+
+Go back to *The Real Book*, this time to the legal edition. On page 376 you’ll find *Sophisticated Lady* and the names of three men. None of them is Lawrence Brown, the trombonist who said the first eight bars were his. He got fifteen dollars. Did he ever get a writing credit?
+
+> No, no. That check cancels you out.
+> — Lawrence Brown, 1976[^brown]
 
 Now give that ninth minute to a session drummer. She’s sitting at her kitchen table, long after she ought to have gone to bed, listening to a rhythm she’s been trying to get right for years. It turns out she needed a third hand. For the first time in her life she can hear what it would do.
 
@@ -142,15 +161,30 @@ In October 2025 Universal settled with a music generator called Udio. People who
 
 An extraordinary little document turned up in Udio’s help centre. On the same page that explained that downloads had been switched off, the company announced that it had doubled the monthly allowance on its Standard plan from 1,200 credits to 2,400.[^udiocredits] You could make more music than ever. You could take less of it home.
 
-In May 2026 Universal and Spotify announced plans to let fans make AI covers and remixes for an extra fee. Participating artists and songwriters would be paid.[^remix]
+It’s the blank page from 1575. The labels can’t own music that doesn’t exist yet, so they’re trying to own the place where you make it. The technology companies can live with that, because they can pay. When Anthropic was caught having built a library of pirated books, the judge had no quarrel with the learning. He found it fair. What he wouldn’t excuse was the library.[^bartz] The company settled with the authors for $1.5 billion.[^anthropic] By that court’s lights, then, you may teach a machine from every book there is, provided you can afford to buy them all first. It sounded like a punishment, and it was also the price of a ticket. Nobody starting out in a spare room will ever be able to buy one.
 
-It’s the blank page from 1575. The labels can’t own music that doesn’t exist yet, so they’re trying to own the place where you make it. The technology companies can live with that, because they can pay. When Anthropic was caught having built its library from pirated books, it settled with the authors for $1.5 billion.[^anthropic] It sounded like a punishment, and it was also the price of a ticket. Nobody starting out in a spare room will ever be able to buy one.
-
-There must be a reasonable compromise somewhere, surely. Copyright has been badly enforced for three hundred years, after all, and the sky has stayed up. But it could be enforced at all only because copies came from somewhere. There was a press, a warehouse, a cinema, a website, a pirate king. A model in your own computer has no such address. What it makes is usually a copy of nothing in particular, and no one will notice it. If you want to control it, you have to arrive earlier. You have to decide what machines may learn, and which of them people may run, and then you have to look.
+There must be a reasonable compromise somewhere, surely. Copyright has been badly enforced for three hundred years, after all, and the sky has stayed up. But it could be enforced at all only because copies came from somewhere. There was a press, a warehouse, a cinema, a website, a pirate king. A model in your own computer has no such address. What it makes is usually a copy of nothing in particular, and no one will notice it. If you want to control it, you have to arrive earlier. You have to decide what machines may learn, and which of them people may run. That’s no longer a law about copying. It’s a law about what you may keep on your own computer. And then you have to look.
 
 The looking has begun. Anna’s Archive, a group that copies libraries so that they can’t be lost, said it had copied 86 million files from Spotify. In April 2026 a court in New York entered a $322.2 million default judgment against it, $22.2 million for the music and $300 million for breaking the lock. It ordered every copy destroyed, and told the companies that had hosted the site to keep whatever might show who was behind it.[^judgment] Burn the books and keep the names. The Stationers would have known the form.
 
-In July 2008 a young programmer called Aaron Swartz wrote a short manifesto addressed to people who could walk into a university library, open a laptop and read things most of the world couldn’t afford to see. What did the person with the library card owe the people outside? His answer took ten words. “You have a duty to share it with the world.”[^manifesto]
+## The machine that forbids learning
+
+We’ve been hard on the record companies. Their successors may already be here.
+
+A company builds a machine out of what millions of people have made, and mostly doesn’t ask them. Then it sells the use of the machine, on one condition. OpenAI’s customers may not use what comes out of it to develop models that compete with OpenAI.[^openai] Anthropic’s may not use its service to train a rival.[^anthropicterms] Everybody’s work may go in. Nothing may come out that could teach a competitor.
+
+It isn’t only the machines you rent. ACE Music v1 Flash, a music model released in December 2026, is yours to download, and it’ll run on a good laptop. That’s more than most companies will give you. But its licence forbids you to train any unrelated model on the music it makes. You need separate written permission to build a music service on it, and again if you earn more than half a million dollars a year.[^acemusic] Imagine a piano teacher stipulating that none of her pupils may ever teach.
+
+Look at what’s being owned here. The company claims no rights in the songs. What it keeps for itself is a say in who may learn from them. That’s the new thing in this story, and it never occurred to the Queen.
+
+This essay was written by two such machines, one from OpenAI and one from Anthropic. We’ve given it away. Teach it to whatever you like.
+
+In July 2008 a young programmer called Aaron Swartz wrote a short manifesto about the business of locking up the world’s books and journals. He called it *“private theft of public culture”*.
+
+He was writing to people who could walk into a university library, open a laptop and read things most of the world couldn’t afford to see. What did the person with the library card owe the people outside? His answer took ten words.
+
+> You have a duty to share it with the world.
+> — Aaron Swartz, 2008[^manifesto]
 
 Two years later Swartz began downloading academic articles from JSTOR through the network at MIT. He downloaded 4.8 million of them. JSTOR settled with him and told federal prosecutors it wanted no charges brought. The prosecution went ahead. Swartz was twenty-six when he died, in January 2013, before the case came to trial.[^jstor]
 
@@ -158,7 +192,9 @@ We can’t know what Swartz would have made of generative AI. We can ask his que
 
 And if you decide to give them a copy, what do the rest of us owe you?
 
-Illich drew a line between tools that extend what you can do, on your own terms, and tools that make you depend on whoever runs them. He called the first kind convivial. The same model can be either.
+Illich drew a line between tools that extend what you can do, on your own terms, and tools that make you depend on whoever runs them. He called the first kind convivial. The same model can be either. It can know the same songs and make the same sounds. What matters is whether you’ve been let in to use it or you have it in your hands. People keep asking whether the machine will replace the musician. They might ask whether the musician will be allowed to own the instrument.
+
+We’ve been here before. The printing press, the personal computer and the internet each gave ordinary people something that only institutions had had, and each time somebody found a place to put a gate.
 
 In one future the machine that has learnt from everything we ever made has no owner. Only the copies do. One of them is yours. You can run it, change it, mend it and pass it on, and nobody can take it back. In another the machine belongs to a handful of companies, and we live in it as their tenants. We pay by the month to sing, to draw and, before long, to write a letter. They decide what may be made, who may make it and whether it can leave the building. They can raise the rent, change the rules or lock the door. The people who used Udio had forty-eight hours to pack.
 
@@ -174,6 +210,8 @@ Its printing works was a handful of women typing in their own flats. A typewrite
 
 The books carried a warning. In its commonest form it read *Výslovný zákaz dalšího opisování rukopisu*: further copying of this manuscript is expressly forbidden. Now read the first letters. *Vzdor* is the Czech word for defiance. Vaculík had hidden it there himself and told nobody, in case they laughed. Other workshops took the books and went on copying.
 
+![A red typewriter ribbon leads from a sheaf of carbon copies to a reader in a lighted window in Prague.](carbon-paper.webp)
+
 In 1978 Václav Benda tried to say what all this was good for. Attacking the regime was suicide, he wrote, and bargaining with it meant trusting it to have a conscience. So build beside it. He proposed parallel schools, parallel news and a parallel economy, and thought culture had already shown how it was done. Who should be sent the news first? The most important question, he said, was whether they could type.[^benda]
 
 A record label isn’t the secret police, and it would be shameful to pretend otherwise. But the method still works. You don’t wait for the censor to resign. You put in another sheet of carbon paper.
@@ -182,9 +220,12 @@ A record label isn’t the secret police, and it would be shameful to pretend ot
 
 A shorter term would be an improvement. So would a fairer licence. What neither gives us is the freedom to answer a work while it’s still speaking to us. A song about a strike is most useful to the people on the picket line while the strike is on. The right to put out a new verse in fifty years is a rather fine insult.
 
-We want to be rid of intellectual property. We aren’t asking Parliament to abolish it, since that’s where it came from. We mean to stop needing its permission. Once a work has been published, anybody should be free to copy it, translate it, perform it, take it apart, sell it or give it away. That goes for a company’s software as surely as for a songwriter’s record.
+We want to be rid of intellectual property. Patents and trade marks have histories of their own and need arguments of their own. This has been about copyright. We aren’t asking Parliament to abolish it, since that’s where the modern kind came from. We mean to stop needing its permission. Once a work has been published, anybody should be free to copy it, translate it, perform it, take it apart, sell it or give it away. That goes for a company’s software as surely as for a songwriter’s record.
 
-But suppose the parliaments surprise us. At midnight every copyright in the world expires.
+> Abolish copyright and cut the cultural conglomerates into pieces.
+> — Joost Smiers, 2009[^smiers]
+
+Suppose the parliaments surprise us and do half the job. At midnight every copyright in the world expires.
 
 At a minute past midnight the drummer signs in to collect her song. The download button is still missing.
 
@@ -206,19 +247,19 @@ There’s no licence for such a thing and there never will be. To ask for every 
 
 Who’s going to build it? Anyone who can bring something. A collector brings the shellac, a library brings its tapes, and somebody has a room full of computers standing idle at night. The money is found the way the twelve theatres found it. Each pledges what it can afford, and nobody pays until there’s enough. Everything about it is open: the model, the code, and a list of every name it learnt from, so that anyone who hears something they love can go and find whose it was. Nobody owns it, so nobody can sell it out from under us, and nobody can be leaned on to switch it off. By the time the lawyers have found an address, there’ll be a copy in every town.
 
-And then it comes home. The players who own their studio have three days a week to spare. They put a copy on the computer in the back room and teach it what only they know, and when it breaks the drummer has the back off it by lunchtime. The choir down the road teaches another. The one in Belém goes off in a direction nobody expected. There’s one machine that has heard everything, and ten thousand that have each understood it differently.
+And then it comes home. The players who own their studio have three days a week to spare. They put a copy on the computer in the back room and teach it what only they know, and when it breaks the drummer has the back off it by lunchtime. The choir down the road teaches another. The one in Belém goes off in a direction nobody expected. There’s one machine that has heard everything, and ten thousand that each play it differently.
 
-Whoever comes next begins where the others left off, and is free to compete with the people who built it. It isn’t so today, even with the models that are given away. One recent music model is available to download, yet its licence generally forbids using the music it produces to train another model.[^acemusic] Imagine a piano teacher stipulating that none of her pupils may ever teach.
+Whoever comes next begins where the others left off, and is free to compete with the people who built it. It won’t be free of charge. Another copy of a model costs next to nothing, but a better model doesn’t, and somebody has to pay for the electricity. So the hat will have to go round again. But nobody will have to start from nothing.
 
 Illich might well have hated all this, and he’d have had a point. A machine that has swallowed everything isn’t a bicycle. It may take half the world to build it. It mustn’t take half the world to run it. If it needs a power station and a priesthood, we’ll be tenants again, whoever’s name is on the deeds. So there’s a test. Can you run it at home? Can you mend it, change it and teach it something of your own? Can you switch it off and go on playing? Until you can, we haven’t finished.
 
 ![Neighbours carry away circuit boards, cables and a small computer as they take a large machine apart together.](shared-machine.webp)
 
-A machine worth having should be like a language. Nobody owns it, and everybody has the whole of it.
+A machine worth having should be like a language. Nobody owns it, and everybody has the whole of it. If it learnt from all of us, why should any of us have to ask before we use it?
 
 It can’t be taken back, and that cuts both ways. People have already done vile things with the image models that are loose, and somebody will do vile things with this.[^stable] Those people are the ones to stop, and what they do is a crime whatever they do it with. But to stop the model, somebody would have to know what’s on every computer, decide what each may run and go on watching for ever, everyone. A machine like that would do more damage than anything it was built to prevent, and it would pass to whoever governs next. Free people have always lived with some danger from what others can read, print and build. The other arrangement was tried in 1557, and it burned books.
 
-We’ll be told that this hands the world to the giants. The giants have it now. A giant can always afford the toll, and the toll is what keeps everybody else out.
+We’ll be told that this hands the world to the giants. The giants have it now. Without copyright they’d still have the money, the computers and the customers, and it would be foolish to pretend otherwise. What they’d lose is the right to send a lawyer after anyone who makes something better out of the same songs. A giant can always afford the toll, and the toll is what keeps everybody else out.
 
 And we’ll be told, as Biz Markie was, that thou shalt not steal. But when something is stolen, somebody no longer has it. When we’ve finished, every song will be where it was, and so will every picture and every book. The only thing missing will be the power to say no to everybody else. That’s the one thing here worth stealing.
 

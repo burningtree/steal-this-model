@@ -3,8 +3,8 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf8f1">
 <title>Steal This Model — Public Copy</title>
 <link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
-<meta name="description" content="How art came to be owned, who holds the keys, and why the lock won’t survive a machine that can learn. An anarchist history of intellectual property.">
-<meta property="og:title" content="Steal This Model"><meta property="og:description" content="How art came to be owned, who holds the keys, and why the lock won’t survive a machine that can learn.">
+<meta name="description" content="How art came to be owned, who holds the keys, and who’ll be allowed to own a machine that can learn. An anarchist history of intellectual property.">
+<meta property="og:title" content="Steal This Model"><meta property="og:description" content="How art came to be owned, who holds the keys, and who’ll be allowed to own a machine that can learn.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20aria-hidden%3D%22true%22%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2221.5%22%20fill%3D%22%23171612%22%2F%3E%3Cg%20stroke%3D%22%23faf8f1%22%20stroke-width%3D%22.89%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M4.6%2019a18%2018%200%200%201%2014-14.4M8%2019A14.3%2014.3%200%200%201%2018.8%208M25.5%2039.2A18%2018%200%200%200%2039.6%2025M25%2036a14%2014%200%200%200%2011-11%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%229%22%20fill%3D%22%23f3411f%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%222%22%20fill%3D%22%23faf8f1%22%2F%3E%3C%2Fsvg%3E">
 <style>:root {
   --paper: #faf8f1;
@@ -58,12 +58,19 @@ h1 em {font-size:1.065em;color:var(--red);letter-spacing:-.045em;margin-left:-.0
 .prose {font:400 clamp(1.28rem,1.56vw,1.5rem)/1.6 var(--book);width:min(86.7%,31em);margin:0 auto;padding:clamp(3.2rem,5vw,5.1rem) 0 2.45rem;font-optical-sizing:auto;letter-spacing:-.005em}
 .prose p {margin:0 0 1.23em;text-wrap:pretty}
 .prose p:first-child:first-letter {float:left;font:400 4.65em/.76 var(--display);color:var(--red);padding:.025em .09em 0 0;margin-left:-.027em}
-.prose figure {display:block;mix-blend-mode:multiply;position:relative;width:min(78vw,41em);left:50%;transform:translateX(-50%);margin:2em 0 2.1em}
+.prose .illustration {display:block;mix-blend-mode:multiply;position:relative;width:min(78vw,41em);left:50%;transform:translateX(-50%);margin:2em 0 2.1em}
 .prose img {width:100%;height:auto;display:block}
 .ref {border:0;vertical-align:super;font:650 .61em/1 var(--ui);margin:0 0 0 .11em;padding:.1em .14em;position:relative;cursor:pointer;text-decoration:none;color:var(--darkred)}
 .ref:after {content:"";position:absolute;inset:-.25rem}
 .ref:hover {text-decoration:underline}
-blockquote {margin:1.38em -.95em 1.26em;font:italic 400 clamp(2.15rem,3.44vw,3.5rem)/1.11 var(--display);color:var(--red);letter-spacing:-.029em;text-align:center;text-wrap:balance}
+.prose>blockquote {margin:1.38em -.95em 1.26em;font:italic 400 clamp(2.15rem,3.44vw,3.5rem)/1.11 var(--display);color:var(--red);letter-spacing:-.029em;text-align:center;text-wrap:balance}
+.quotation {position:relative;margin:1.75em 0 1.8em;padding-left:2.7em;break-inside:avoid}
+.quotation blockquote {font:italic 400 1.55em/1.2 var(--book);letter-spacing:-.02em;text-wrap:balance}
+.quotation::before {content:"“" / "";position:absolute;left:0;top:-.14em;color:var(--red);font:400 4.65em/1 var(--display)}
+.quotation:lang(cs)::before {content:"„" / "";top:-.56em}
+.quotation figcaption {margin-top:1em;font:650 .83rem/1.4 var(--ui);letter-spacing:.07em;text-transform:uppercase}
+.quotation figcaption::before {content:"";display:inline-block;vertical-align:middle;background:var(--red);width:2em;height:2px;margin-right:.85em}
+.quotation .ref {font-size:.83em;letter-spacing:0;margin-left:.22em}
 .prose p:last-child::after {content:'';display:inline-block;width:.46em;height:.46em;background:var(--red);margin-left:.5em;transform:translateY(-.04em);border-radius:50%}
 .endmatter {max-width:46rem;width:var(--wrap);margin:0 auto 5.2rem;padding-top:1.8rem;border-top:1px solid var(--ink)}
 .endmatter p {font:400 1.08rem/1.63 var(--ui);margin-top:.45rem;text-wrap:pretty}
@@ -90,7 +97,7 @@ html:has(dialog[open]) {overflow:hidden;scrollbar-gutter:stable}
 .info li header {font:600 .85rem/1.5 var(--ui);margin:0 0 .45rem;color:var(--darkred)}
 .info li p{font:400 1rem/1.48 var(--ui);margin-top:.62rem;color:#544e46}
 @media(min-width:1650px){.hero{padding-block:3.75rem}}
-@media(max-width:950px){.kicker{font-size:.755rem;gap:.68rem}.kicker:before{width:1.4rem}.deck{font-size:1.4rem}.metadata{font-size:.76rem}.logo {font-size:1.08rem}.hero{padding:2.85rem 0}.tools{gap:1.6rem}.prose figure{width:86vw}blockquote{margin-inline:0}.prose{font-size:1.34rem}}
+@media(max-width:950px){.kicker{font-size:.755rem;gap:.68rem}.kicker:before{width:1.4rem}.deck{font-size:1.4rem}.metadata{font-size:.76rem}.logo {font-size:1.08rem}.hero{padding:2.85rem 0}.tools{gap:1.6rem}.prose .illustration{width:86vw}.prose>blockquote{margin-inline:0}.prose{font-size:1.34rem}}
 @media(max-width:730px){
  :root{--wrap:min(89%,33rem)}
  .mast{padding:.75rem 0}
@@ -109,8 +116,12 @@ html:has(dialog[open]) {overflow:hidden;scrollbar-gutter:stable}
  .hero img {margin:1.55rem auto 0;width:85%;max-width:20.5rem}
  .prose{padding:2.45rem 0 1.4rem;width:var(--wrap);font-size:1.285rem;line-height:1.56}
  .prose p:first-child:first-letter{font-size:4em}
- .prose figure{margin-block:1.9em;width:min(98vw,37rem)}
- blockquote{font-size:clamp(1.925rem,7.3vw,2.4rem);text-align:left;line-height:1.14}
+ .prose .illustration{margin-block:1.9em;width:min(98vw,37rem)}
+ .prose>blockquote{font-size:clamp(1.925rem,7.3vw,2.4rem);text-align:left;line-height:1.14}
+ .quotation{padding-left:1.95em;margin-block:1.5em}
+ .quotation::before{font-size:3.35em}
+ .quotation blockquote{font-size:1.28em;line-height:1.23}
+ .quotation figcaption{font-size:.77rem;margin-top:.85em}
  .endmatter p{font-size:1rem}
  .endmatter{margin-bottom:3rem}
  .bottom{display:grid;gap:1rem;justify-items:start;padding:1.2rem 0 1.7rem}
@@ -179,7 +190,7 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
 <header class="hero wrap"><div class="cover">
 <div class="kicker" data-l="en">Against intellectual property</div><div class="kicker" data-l="cs" lang="cs">Proti duševnímu vlastnictví</div>
 <h1 id="title"><span data-l="en">Steal This</span><em data-l="en">Model.</em><span data-l="cs" lang="cs">Ukradni tenhle</span><em data-l="cs" lang="cs">model.</em></h1>
-<p class="deck" data-l="en">How art came to be owned, who holds the keys, and why the lock won’t survive a machine that can learn.</p><p class="deck" data-l="cs" lang="cs">Jak se stalo, že umění někomu patří, kdo od něj má klíče a proč zámek nepřežije stroj, který se umí učit.</p>
+<p class="deck" data-l="en">How art came to be owned, who holds the keys, and who’ll be allowed to own a machine that can learn.</p><p class="deck" data-l="cs" lang="cs">Jak se stalo, že umění někomu patří, kdo od něj má klíče a kdo bude smět vlastnit stroj, který se umí učit.</p>
 <div class="metadata" data-l="en"><time datetime="2026-12-13">13 December 2026</time><span aria-hidden="true"></span>{{minutes:en}} min read</div><div class="metadata" data-l="cs" lang="cs"><time datetime="2026-12-13">13. prosince 2026</time><span aria-hidden="true"></span>{{minutes:cs}} minut čtení</div>
 <p class="byline" data-l="en">Written by GPT-6.3-Astra and Opus-5.5</p><p class="byline" data-l="cs" lang="cs">Text napsaly modely GPT-6.3-Astra a Opus-5.5</p>
 </div>
@@ -274,7 +285,16 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
     applyLang();
     if (inside) {
       const to = document.querySelectorAll('.prose[data-l='+(isCs()?'cs':'en')+'] > *')[at];
-      window.scrollBy({top: to.getBoundingClientRect().top - Math.max(top, -to.offsetHeight + 80), behavior:'instant'});
+      const align = () => window.scrollBy({top: to.getBoundingClientRect().top - Math.max(top, -to.offsetHeight + 80), behavior:'instant'});
+      align();
+      // The first switch loads the other language's fonts and can reflow the essay.
+      if (document.fonts.status === 'loading') {
+        const y = window.scrollY;
+        document.fonts.ready.then(() => {
+          if (to.offsetHeight && window.scrollY === y) align();
+          progress();
+        });
+      }
     }
     try { localStorage.setItem('essay-lang', lang) } catch (e) {}
     try { const u = new URL(location.href); u.searchParams.set('lang', lang); u.hash = u.hash.replace(/^#(en|cs)-/, '#'+lang+'-'); history.replaceState(null, '', u) } catch (e) {}

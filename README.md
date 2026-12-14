@@ -1,6 +1,6 @@
 # Steal This Model
 
-An illustrated essay on how art came to be owned, who holds the keys, and why the lock won't survive a machine that can learn. In English and Czech.
+An illustrated essay on how art came to be owned, who holds the keys, and who'll be allowed to own a machine that can learn. In English and Czech.
 
 **Read it:** https://burningtree.github.io/steal-this-model/ · [česky](https://burningtree.github.io/steal-this-model/?lang=cs)
 
@@ -14,6 +14,13 @@ An illustrated essay on how art came to be owned, who holds the keys, and why th
 | `assets/` | Illustrations and fonts |
 
 Both languages need the same paragraphs in the same order, so that the switch keeps the reader's place. The build checks that headings, illustrations, paragraphs and citations line up.
+
+A single line beginning with `> ` sets one of the essay’s own lines in red. For a quotation in black italics, put the credit and citation on the next line, as in this example from the essay.
+
+```md
+> You have a duty to share it with the world.
+> — Aaron Swartz, 2008[^manifesto]
+```
 
 ## Build
 

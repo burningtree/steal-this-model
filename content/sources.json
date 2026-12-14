@@ -119,18 +119,6 @@
       "note": "Historie písně Mbube. Patnáct milionů dolarů je odhad. Rodina Solomona Lindy dosáhla v roce 2006 vyrovnání po žalobě, která se týkala i společnosti Disney."
     }
   },
-  "share": {
-    "url": "https://www.musicbusinessworldwide.com/the-empire-strikes-back-the-majors-and-merlin-gained-a-bit-of-market-share-on-spotify-last-year/",
-    "title": "The majors and Merlin gained a bit of market share on Spotify last year",
-    "en": {
-      "source": "Music Business Worldwide · 2026",
-      "note": "Based on Spotify’s annual report. Merlin negotiates licences for independent labels and distributors."
-    },
-    "cs": {
-      "source": "Music Business Worldwide · 2026",
-      "note": "Vychází z výroční zprávy Spotify. Merlin vyjednává licence za nezávislá vydavatelství a distributory."
-    }
-  },
   "income": {
     "url": "https://journals.librarypublishing.arizona.edu/arizlrev/article/7122/galley/6566/download",
     "title": "Money from Music",
@@ -155,18 +143,6 @@
       "note": "Rozhovor s autorkou vestavěného rytmu a také to, co Casio odpovídá lidem, kteří žádají o svolení."
     }
   },
-  "thaler": {
-    "url": "https://www.scotusblog.com/cases/case-files/thaler-v-perlmutter",
-    "title": "Thaler v. Perlmutter",
-    "en": {
-      "source": "SCOTUSblog · 2 March 2026",
-      "note": "The Supreme Court declined to review a ruling that copyright requires a human author. Work that combines human and machine contributions can still be partly protected."
-    },
-    "cs": {
-      "source": "SCOTUSblog · 2. března 2026",
-      "note": "Nejvyšší soud se odmítl zabývat rozsudkem, podle kterého musí být autorem člověk. Díla, na kterých se podílel člověk i stroj, mohou být zčásti chráněna."
-    }
-  },
   "udio": {
     "url": "https://www.clickorlando.com/business/2025/11/02/ai-song-generator-udio-offers-brief-window-for-downloads-after-universal-settlement-upsets-users/",
     "title": "AI song generator Udio offers brief window for downloads",
@@ -177,18 +153,6 @@
     "cs": {
       "source": "Associated Press · 2. listopadu 2025",
       "note": "Udio po dohodě s Universalem zastavilo stahování a potom ho na čtyřicet osm hodin povolilo."
-    }
-  },
-  "remix": {
-    "url": "https://newsroom.spotify.com/2026-05-21/universal-music-group-spotify-licensing-agreements-fan-made-covers-remixes/",
-    "title": "Licensing agreements for fan-made covers and remixes",
-    "en": {
-      "source": "Spotify & Universal Music Group · 21 May 2026",
-      "note": "The companies describe a planned paid add-on, artist participation and compensation."
-    },
-    "cs": {
-      "source": "Spotify a Universal Music Group · 21. května 2026",
-      "note": "Firmy popisují chystaný placený doplněk, zapojení umělců a jejich odměny."
     }
   },
   "judgment": {
@@ -300,15 +264,15 @@
     }
   },
   "watchtower": {
-    "url": "https://en.wikipedia.org/wiki/All_Along_the_Watchtower",
-    "title": "All Along the Watchtower",
+    "url": "https://ultimateclassicrock.com/jimi-hendrix-experience-all-along-the-watchtower-top-100-classic-rock-songs/",
+    "title": "The Jimi Hendrix Experience, ‘All Along the Watchtower’",
     "en": {
-      "source": "Wikipedia",
-      "note": "On Hendrix’s version and its influence on Dylan’s concerts."
+      "source": "Dave Swanson · Ultimate Classic Rock · 29 April 2012",
+      "note": "On the two recordings and how Dylan came to play the song Hendrix’s way. Dylan’s words come from the booklet that accompanied his 1985 collection Biograph."
     },
     "cs": {
-      "source": "Wikipedie",
-      "note": "O Hendrixově verzi a o tom, jak ovlivnila Dylanovy koncerty."
+      "source": "Dave Swanson · Ultimate Classic Rock · 29. dubna 2012",
+      "note": "O obou nahrávkách a o tom, jak Dylan začal hrát písničku po Hendrixově vzoru. Dylanova slova pocházejí z brožurky k jeho výběru Biograph z roku 1985."
     }
   },
   "recordings": {
@@ -340,11 +304,11 @@
     "title": "German and UK courts diverge on whether AI models infringe copyright",
     "en": {
       "source": "Osler · November 2025",
-      "note": "A law firm’s comparison of Getty Images v. Stability AI in London and GEMA v. OpenAI in Munich."
+      "note": "A law firm’s comparison of the first ruling in Getty Images v. Stability AI in London and GEMA v. OpenAI in Munich."
     },
     "cs": {
       "source": "Osler · listopad 2025",
-      "note": "Právnická firma srovnává londýnský spor Getty Images v. Stability AI a mnichovský spor GEMA v. OpenAI."
+      "note": "Právnická firma srovnává první rozsudek v londýnském sporu Getty Images v. Stability AI a mnichovský spor GEMA v. OpenAI."
     }
   },
   "anthropic": {
@@ -393,6 +357,18 @@
     "cs": {
       "source": "MIT Technology Review · 16. září 2022",
       "note": "Rutkowski sám popisuje, jak pod svým jménem našel cizí obrázky. Číslo 93 tisíc pochází z webu Lexica."
+    }
+  },
+  "brown": {
+    "url": "https://99percentinvisible.org/episode/438-the-real-book/transcript/",
+    "title": "The Real Book · Lawrence Brown on Sophisticated Lady",
+    "en": {
+      "source": "99% Invisible · 2021",
+      "note": "The episode includes part of Patricia Willard’s 1976 interview with Brown. He says the opening eight bars came from a theme he used to play and that Duke Ellington paid him fifteen dollars. Page 376 is in the Hal Leonard edition."
+    },
+    "cs": {
+      "source": "99% Invisible · 2021",
+      "note": "V ukázce z rozhovoru s Patricií Willardovou z roku 1976 Brown vypráví, že prvních osm taktů vychází z motivu, který hrával, a že mu za ně Duke Ellington zaplatil patnáct dolarů. Číslo strany 376 se vztahuje k vydání nakladatelství Hal Leonard."
     }
   },
   "stable": {
@@ -472,11 +448,11 @@
     "title": "ACE Music v1 Flash Community License",
     "en": {
       "source": "TimeDomain · December 2026",
-      "note": "Section 5.3. The company claims no rights in the music itself. Its own model, the models derived from it and tools that detect AI music are exempt from the ban."
+      "note": "Sections 4, 5.3 and 6.2. The company claims no rights in the music itself. Its own model, the models derived from it and tools that detect AI music are exempt from the ban on training. The model’s page doesn’t say what it learnt from."
     },
     "cs": {
       "source": "TimeDomain · prosinec 2026",
-      "note": "Článek 5.3. Na samotnou hudbu si firma práva nedělá. Zákaz se netýká jejího vlastního modelu, modelů z něj odvozených a nástrojů na rozpoznávání umělé hudby."
+      "note": "Články 4, 5.3 a 6.2. Na samotnou hudbu si firma práva nedělá. Zákaz trénování se netýká jejího vlastního modelu, modelů z něj odvozených a nástrojů na rozpoznávání umělé hudby. Z čeho se model učil, jeho stránka neuvádí."
     }
   },
   "illich": {
@@ -520,11 +496,23 @@
     "title": "Guerilla Open Access Manifesto",
     "en": {
       "source": "Aaron Swartz · July 2008",
-      "note": "Swartz addressed people who had privileged access to academic literature. The question about AI is ours."
+      "note": "Both quotations come from Swartz’s appeal to people with privileged access to books and academic journals. The question about AI is ours."
     },
     "cs": {
       "source": "Aaron Swartz · červenec 2008",
-      "note": "Swartz se obracel na lidi s výsadním přístupem k odborné literatuře. Otázka o umělé inteligenci je naše."
+      "note": "Oba citáty pocházejí ze Swartzovy výzvy lidem s výsadním přístupem ke knihám a vědeckým časopisům. Otázka o umělé inteligenci je naše."
+    }
+  },
+  "smiers": {
+    "url": "https://www.ip-watch.org/2009/04/24/eu-stakeholders-debate-copyright-access-and-rewarding-artists-in-digital-age/",
+    "title": "EU Stakeholders Debate Copyright, Access And Artists In Digital Age",
+    "en": {
+      "source": "David Cronin · Intellectual Property Watch · 24 April 2009",
+      "note": "Reporting from Brussels, Cronin quotes the Dutch scholar Joost Smiers calling for the abolition of copyright and the use of antitrust law to break up large media companies. Smiers wanted both done at once."
+    },
+    "cs": {
+      "source": "David Cronin · Intellectual Property Watch · 24. dubna 2009",
+      "note": "V reportáži z Bruselu cituje Cronin nizozemského politologa Joosta Smierse, který navrhoval zrušit autorské právo a pomocí antimonopolních zákonů rozdělit velké mediální společnosti. Obojí se podle něj mělo udělat najednou."
     }
   },
   "dow": {
@@ -585,6 +573,66 @@
     "cs": {
       "source": "Václav Benda · 1978",
       "note": "Benda chtěl tam, kde to šlo, využít a „humanizovat“ i existující struktury. O tehdejší paralelní ekonomice neměl valné mínění."
+    }
+  },
+  "heald": {
+    "url": "https://www.law.berkeley.edu/files/How_Copyright_Keeps_Works_Disappeared_-_Paul_Heald.pdf",
+    "title": "How Copyright Keeps Works Disappeared",
+    "en": {
+      "source": "Paul J. Heald · Journal of Empirical Legal Studies · 2014",
+      "note": "Based on a random sample of more than 2,000 new books for sale on Amazon. The study finds a strong correlation between copyright and absence from the shelf, which isn’t proof of cause in every case. Old hit songs were much easier to find, on iTunes and YouTube. The link goes to a free copy of the working paper. PDF."
+    },
+    "cs": {
+      "source": "Paul J. Heald · Journal of Empirical Legal Studies · 2014",
+      "note": "Vychází z náhodného vzorku více než dvou tisíc nových knih v nabídce Amazonu. Studie našla silnou souvislost mezi autorským právem a tím, že kniha chybí, což ještě v každém případě není důkaz příčiny. Staré hity se na iTunes a YouTube hledaly mnohem snáz. Odkaz vede na volně dostupnou pracovní verzi. PDF."
+    }
+  },
+  "getty": {
+    "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+    "title": "Getty loses appeal over AI copyright claims",
+    "en": {
+      "source": "Pinsent Masons · December 2026",
+      "note": "On the Court of Appeal’s ruling in Getty Images v. Stability AI. It concerned secondary infringement: whether the model was itself an “infringing copy” in Britain. Getty had dropped its claim about the training during the trial."
+    },
+    "cs": {
+      "source": "Pinsent Masons · prosinec 2026",
+      "note": "O rozsudku odvolacího soudu ve sporu Getty Images v. Stability AI. Šlo jen o takzvané nepřímé porušení, tedy o to, jestli je v Británii sám model „nedovolenou kopií“. Nárok týkající se trénování Getty stáhla už během procesu."
+    }
+  },
+  "bartz": {
+    "url": "https://www.copyright.gov/fair-use/summaries/Bartz-v-Anthropic-PBC-787-F-Supp-3d-1007-ND-Cal-2025.pdf",
+    "title": "Bartz v. Anthropic PBC",
+    "en": {
+      "source": "US Copyright Office · ruling of 23 June 2025",
+      "note": "A summary of the ruling. The judge held that training the model was fair use, and so was scanning books the company had bought. Building and keeping a library of pirated copies wasn’t. It’s the view of one district court. PDF."
+    },
+    "cs": {
+      "source": "US Copyright Office · rozhodnutí z 23. června 2025",
+      "note": "Shrnutí rozhodnutí. Trénování modelu podle soudce spadalo pod „fair use“ a skenování koupených knih také. Vybudovat a držet si knihovnu pirátských kopií ne. Je to názor jednoho okresního soudu. PDF."
+    }
+  },
+  "openai": {
+    "url": "https://openai.com/policies/row-terms-of-use/",
+    "title": "Terms of Use",
+    "en": {
+      "source": "OpenAI",
+      "note": "The list of what customers may not do includes using output “to develop models that compete with OpenAI”. Read in December 2026."
+    },
+    "cs": {
+      "source": "OpenAI",
+      "note": "Mezi věcmi, které zákazníci nesmějí, je i používat výstupy k vývoji modelů, které by OpenAI konkurovaly. Stav z prosince 2026."
+    }
+  },
+  "anthropicterms": {
+    "url": "https://www.anthropic.com/legal/commercial-terms",
+    "title": "Commercial Terms of Service",
+    "en": {
+      "source": "Anthropic",
+      "note": "Section D.4 forbids using the service to build a competing product, including to train competing AI models, unless Anthropic has expressly approved it. Read in December 2026."
+    },
+    "cs": {
+      "source": "Anthropic",
+      "note": "Článek D.4 zakazuje používat službu k vývoji konkurenčního produktu, včetně trénování konkurenčních modelů, pokud to Anthropic výslovně neschválí. Stav z prosince 2026."
     }
   }
 }
