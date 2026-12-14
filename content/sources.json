@@ -484,11 +484,11 @@
     "title": "Tools for Conviviality",
     "en": {
       "source": "Wikipedia · on Ivan Illich’s book of 1973",
-      "note": "Illich called the first kind convivial tools. He also wanted limits on how powerful tools could become, and he might well have been suspicious of this one."
+      "note": "On Illich’s idea that tools pass a threshold beyond which they turn against their users, on conviviality and on radical monopoly. He also wanted limits on how powerful tools could become."
     },
     "cs": {
       "source": "Wikipedie · o knize Ivana Illiche z roku 1973",
-      "note": "Prvnímu druhu říkal Illich konviviální nástroje. Chtěl také, aby moc nástrojů měla meze, a k tomuhle by možná byl nedůvěřivý."
+      "note": "O Illichově myšlence, že se nástroje za určitou mezí obracejí proti svým uživatelům, o konvivialitě a o radikálním monopolu. Chtěl také, aby moc nástrojů měla meze."
     }
   },
   "publicenemy": {
@@ -561,6 +561,30 @@
     "cs": {
       "source": "Nápověda Udia · 17. února 2026",
       "note": "V jednom oznámení Udio uvádí zvýšení měsíčního přídělu kreditů u tarifu Standard a vypnutí možnosti stahovat zvuk, video i jednotlivé zvukové stopy."
+    }
+  },
+  "petlice": {
+    "url": "https://publikace.nm.cz/file/a2eb3a4d2d1b1da20b967c86bc396485/35325/04_CNM_2020_1_2_Hanakova_J_Edice_Petlice.pdf",
+    "title": "Edice Petlice jako symbol české samizdatové literatury ve svobodném světě",
+    "en": {
+      "source": "Jitka Hanáková · Journal of the National Museum, Prague · 2020",
+      "note": "A history of the best-known Czech samizdat series, with Vaculík’s own account of its names. In Czech, with an English summary. Each typist had her own form of the warning. Samizdat kept within the copyright law of the day, the author notes, and people were persecuted for it all the same."
+    },
+    "cs": {
+      "source": "Jitka Hanáková · Časopis Národního muzea · 2020",
+      "note": "Dějiny nejznámější samizdatové edice i s tím, jak Vaculík vyprávěl o jejích jménech. Každá písařka měla vlastní podobu varování. Autorka připomíná, že samizdat byl v souladu s tehdejším autorským zákonem, a lidé za něj přesto byli pronásledováni."
+    }
+  },
+  "benda": {
+    "url": "https://www.disent.usd.cas.cz/wp-content/uploads/09_Benda1-1.pdf",
+    "title": "Paralelní polis",
+    "en": {
+      "source": "Václav Benda · 1978",
+      "note": "The Czech text of The Parallel Polis. Benda also wanted to use and humanise existing institutions where that was possible, and he had a low opinion of the parallel economy as it then was."
+    },
+    "cs": {
+      "source": "Václav Benda · 1978",
+      "note": "Benda chtěl tam, kde to šlo, využít a „humanizovat“ i existující struktury. O tehdejší paralelní ekonomice neměl valné mínění."
     }
   }
 }

@@ -28,13 +28,15 @@ By now the story has its shape, and it hasn’t changed since. A new machine let
 
 We have rules about who owns a guitar because there’s only one of it. If you take mine, I can’t play. A song is different. If you learn mine, we both have it. And if you sing it to me in twenty years’ time, when I’ve forgotten how it goes, I’ll have you to thank for giving it back.
 
+That’s why you can’t have both kinds of property at once. My guitar is mine, and so are my hands and my throat. If the song is yours, you have a say in what I do with all three. Copyright is usually described as a kind of property. It’s a claim on everybody else’s.
+
 Copies have a better record than originals. Most of the great Greek bronzes were lost long ago, many of them melted down for the metal. We know what they looked like because the Romans made copies in marble, thousands of them, for gardens and bathhouses.[^roman] A good deal of any hall of Greek sculpture was made by people who’d be sued today.
 
 Artists hardly need telling. When Vivaldi’s concertos reached Weimar, the young Johann Sebastian Bach took them apart and rebuilt them for the organ.[^bach] The Walt Disney studio built its fortune on *Snow White*, *Cinderella* and *Pinocchio*, stories it found lying open, and later joined the push to make sure that nothing of its own would be left open for another twenty years.[^disney] Everyone who makes things starts inside someone else’s. The argument has only ever been about who gets to shut the door behind them.
 
 > Nobody can own a song. You can only own other people’s permission to sing it.
 
-Anarchists saw this early. In 1888 the American Benjamin Tucker listed the great monopolies that the state keeps alive by force, and put patents and copyrights among them.[^tucker] Four years later Peter Kropotkin went to the root of it. “There is not even a thought, or an invention, which is not common property.” Every one was born of the past and the present, worked out by people whose names we’ve mostly lost.[^kropotkin]
+Anarchists saw this early. In 1888 the American Benjamin Tucker listed the great monopolies that the state keeps alive by force, and put patents and copyrights among them.[^tucker] Four years later Peter Kropotkin went to the root of it. “There is not even a thought, or an invention, which is not common property.” Every one was born of the past and the present, worked out by people whose names we’ve mostly lost.[^kropotkin] The two of them would probably have quarrelled over the guitar. They agreed about the song.
 
 ![A reader in a vaulted library watches printed pages take flight as red paper aeroplanes.](library.webp)
 
@@ -65,6 +67,8 @@ And sometimes it gets there before the work does. In 1988 Public Enemy built an 
 ![A stack of records beside a sleeve with a circle of empty paper where the record should be.](missing-record.webp)
 
 The deepest damage is the quietest. A child who hears a song and sings it back wrong is doing what every composer has ever done. We teach that child to ask first. After a few generations of asking, people stop thinking of culture as something they make and start thinking of it as something they’re sold.
+
+In 1973 the philosopher Ivan Illich argued that tools and institutions have a point beyond which they begin to work against their own purpose.[^illich] The car was going to save us time, and it built cities where nothing is within walking distance. The law of 1710 was called an Act for the Encouragement of Learning. Three centuries later its descendants are teaching a child to keep quiet.
 
 ## The best case against us
 
@@ -154,27 +158,39 @@ We can’t know what Swartz would have made of generative AI. We can ask his que
 
 And if you decide to give them a copy, what do the rest of us owe you?
 
-In 1973 Ivan Illich drew a line between tools that extend what you can do, on your own terms, and tools that make you depend on whoever runs them.[^illich] The same model can be either.
+Illich drew a line between tools that extend what you can do, on your own terms, and tools that make you depend on whoever runs them. He called the first kind convivial. The same model can be either.
 
-In one future the machine that has learnt from everything we ever made is a commons. Anyone can run it, change it and pass it on, and nobody can take it back. In another it belongs to a handful of companies, and we live in it as their tenants. We pay by the month to sing, to draw and, before long, to write a letter. They decide what may be made, who may make it and whether it can leave the building. They can raise the rent, change the rules or lock the door. The people who used Udio had forty-eight hours to pack.
+In one future the machine that has learnt from everything we ever made has no owner. Only the copies do. One of them is yours. You can run it, change it, mend it and pass it on, and nobody can take it back. In another the machine belongs to a handful of companies, and we live in it as their tenants. We pay by the month to sing, to draw and, before long, to write a letter. They decide what may be made, who may make it and whether it can leave the building. They can raise the rent, change the rules or lock the door. The people who used Udio had forty-eight hours to pack.
 
-Nobody will have to force us. It’ll be convenient, it’ll be cheap at first, and one day there’ll be nothing left to make things with that doesn’t have a landlord. Everything human beings have ever sung, painted and written will have gone into that machine, and we’ll need the owner’s leave to touch it.
+Nobody will have to force us. It’ll be convenient, it’ll be cheap at first, and one day there’ll be nothing left to make things with that doesn’t have a landlord. Illich called that a radical monopoly. It doesn’t mean that one company has beaten the others. It means that you can no longer manage without the thing they all sell. Everything human beings have ever sung, painted and written will have gone into that machine, and we’ll need the owner’s leave to touch it.
 
-> Either it belongs to everyone, or we belong to whoever owns it.
+> Either nobody owns it, or its owner owns us.
+
+## The Padlock
+
+By the autumn of 1972 Ludvík Vaculík was a novelist whom nobody in Czechoslovakia was allowed to publish. So he began to publish himself and his friends. When an official publisher advertised a series called the Key, he found a name for his own. He called it *Petlice*, the Padlock.
+
+Its printing works was a handful of women typing in their own flats. A typewriter could push through about a dozen thin sheets at once, with carbon paper in between, so an edition was usually twelve copies. The typists were paid by the page. The authors weren’t paid at all, and if they wanted their own book they had to buy it. In eighteen years the Padlock brought out nearly four hundred titles. Jaromír Šavrda went to prison for two and a half years for copying them.[^petlice]
+
+The books carried a warning. In its commonest form it read *Výslovný zákaz dalšího opisování rukopisu*: further copying of this manuscript is expressly forbidden. Now read the first letters. *Vzdor* is the Czech word for defiance. Vaculík had hidden it there himself and told nobody, in case they laughed. Other workshops took the books and went on copying.
+
+In 1978 Václav Benda tried to say what all this was good for. Attacking the regime was suicide, he wrote, and bargaining with it meant trusting it to have a conscience. So build beside it. He proposed parallel schools, parallel news and a parallel economy, and thought culture had already shown how it was done. Who should be sent the news first? The most important question, he said, was whether they could type.[^benda]
+
+A record label isn’t the secret police, and it would be shameful to pretend otherwise. But the method still works. You don’t wait for the censor to resign. You put in another sheet of carbon paper.
 
 ## Without permission
 
 A shorter term would be an improvement. So would a fairer licence. What neither gives us is the freedom to answer a work while it’s still speaking to us. A song about a strike is most useful to the people on the picket line while the strike is on. The right to put out a new verse in fifty years is a rather fine insult.
 
-We want to abolish intellectual property. In the case of copyright, that means that once a work has been published, anybody should be free to copy it, translate it, perform it, take it apart, sell it or give it away. That goes for a company’s software as surely as for a songwriter’s record.
+We want to be rid of intellectual property. We aren’t asking Parliament to abolish it, since that’s where it came from. We mean to stop needing its permission. Once a work has been published, anybody should be free to copy it, translate it, perform it, take it apart, sell it or give it away. That goes for a company’s software as surely as for a songwriter’s record.
 
-Suppose we get our way. At midnight every copyright in the world expires.
+But suppose the parliaments surprise us. At midnight every copyright in the world expires.
 
 At a minute past midnight the drummer signs in to collect her song. The download button is still missing.
 
 That ought to give an abolitionist pause. The law could give her back the freedom to copy the song in a single night. Who’s going to give her a copy?
 
-The question brings us back to the person with the library card. It’s easy to say we need another Aaron Swartz when what we mean is that we’d like somebody else to be brave for us. A library can decide that keeping a copy is worth defending in court. A university can stand behind the researcher who makes it available. A union can see to it that the person who speaks up on Monday still has a job on Friday.
+The question brings us back to the person with the library card. It’s easy to say we need another Aaron Swartz when what we mean is that we’d like somebody else to be brave for us. The Padlock had its brave people too, but it never hung on one of them. The courage was shared out among those who typed, those who bound the pages and those who passed the books on. If you work in a library, keep the copy. If you teach, hand it out. And if somebody you work with speaks up on Monday, see to it that they still have a job on Friday.
 
 So begin with what’s yours. When you’ve made something, let it go, with no conditions and no list of approved uses. If you want to keep a song to yourself, there has always been a perfect way to do it, which is not to sing it. What nobody can fairly ask is to sing it to the whole world and go on owning it inside everyone else’s head.
 
@@ -182,17 +198,17 @@ Then stop treating what’s been locked up as though it were locked. Copy it, me
 
 It works for the most complicated things we make. From the 1980s the free software movement wrote programs that anyone could run, study, change and pass on,[^freesoftware] and strangers who would never meet built a good part of the internet with them. They protected themselves with a clever licence, which used copyright to forbid anyone from locking the work up again. It was brilliant, and it was still a note from the landlord. We can stop carrying notes.
 
-The next thing to make together is the machine itself. Take every recording on Spotify, down to the third track on a forgotten EP that gets six plays a year. Take the pictures, the films and the books. Train the best instrument that can be made from them and let it go.
+The next thing to make is the machine itself, and it needn’t begin as a giant. Remember the players who own their studio? They have three days a week to spare. They buy one computer between them and put it in the back room. They take a small model that somebody has already let go, and they teach it the records they played on. It isn’t the best instrument in the world. But it’s theirs, and when it breaks the drummer has the back off it by lunchtime.
 
-Remember the twelve theatres. Suppose a hundred libraries, universities and musicians’ cooperatives each pledged what they could afford. Nobody pays until there’s enough to build the thing. The last library to sign up might be the one that makes the difference between everybody getting a copy and nobody getting one. Each gets an instrument it could never have afforded alone, and each has a reason to want the others to have it too. The version that comes back from Belém might be better than the one they paid for.
+There’s a choir down the road with another, and a third in Belém. When they want something bigger than any of them could make alone, they do what the twelve theatres did. Each pledges what it can afford, and nobody pays until there’s enough. They put in every recording on Spotify, down to the third track on a forgotten EP that gets six plays a year, and then the pictures, the films and the books. Everybody gets a copy. Anyone who doesn’t like where it’s going can take theirs and leave. And the version that comes back from Belém might be better than the one they paid for.
 
-There’ll be electricity bills and people to pay for as long as the thing is in use. But once somebody has paid to train a good model, the next community can begin where the first one left off.
+Whoever comes next should get a working copy, the code that made it and a record of what it learnt from, and begin where the others left off. Let them change it, teach it new things and compete with the people who built it. One recent music model is available to download, yet its licence generally forbids using the music it produces to train another model.[^acemusic] Imagine a piano teacher stipulating that none of her pupils may ever teach.
 
-Give them a working copy, the code that made it and a record of what it learnt from. Let them change it, teach it new things and compete with the people who built it. One recent music model is available to download, yet its licence generally forbids using the music it produces to train another model.[^acemusic] Imagine a piano teacher stipulating that none of her pupils may ever teach.
+Illich might well have hated all this, and he’d have had a point. A machine that has swallowed everything isn’t a bicycle. If it takes a power station to run and a priesthood to understand, we’ll be tenants again, whoever’s name is on the deeds. So there’s a test. Can you run it at home? Can you mend it, change it and teach it something of your own? Can you switch it off and go on playing? If you can’t, it’s too big, and we should build a smaller one.
 
 ![Neighbours carry away circuit boards, cables and a small computer as they take a large machine apart together.](shared-machine.webp)
 
-A machine worth having should belong to us the way a language does.
+A machine worth having should be like a language. Nobody owns it, and everybody has the whole of it.
 
 It can’t be taken back, and that cuts both ways. People have already done vile things with the image models that are loose, and somebody will do vile things with this.[^stable] Those people are the ones to stop, and what they do is a crime whatever they do it with. But to stop the model, somebody would have to know what’s on every computer, decide what each may run and go on watching for ever, everyone. A machine like that would do more damage than anything it was built to prevent, and it would pass to whoever governs next. Free people have always lived with some danger from what others can read, print and build. The other arrangement was tried in 1557, and it burned books.
 
@@ -202,16 +218,10 @@ And we’ll be told, as Biz Markie was, that thou shalt not steal. But when some
 
 ## The blank page
 
-Tallis and Byrd didn’t do well out of their present. The first book they printed under it, in 1575, lost money, and two years later they were asking the Queen for help.[^losses] It turned out that a monopoly on music paper doesn’t make anybody want to sing.
+The Queen’s present did Tallis and Byrd no good. Their first book lost money, and two years later they were asking her for help.[^losses] They had the right to every printed stave in England, and it hadn’t made anybody want to sing.
 
-We even know the name of a man who bought the paper. Robert Dow liked his staves printed in red. He copied music onto them in black ink and took the liberty of changing things as he went along. For a few pieces of music, the version in his hand is the only one we have.[^dow]
+One of the people who bought the paper was called Robert Dow. He copied music onto it and changed things as he went along. A few of those pieces survive only in his hand.[^dow] It wasn’t the Queen’s letter that saved them. It was a man with a pen.
 
-Some of what Byrd wrote later was sung behind closed doors, by Catholics whose worship was against the law. Choirs all over the world still sing it, and not one of them needs a letter from the Queen.
+Somewhere tonight a child will hear a song and sing it back wrong. For a moment there’ll be something in the world that wasn’t there before.
 
-There’s one small matter we left unsettled. Who got the three days?
-
-Let’s give them to the drummer.
-
-It’s Wednesday morning. She’s back at the kitchen table with a tune that won’t leave her alone. She got it from her grandmother, or an advert, and she’s singing it back wrong. She hums it to the machine. It hums something back. She doesn’t like it, so she changes it. By midnight it’s a different song. She sends it to a friend, who ruins it, and to somebody in Belém, who doesn’t.
-
-By Friday the bit her friend ruined is the bit everybody sings.
+Who should she have asked?
