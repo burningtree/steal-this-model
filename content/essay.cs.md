@@ -54,6 +54,14 @@ V roce 1939 přišel Solomon Linda do studia v Johannesburgu a nad sborem, kter�
 
 Jeho příběh se obvykle vypráví jako selhání autorského práva. Jenže ono fungovalo, jak mělo. Autorské právo mění píseň v něco, co se dá prodat, a ten, kdo prodává, obvykle potřebuje peníze do pátku, zatímco ten, kdo kupuje, může třicet let čekat. Právo, o které vás připraví deset šilinků a pero, vás nechrání. Je to držadlo, za které vás někdo zvedne.
 
+Koupíte si v Praze prázdný disk a něco už na něm je. U externího disku o čtyřech terabajtech je to autorský poplatek asi 450 korun.[^levy] Myšlenka je taková, že si pro sebe můžete zkopírovat desku a muzikanti přitom dostanou zaplaceno.[^privatecopy] Úplně stejně zaplatíte, i když si na disk uložíte jen fotky vlastní dcery. Zase ten královnin notový papír. A na něm ani nota.
+
+![Pět červených linek vede od pevného disku k fotce holčičky, která pouští červeného draka.](blank-disk.webp)
+
+Řekněme, že si tu desku opravdu zkopírujete. Kterou, to k vám naštěstí nikdo nechodí zjišťovat. Ochranný svaz autorský, zkráceně OSA, rozděluje svůj díl podle toho, kolik která písnička vynesla v předchozím roce na nahrávkách a na internetu.[^levies] Šest let si OSA účtovala za rádio v prázdném hotelovém pokoji stejně jako za rádio vedle, kde si host zpíval ve vaně. V listopadu 2026 dospěl antimonopolní úřad po osmi letech sporů k závěru, že tím OSA svého postavení nezneužila.[^hotel]
+
+V roce 2010 přišly do německých školek dopisy s nabídkou licence na kopírování textů písniček a not. Pět set kopií ročně za 56 eur. Tady už někoho zajímalo, které písničky to byly. Učitelky měly vést seznam. Zpívat děti směly dál, vysvětlil ředitel ochranného svazu.[^kita]
+
 Říkají nám, že tolik prostě stojí postarat se o muzikanty. Ve studii z roku 2013 popsalo přes pět tisíc hudebníků ve Spojených státech, odkud berou peníze. V průměru mělo 78 procent jejich příjmů z hudby s autorským právem jen nepřímou souvislost, pokud vůbec nějakou. U skladatelů v nejvyšší příjmové skupině pocházelo 68 procent příjmů přímo ze skladeb a nahrávek.[^income] Docela by nás zajímalo, koho z těch muzikantů si zvou, když má někdo promluvit za všechny ostatní.
 
 ## Co to dělá s kulturou

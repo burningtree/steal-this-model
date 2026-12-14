@@ -119,6 +119,66 @@
       "note": "Historie písně Mbube. Patnáct milionů dolarů je odhad. Rodina Solomona Lindy dosáhla v roce 2006 vyrovnání po žalobě, která se týkala i společnosti Disney."
     }
   },
+  "levy": {
+    "url": "https://www.zakonyprolidi.cz/cs/2006-488#p5-3",
+    "title": "Vyhláška č. 488/2006 Sb., § 5 odst. 3",
+    "en": {
+      "source": "Czech Ministry of Culture",
+      "note": "For a 4 TB external drive the first terabyte costs 150 crowns in levies. The next 3,000 GB at 0.10 crowns each add another 300. The 3 per cent rate in the Copyright Act applies to recording devices. External drives are priced by capacity."
+    },
+    "cs": {
+      "source": "Ministerstvo kultury ČR",
+      "note": "U externího disku o kapacitě 4 TB připadá na první terabajt 150 Kč. Za dalších 3 000 GB po deseti haléřích je to 300 Kč navíc. Tříprocentní sazba v autorském zákoně se týká nahrávacích přístrojů. U externích disků rozhoduje kapacita."
+    }
+  },
+  "privatecopy": {
+    "url": "https://www.osa.cz/novela/clanky-a-videa/nahradni-odmeny-neboli-poplatky-z-prazdnych-medii/",
+    "title": "Náhradní odměny neboli „poplatky“ z prázdných médií",
+    "en": {
+      "source": "OSA",
+      "note": "OSA explains the case for compensating creators for private copying. Manufacturers and importers pay the levy and pass the cost on in the shop price. Several societies share the proceeds with authors, performers and producers."
+    },
+    "cs": {
+      "source": "OSA",
+      "note": "OSA vysvětluje, proč mají tvůrci dostávat náhradu za kopírování pro osobní potřebu. Poplatek odvádí výrobce nebo dovozce a promítá ho do ceny v obchodě. Peníze si prostřednictvím několika kolektivních správců rozdělí autoři, výkonní umělci a výrobci."
+    }
+  },
+  "levies": {
+    "url": "https://www.osa.cz/storage/Download_DownloadTranslation/1-2000/54bbd6be-ed4c-4437-9a52-0bd912c20070_file_rozuctovaci-rad-osa-2026-cz.pdf#page=16",
+    "title": "Rozúčtovací řád OSA, čl. 5.10",
+    "en": {
+      "source": "OSA · 25 May 2026",
+      "note": "OSA’s rule for blank media and copying devices uses the previous calendar year’s royalties for each work from reproduction, distribution and use over the internet and mobile networks. Section 5.10, printed page 21. PDF in Czech."
+    },
+    "cs": {
+      "source": "OSA · 25. května 2026",
+      "note": "Při rozdělování odměn z nenahraných nosičů a přístrojů vychází OSA u každé skladby z výnosů za předchozí kalendářní rok. Počítají se výnosy z rozmnožování, rozšiřování a užití na internetu, v mobilních a podobných sítích. Článek 5.10 na straně 21. PDF."
+    }
+  },
+  "hotel": {
+    "url": "https://uohs.gov.cz/cs/hospodarska-soutez/sbirky-rozhodnuti/detail-24667.html",
+    "title": "ÚOHS-S0249/2018/DP · OSA",
+    "en": {
+      "source": "Czech Office for the Protection of Competition · 12 November 2026",
+      "note": "From May 2008 to November 2014 OSA’s hotel rates ignored occupancy. The office initially fined OSA 10.7 million crowns. After court review it closed the case in November 2026, finding that the rates had not been excessive. See paragraphs 59–64."
+    },
+    "cs": {
+      "source": "Úřad pro ochranu hospodářské soutěže · 12. listopadu 2026",
+      "note": "Od května 2008 do listopadu 2014 nebrala OSA v sazebníku ohled na obsazenost hotelů. Úřad jí původně uložil pokutu 10,7 milionu korun. Po soudním přezkumu v listopadu 2026 řízení zastavil. Dospěl k závěru, že sazby nebyly nepřiměřeně vysoké. Viz body 59 až 64."
+    }
+  },
+  "kita": {
+    "url": "https://taz.de/VG-Musikedition-ueber-neue-Liedgebuehren/!5129593/",
+    "title": "„Das sollte für jede Kita bezahlbar sein“",
+    "en": {
+      "source": "Christian Krauß · taz · 30 December 2010",
+      "note": "The director of VG Musikedition explains the offer for photocopying protected lyrics and sheet music. Municipal and church kindergartens got a 20 per cent discount. Teachers were asked to list titles and authors so the right people could be paid."
+    },
+    "cs": {
+      "source": "Christian Krauß · taz · 30. prosince 2010",
+      "note": "Ředitel VG Musikedition vysvětluje nabídku na kopírování chráněných textů a not. Obecní a církevní školky měly dvacetiprocentní slevu. Podle seznamu názvů písniček a jmen autorů se měly peníze dostat k těm, kdo písničky napsali."
+    }
+  },
   "income": {
     "url": "https://journals.librarypublishing.arizona.edu/arizlrev/article/7122/galley/6566/download",
     "title": "Money from Music",

@@ -54,6 +54,14 @@ In 1939 Solomon Linda walked into a studio in Johannesburg and improvised a melo
 
 His story is usually told as a failure of copyright. It worked as designed. Copyright turns a song into something that can be sold, and the person selling usually needs the money by Friday, while the person buying can wait thirty years. A right that can be taken from you with ten shillings and a pen isn’t protecting you. It’s the handle by which you’re picked up.
 
+Buy a blank hard disk in Prague and there’s something on it already. On a four-terabyte external drive it’s a copyright levy of about 450 crowns.[^levy] The idea is that you can copy a record for yourself and the musicians still get paid.[^privatecopy] You pay just as much if you use it only to keep photographs of your daughter. There’s the Queen’s music paper again. There isn’t a note on it.
+
+![Five red lines run from a hard drive to a photograph of a little girl flying a red kite.](blank-disk.webp)
+
+Suppose you do copy a record. Mercifully, nobody comes round to see which one. The Czech authors’ society, OSA, divides its share according to what each song earned the year before from recordings and online use.[^levies] For six years OSA charged hotels as much for the radio in an empty room as for the one next door, where a man was singing along in the bath. In November 2026, after eight years of argument, the competition office decided that OSA hadn’t abused its position.[^hotel]
+
+In 2010 German kindergartens got letters offering them a licence to photocopy song sheets. Five hundred copies a year for €56. Here somebody did want to know which songs. The teachers were to keep a list. The children were still allowed to sing, the licensing society explained.[^kita]
+
 We’re told that this is what it costs to look after musicians. A study published in 2013 asked more than five thousand musicians in the United States where their money came from. On average, 78 per cent of their music income had only an indirect connection to copyright, if any. For composers in the highest income bracket, 68 per cent came straight from compositions and recordings.[^income] It would be interesting to know which of those musicians gets invited to speak for the others.
 
 ## What it does to culture
