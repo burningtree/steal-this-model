@@ -15,6 +15,8 @@ An illustrated essay on how art came to be owned, who holds the keys, and who'll
 
 Both languages need the same paragraphs in the same order, so that the switch keeps the reader's place. The build checks that headings, illustrations, paragraphs and citations line up.
 
+Double asterisks set a word or a letter in bold red, as in `**V**ýslovný`.
+
 A single line beginning with `> ` sets one of the essay’s own lines in red. For a quotation in black italics, put the credit and citation on the next line, as in this example from the essay.
 
 ```md

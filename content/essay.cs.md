@@ -208,7 +208,7 @@ Na podzim roku 1972 byl Ludvík Vaculík spisovatel, kterého v Československu 
 
 Tiskárnou byly byty několika písařek. Do psacího stroje se naráz vešel asi tucet průklepových papírů, a náklad proto míval dvanáct výtisků. Písařky dostávaly zaplaceno od stránky. Autoři nedostávali nic, a když svou knihu chtěli mít doma, museli si ji koupit. Za osmnáct let vyšlo v Petlici skoro čtyři sta titulů. Jaromír Šavrda šel za jejich opisování na dva a půl roku do vězení.[^petlice]
 
-V knihách stálo varování a nejčastěji znělo takhle: *Výslovný zákaz dalšího opisování rukopisu.* A teď si přečtěte první písmena. Vaculík ten vzdor do věty schoval sám a nikomu to neřekl, aby se mu nesmáli. Další dílny si knihy vzaly a opisovaly je dál.
+V knihách stálo varování a nejčastěji znělo takhle: ***V**ýslovný **z**ákaz **d**alšího **o**pisování **r**ukopisu.* Přečtěte si první písmena těch slov: **VZDOR**. Vaculík ho tam schoval schválně a nikomu to neřekl, aby se mu nesmáli. Další dílny si knihy vzaly a navzdory zákazu je opisovaly dál.
 
 ![Červená páska vede od psacího stroje s průklepy až ke čtenáři v osvětleném okně pražského domu.](carbon-paper.webp)
 

@@ -208,7 +208,7 @@ By the autumn of 1972 Ludvík Vaculík was a novelist whom nobody in Czechoslova
 
 Its printing works was a handful of women typing in their own flats. A typewriter could push through about a dozen thin sheets at once, with carbon paper in between, so an edition was usually twelve copies. The typists were paid by the page. The authors weren’t paid at all, and if they wanted their own book they had to buy it. In eighteen years the Padlock brought out nearly four hundred titles. Jaromír Šavrda went to prison for two and a half years for copying them.[^petlice]
 
-The books carried a warning. In its commonest form it read *Výslovný zákaz dalšího opisování rukopisu*: further copying of this manuscript is expressly forbidden. Now read the first letters. *Vzdor* is the Czech word for defiance. Vaculík had hidden it there himself and told nobody, in case they laughed. Other workshops took the books and went on copying.
+The books carried a warning. In its commonest form it read ***V**ýslovný **z**ákaz **d**alšího **o**pisování **r**ukopisu*: further copying of this manuscript is expressly forbidden. Now read the first letter of each word. They spell **VZDOR**, the Czech for defiance. Vaculík had hidden it there on purpose and told nobody, in case they laughed. Other workshops took the books and, ban or no ban, went on copying.
 
 ![A red typewriter ribbon leads from a sheaf of carbon copies to a reader in a lighted window in Prague.](carbon-paper.webp)
 

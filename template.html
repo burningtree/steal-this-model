@@ -135,6 +135,7 @@ html:has(dialog[open]) {overflow:hidden;scrollbar-gutter:stable}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .prose .ref{white-space:nowrap}.prose .cite-word{white-space:nowrap}
+.prose strong{font-weight:700;color:var(--red)}.prose em:has(strong){hyphens:none}
 .prose h2{font:400 clamp(1.9rem,2.7vw,2.7rem)/1.1 var(--display);letter-spacing:-.028em;margin:1.75em 0 .62em;text-wrap:balance}
 html:not([lang=cs]) [data-l=cs],html[lang=cs] [data-l=en]{display:none!important}
 html[lang=cs]{--book:Georgia,'Times New Roman',serif;--display:'DM Serif Display CS',Georgia,serif;--ui:'Inter Tight CS',Helvetica,Arial,sans-serif}

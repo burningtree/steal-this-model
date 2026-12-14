@@ -47,7 +47,8 @@ def reference(key, lang, order):
 
 
 def paragraph(text, lang, order):
-    text = re.sub(r"\*(.+?)\*", r"<em>\1</em>", tidy(text, lang))
+    text = re.sub(r"\*\*(\w+)\*\*", r"<strong>\1</strong>", tidy(text, lang))
+    text = re.sub(r"\*(.+?)\*", r"<em>\1</em>", text)
 
     def cite(match):
         word, key = match.groups()
