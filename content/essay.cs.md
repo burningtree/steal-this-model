@@ -1,6 +1,6 @@
-V lednu 1575 dala Alžběta I. dvěma ze svých oblíbených skladatelů dárek, který ji nic nestál. Příštích jedenadvacet let směli v Anglii tisknout vícehlasou hudbu jen Thomas Tallis a William Byrd. Kdo by si z toho nic nedělal, měl zaplatit čtyřicet šilinků a o noty přijít. Dárek se vztahoval i na papír. Kdo si chtěl koupit tištěný arch, na kterém nebylo nic než prázdná osnova čekající na melodii, co ještě nikoho nenapadla, musel za Tallisem a Byrdem nebo za někým, komu to povolili.[^patent]
+V lednu 1575 dala Alžběta I. dvěma ze svých oblíbených skladatelů dárek, který ji nic nestál. Příštích jedenadvacet let směli v Anglii bez dalšího svolení tisknout vícehlasou hudbu jen Thomas Tallis a William Byrd. Kdo by si z toho nic nedělal, měl zaplatit čtyřicet šilinků a o noty přijít. Dárek se vztahoval i na papír. Kdo si chtěl koupit tištěný arch, na kterém nebylo nic než prázdná osnova čekající na melodii, co ještě nikoho nenapadla, musel za Tallisem a Byrdem nebo za někým, komu to povolili.[^patent]
 
-Nikdo jim přitom nic neukradl. Na prázdném listu nebyl ani kousek jejich práce, který by bylo třeba chránit. Královna se prostě podívala na nový stroj, tiskařský lis, představila si všechno, co by s ním její poddaní mohli dělat, a jeden cíp budoucnosti rozdala lidem, které měla ráda.
+Nikdo jim přitom nic neukradl. Na prázdném listu nebyl ani kousek jejich práce, který by bylo třeba chránit. Královna se prostě podívala na stroj, tiskařský lis, představila si všechno, co by s ním její poddaní mohli dělat, a jeden cíp budoucnosti rozdala lidem, které měla ráda.
 
 Pořád ještě jste mohli vzít pero a udělat těch pět linek sami. Královnu jste začali zajímat ve chvíli, kdy jste chtěli, aby to za vás udělal stroj.
 
@@ -12,17 +12,17 @@ Tři sta let šlo autorskému právu o to, co smějí lidé kopírovat. Teď sah
 
 Před vynálezem tisku se kniha nebo píseň šířily jen tak rychle, jak rychle je někdo stačil opsat nebo odnést v hlavě. A pak najednou pár lidí s dílnou dokázalo vyrobit tisíc pamfletů dřív, než si kdokoli z vrchnosti přečetl ten první.
 
-Osmnáct let předtím, než Alžběta obdarovala oba skladatele, uzavřela výhodný obchod její starší sestra. V roce 1557 udělila Marie I. královskou listinu londýnskému cechu knihkupců a tiskařů, takzvané Stationers’ Company. Úvod si stěžuje na buřičské a kacířské knihy. Až na pár výjimek směli v Anglii tisknout jen členové cechu a cech mohl vyhledat, zabavit a spálit všechno, co se vytisklo bez jeho požehnání. Koruna doufala, že bude klid. Cech dostal monopol a na tom mu záleželo podstatně víc.[^charter]
+Osmnáct let předtím, než Alžběta obdarovala oba skladatele, uzavřela výhodný obchod její starší sestra. V roce 1557 udělila Marie I. královskou listinu londýnskému cechu knihkupců a tiskařů, takzvané Stationers’ Company. Úvod si stěžuje na buřičské a kacířské knihy. Až na pár výjimek směli v Anglii tisknout jen členové cechu a cech mohl prohledávat tiskárny, zabavovat zakázané knihy a pálit je. Koruna doufala, že bude klid. Cech dostal monopol a na tom mu záleželo podstatně víc.[^charter]
 
-Uvnitř cechu to fungovalo tak, že kdo si knihu zapsal do rejstříku, měl právo tisknout ji navždycky. Říkalo se tomu *copy* a odtud pochází slovo copyright. Spisovatelé do cechu nesměli, takže *copy* vlastního díla vlastnit nemohli. Celá věc existovala půldruhého století, než někoho napadlo dát ji autorům. Byla to dohoda mezi lidmi, kteří měli moc, a lidmi, kteří měli stroje, o tom, kdo další smí stroj používat.
+Člen cechu si mohl nechat zapsat do rejstříku právo tisknout určitou knihu. Říkal mu své *copy*. Zpočátku mu patřilo do smrti. Za Shakespearových časů už ho mohl v závěti odkázat jinému členu cechu.[^register] Tím, že jste knihu napsali, jste žádné takové právo nezískali. Byla to dohoda mezi lidmi, kteří měli moc, a lidmi, kteří měli stroje, o tom, kdo další smí stroj používat.
 
 ![Ruka v krajkové manžetě podává dvěma mužům u tiskařského lisu obrovský červený klíč.](privilege.webp)
 
 ## Na scénu přichází autor
 
-V roce 1695 nechal parlament zákon, na kterém to celé stálo, vypršet a v Anglii mohl poprvé skoro každý tisknout skoro cokoli. Cech žádal svůj monopol zpátky a nepochodil. Pak přišel na lepší způsob, jak žádat. V prosinci 1709 parlamentu oznámil, že ho pirátství ničí, a co hůř, že odrazuje spisovatele.[^anne]
+V roce 1695 nechal parlament zákon o povolování tisku vypršet. Za to, co jste vytiskli, jste pořád mohli jít do vězení, ale už jste to nemuseli předem ukazovat cenzorovi.[^licensing] Cech žádal svůj monopol zpátky a nepochodil. Pak přišel na lepší způsob, jak žádat. V prosinci 1709 parlamentu oznámil, že ho pirátství ničí, a co hůř, že odrazuje spisovatele.[^anne]
 
-Cech, který se dožaduje výsad, vypadá chamtivě. Cech, který stojí za hladovým básníkem, vypadá jako přítel vzdělanosti. Zákon, který z toho v roce 1710 vzešel, označil v Anglii poprvé za vlastníka knihy autora. Úplně podle přání cechu nedopadl. Právo teď po čtrnácti letech končilo, nebo po osmadvaceti, pokud se jich autor dožil, a vlastnit ho mohl kdokoli. Autor ho ale mohl i prodat, a když chtěl vyjít tiskem, většinou musel.
+Cech, který se dožaduje výsad, vypadá chamtivě. Cech, který stojí za hladovým básníkem, vypadá jako přítel vzdělanosti. Zákon, který z toho v roce 1710 vzešel, dal autorovi nové knihy právo rozhodovat o tom, kdo ji smí tisknout. Úplně podle přání cechu nedopadl. U nové knihy platilo právo čtrnáct let. Pokud byl autor na jejich konci ještě naživu, vrátilo se mu na dalších čtrnáct. Autor ho ale mohl i prodat, a když chtěl vyjít tiskem, většinou musel.
 
 Knihkupci se pak desítky let soudili o to, aby bylo právo zase věčné, a vždycky jménem autorů, kteří jim ho prodali. V roce 1774 řekla Sněmovna lordů ne.[^donaldson] Skoro na tom nezáleželo. Ten spor prohráli a příští dvě století vyhráli. Román napsaný dnes ve Spojených státech zůstane zpravidla pod zámkem ještě sedmdesát let po smrti autora, což je zvláštní způsob, jak někoho povzbudit k práci.[^copyright]
 
@@ -46,25 +46,25 @@ Anarchisté si toho všimli brzy. V roce 1888 sepsal Američan Benjamin Tucker v
 
 ## Vrátní
 
-Další stroj stál v obývacím pokoji. Kolem roku 1900 chtěla v Británii piano každá rodina, řádné noty byly drahé a piráti s levným lisem prodávali stejné písničky na ulici za pár pencí. Vydavatelé si najali vysloužilé policisty a muže, kteří uměli boxovat. Když jich půl tuctu vtrhlo jednomu pirátovi do domu, nazval to soudce „organizovaným chuligánstvím“. Od října 1902 směla policie zabavovat noty na ulici bez povolení soudu a do tří měsíců jich na služebnách čekalo na spálení 750 tisíc. James Frederick Willetts, kterému noviny říkaly král pirátů, předstoupil před parlamentní výbor a hájil tam, že pracující lidé mají mít hudbu, na kterou jim stačí peníze. Šel na devět měsíců do vězení a s piráty byl konec.[^willetts]
+Další stroj stál v obývacím pokoji. Kolem roku 1900 chtěla v Británii piano každá rodina, řádné noty byly drahé a piráti s levným lisem prodávali stejné písničky na ulici za pár pencí. Vydavatelé si najali vysloužilé policisty a muže, kteří uměli boxovat. Když jich půl tuctu vtrhlo jednomu pirátovi do domu, nazval to soudce „organizovaným chuligánstvím“. Od října 1902 stačila písemná stížnost a policie směla pirátské noty zabavit na ulici bez povolení soudu a do tří měsíců jich na služebnách čekalo na spálení 750 tisíc. James Frederick Willetts, kterému noviny říkaly král pirátů, předstoupil před parlamentní výbor a hájil tam, že pracující lidé mají mít hudbu, na kterou jim stačí peníze. Šel na devět měsíců do vězení a s piráty byl konec.[^willetts]
 
 Pak přišla gramofonová deska. Lisovat desky bylo drahé a společnost, která to platila, si za to vzala práva. Ukázalo se, že práva mají cenu mnohem vyšší než to lisování.
 
-V roce 1939 přišel Solomon Linda do studia v Johannesburgu a nad sborem, který zpíval *Mbube*, zaimprovizoval melodii. Znáte ji jako *The Lion Sleeps Tonight*. Práva přepsal na svou nahrávací společnost za deset šilinků. Různým majitelům prý ta píseň vydělala přes patnáct milionů dolarů a Disney ji dal do *Lvího krále*. Linda zemřel tak chudý, že rodina neměla ani na náhrobek.[^linda] Ve Spojených státech je jeho nahrávka chráněná do konce roku 2039, sedmasedmdesát let po jeho smrti.[^recordings]
+V roce 1939 přišel Solomon Linda do studia v Johannesburgu a nad sborem, který zpíval *Mbube*, zaimprovizoval melodii. Znáte ji jako *The Lion Sleeps Tonight*. Práva přepsal na svou nahrávací společnost za deset šilinků. Jen na autorských honorářích prý ta píseň vynesla přes patnáct milionů dolarů a Disney ji dal do *Lvího krále*. Linda zemřel tak chudý, že rodina neměla ani na náhrobek.[^linda] Ve Spojených státech může ochrana desky vydané poprvé v roce 1939 trvat až do konce roku 2039, sedmasedmdesát let po Lindově smrti.[^recordings]
 
 Jeho příběh se obvykle vypráví jako selhání autorského práva. Jenže ono fungovalo, jak mělo. Autorské právo mění píseň v něco, co se dá prodat, a ten, kdo prodává, obvykle potřebuje peníze do pátku, zatímco ten, kdo kupuje, může třicet let čekat. Právo, o které vás připraví deset šilinků a pero, vás nechrání. Je to držadlo, za které vás někdo zvedne.
 
-Říkají nám, že tolik prostě stojí postarat se o muzikanty. Jenže studie z roku 2013, která se ptala více než pěti tisíc amerických hudebníků, zjistila, že z toho, co si dohromady vydělali, mělo 78 procent s autorským právem společného málo, nebo vůbec nic. Většinu peněz přinášelo jen těm s nejvyššími příjmy.[^income] Docela by nás zajímalo, koho z těch muzikantů si zvou, když má někdo promluvit za všechny ostatní.
+Říkají nám, že tolik prostě stojí postarat se o muzikanty. Ve studii z roku 2013 popsalo přes pět tisíc hudebníků ve Spojených státech, odkud berou peníze. V průměru mělo 78 procent jejich příjmů z hudby s autorským právem jen nepřímou souvislost, pokud vůbec nějakou. U skladatelů v nejvyšší příjmové skupině pocházelo 68 procent příjmů přímo ze skladeb a nahrávek.[^income] Docela by nás zajímalo, koho z těch muzikantů si zvou, když má někdo promluvit za všechny ostatní.
 
 ## Co to dělá s kulturou
 
 O co přicházíme my ostatní, se hůř počítá. Kultura je zvyk vzít, co jsme dostali, změnit to a předat dál, a když zmizí ten zvyk, zemře i ona. Dílo žije díky tomu, že ho někdo kopíruje. Kdo má právo kopírování zakázat, má i právo nechat ho umřít.
 
-Někdy zákon zabíjí schválně. V roce 1922 natočilo malé německé studio *Drákulu* jako *Upíra Nosferatu* a nezeptalo se vdovy po Bramu Stokerovi. Šla k soudu a ten v roce 1925 nařídil zničit všechny kopie i negativy. Film už ale mezitím doputoval do ciziny, kam rozsudek nesahal, a jedno z velkých děl století přežilo jen proto, že někteří lidé neudělali, co se jim řeklo.[^nosferatu]
+Někdy zákon zabíjí schválně. V roce 1922 uvedlo malé německé studio do kin *Upíra Nosferatu*, svou verzi *Drákuly*. Vdovy po Bramu Stokerovi se nezeptalo. Šla k soudu a ten v roce 1925 nařídil zničit všechny kopie i negativy. Film už ale mezitím doputoval do ciziny, kam rozsudek nesahal, a jedno z velkých děl století přežilo jen proto, že někteří lidé neudělali, co se jim řeklo.[^nosferatu]
 
-Častěji mu stačí čekat. V roce 2005 prošla studie pro Knihovnu Kongresu americké nahrávky z doby před rokem 1965 a zjistila, že jejich majitelé z nich vrátili do prodeje jen 14 procent.[^reissues] Většina ostatních patřila lidem, kteří pro ně neměli využití, ale kdyby je využil někdo jiný, mohli ho hnát k soudu. A desky mezitím stárly.
+Častěji mu stačí čekat. V roce 2005 zkoumali autoři studie pro Knihovnu Kongresu 1 500 nahrávek vydaných v Americe před rokem 1965. Z těch, které ještě někomu patřily, vyšlo na CD se svolením majitelů jen 14 procent.[^reissues] Majitel mohl nechat desku ležet v polici a vás hnát k soudu za to, že jste ji znovu vydali. A desky mezitím stárly.
 
-S knihami je to podobné. V roce 2014 vyšla studie právníka Paula Healda o knihách, které se daly na Amazonu koupit nové. Z osmdesátých let devatenáctého století jich tam bylo víc než z osmdesátých let dvacátého.[^heald] Ty staré mohl vydat kdokoli. Většina novějších měla majitele a ten se neobtěžoval. Nikdo je nezakázal. Stačilo, že je směl vydat jediný člověk a neměl proč.
+S knihami je to podobné. V roce 2014 vyšla studie právníka Paula Healda o knihách, které se daly na Amazonu koupit nové. V náhodném vzorku našel víc titulů z osmdesátých let devatenáctého století než z osmdesátých let dvacátého.[^heald] Ty staré mohl vydat kdokoli. Aby novější kniha znovu nevyšla, nemusí ji nikdo zakazovat. Stačí, že ji smí vydat jediný člověk a nemá proč.
 
 A někdy zákon přijde dřív než dílo samo. V roce 1988 postavili Public Enemy album ze stovek útržků cizích desek, naskládaných tak hustě, že většinu z nich nešlo poznat. Do roku 1991 museli podle Chucka D změnit celý svůj styl, protože bránit se žalobě bylo příliš drahé.[^publicenemy] V prosinci téhož roku rozhodl newyorský soudce proti jinému rapperovi, Bizu Markiemu, kvůli jedinému samplu. Začal slovy „Nepokradeš“ a věc předal státnímu zástupci.[^bizmarkie] Album z roku 1988 si pustíte dodnes. Ta, která se po něm už nikdo neodvážil natočit, si nepustíte a jejich seznam nikde není.
 
@@ -84,15 +84,19 @@ To je dobrý argument pro krátkou dobu ochrany. Proč se jí vzdávat?
 
 Jestli by stejně dobře posloužil i jiný způsob, jak skladatelům platit, se z té studie nedozvíme. Zkusme si tedy nějaký představit. Na novou operu se složí dvanáct divadel. První splátku dostane skladatelka v den, kdy si sedne k práci. O premiéře se ve foyer začne prodávat partitura a na jaře může operu uvést i to nejmenší divadlo v Itálii.
 
-Háček je nasnadě. Proč by kterékoli z těch dvanácti divadel platilo, když může počkat, až se složí ostatních jedenáct? Myšlenka zrušit autorské právo z velké části stojí na tom, jestli se lidé dokážou složit na něco, co pak cizí lidé dostanou zadarmo. Na tu otázku si vzpomeňme, až dojdeme k nejdražšímu stroji v tomhle příběhu.
+Háček je nasnadě. Proč by kterékoli z těch dvanácti divadel platilo, když může počkat, až se složí ostatních jedenáct?
 
-Jde o to, čeho je málo. Málo je večerů, které má skladatelka na práci. Vzácný je hlas sopranistky i rok, za který vznikne román. Kopií hotové věci málo není. Autorské právo nás nechává platit za kopie a doufá, že si něco z těch peněz najde cestu zpátky k těm večerům. Mohli bychom platit rovnou za ty večery. Zaplatit někomu, aby něco vytvořil, je něco docela jiného než platit za svolení, aby se smělo předávat dál to, co už na světě je.
+Řekněme, že těm jedenácti chybí na poslední měsíc skladatelčiny práce. Dvanácté divadlo může mít za jeden měsíční plat celou operu. Zadarmo možná dostane ticho.
+
+Myšlenka zrušit autorské právo z velké části stojí na tom, jestli se lidé dokážou složit na něco, co pak cizí lidé dostanou zadarmo. Na tu otázku si vzpomeňme, až dojdeme k nejdražšímu stroji v tomhle příběhu.
+
+Jde o to, čeho je málo. Málo je večerů, které má skladatelka na práci. Vzácný je hlas sopranistky i rok, za který vznikne román. Kopií hotové věci málo není. Autorské právo nás nechává platit za kopie a doufá, že si něco z těch peněz najde cestu zpátky k těm večerům. Mohli bychom platit rovnou za ty večery.
 
 Pro někoho to bude těžší než pro jiné. Zpěvačka může prodávat lístky. Spisovatel, ilustrátorka nebo filmař musí sehnat peníze dřív, než mají co ukázat, od nakladatele, od knihovny, od pár tisíc čtenářů nebo od kamaráda s dobrým platem. Neslibujeme, že by to umělcům zajistilo jisté živobytí. Autorské právo jim ho ale taky nezajistilo. A když kvůli kopii někdo opravdu přijde o výdělek, je to skutečná ztráta. Neplyne z ní ale, že má mluvit do toho, co smějí zpívat všichni ostatní.
 
 Něco už víme o tom, co se stane, když je najednou snadné kopírovat. V roce 1999 se objevil Napster. Během pár let přišel nahrávací průmysl o velkou část příjmů. Jiný ekonom pak v žebříčcích kritiků, v rozhlasovém vysílání a v prodejích hledal, jak to poškodilo hudbu, a žádné známky, že by se zhoršila, nenašel.[^napster]
 
-Jednou se americkému zákonodárci dokonce podařilo oddělit právo dostat zaplaceno od práva říct ne. Když přišlo mechanické piano, američtí vydavatelé se soudili kvůli děrovaným papírovým rolím a prohráli a v roce 1909 jim Kongres přiznal právo na peníze.[^rolls] Jakmile ale píseň jednou vyšla na nahrávce, mohl ji za pevný poplatek nahrát znovu kdokoli, ať se to majiteli líbilo, nebo ne.[^covers] A přišlo století coververzí. Jimi Hendrix vydal *All Along the Watchtower* ani ne rok po Bobu Dylanovi a Dylan ji pak sám začal hrát po hendrixovsku.
+Jednou se americkému zákonodárci dokonce podařilo oddělit právo dostat zaplaceno od práva říct ne. Když přišlo mechanické piano, američtí vydavatelé se soudili kvůli děrovaným papírovým rolím a prohráli a v roce 1909 jim Kongres přiznal právo na peníze.[^rolls] Jakmile ale majitel dovolil jednomu zpěvákovi píseň nahrát, další už ji zpravidla mohl nahrát za pevný poplatek a bez ptaní.[^covers] A přišlo století coververzí. Jimi Hendrix vydal *All Along the Watchtower* ani ne rok po Bobu Dylanovi a Dylan ji pak sám začal hrát po hendrixovsku.
 
 > Je to zvláštní. Když ji zpívám, mám vždycky pocit, že mu tím tak trochu vzdávám hold.
 > — Bob Dylan, 1985[^watchtower]
@@ -117,7 +121,9 @@ Tohle všechno mohl muzikant zkusit už dřív. Čím dál levněji se ale dá p
 
 Většina z nich si těch deset minut zaslouží a víc ani ťuk. Jenže jednou za čas se v půlce deváté minuty stane něco, čemu byste s chutí věnovali příštích deset let, jen abyste tomu přišli na kloub. Kolik lidí se té minuty vůbec dočká? A kolik takových nápadů přežije poradu, na které má někdo předem vysvětlit, jak bude deska znít?
 
-A teď chcete, aby to, co se v té deváté minutě přihodilo, slyšel ještě někdo. Čí desky jste vlastně použili? Co z nich ve stroji zůstalo? V listopadu 2025 rozhodl soud v Londýně, že obrazový model neobsahuje obrázky, ze kterých se učil, a odvolací soud 10. prosince 2026 odvolání zamítl.[^getty] Jestli bylo v souladu se zákonem samo to učení, neměl rozhodnout ani jeden z nich. Týden po prvním rozsudku rozhodl soud v Mnichově, že jazykový model texty písní, ze kterých se učil, obsahuje, protože je z něj šlo dostat zpátky.[^courts] V Londýně i v Mnichově popsali něco pravdivého. V modelu zůstávají hlavně vzorce a někdy i věc sama. Jestli se tomu dá říkat porozumění, je otázka na jindy. Ale řekněme, že by si pamatoval všechno. To dobrý sbor taky a ještě nikdo nevysvětlil, proč by mělo být na pamatování písničky potřeba povolení.
+A teď chcete, aby to, co se v té deváté minutě přihodilo, slyšel ještě někdo. Čí desky jste vlastně použili? Co z nich ve stroji zůstalo? V londýnském sporu přistoupila společnost Getty Images na předpoklad, že model Stable Diffusion v sobě její obrázky nemá uložené. Mohl přesto být sám model nelegální kopií? V listopadu 2025 řekl londýnský soud ne. Dne 10. prosince 2026 Getty neuspěla ani s odvoláním.[^getty] Ani jeden soud nemusel rozhodnout, jestli bylo v souladu se zákonem samo učení.
+
+Týden po prvním londýnském rozsudku dospěl soud v Mnichově k závěru, že si dva jazykové modely od OpenAI zapamatovaly texty písniček. Stačilo se jednoduše zeptat a slova byla venku.[^courts] V modelu zůstávají hlavně vzorce a někdy i věc sama. Jestli se tomu dá říkat porozumění, je otázka na jindy. Ale řekněme, že by si pamatoval všechno. To dobrý sbor taky a ještě nikdo nevysvětlil, proč by mělo být na pamatování písničky potřeba povolení.
 
 ## Jméno je něco jiného
 
@@ -161,21 +167,23 @@ V říjnu 2025 se Universal dohodl s hudebním generátorem Udio. Lidé, kteří
 
 V nápovědě Udia stojí za přečtení jedna krátká zpráva. Na téže stránce, kde firma oznamuje, že vypnula stahování, se dočtete, že u tarifu Standard zdvojnásobila měsíční příděl kreditů z 1 200 na 2 400.[^udiocredits] Hudby jste mohli udělat víc než kdy dřív. Domů jste si jí mohli odnést míň.
 
-Je to ten prázdný list z roku 1575. Vydavatelství nemůžou vlastnit hudbu, která ještě neexistuje, a tak se snaží vlastnit místo, kde ji tvoříte. Technologické firmy s tím dokážou žít, protože na to mají. Když vyšlo najevo, že si Anthropic pořídil knihovnu pirátských knih, soudci nevadilo, že se z nich stroj učil. To mu připadalo v pořádku. Neodpustil firmě tu knihovnu.[^bartz] S autory se vyrovnala za 1,5 miliardy dolarů.[^anthropic] Podle toho soudu tedy smíte stroj učit ze všech knih světa, pokud máte na to si je nejdřív všechny koupit. Znělo to jako trest a byla to zároveň cena vstupenky. Kdo začíná doma v pokojíku, ten si ji nekoupí nikdy.
+Je to ten prázdný list z roku 1575. Vydavatelství nemůžou vlastnit hudbu, která ještě neexistuje, a tak se snaží vlastnit místo, kde ji tvoříte. Technologické firmy s tím dokážou žít, protože na to mají. Kalifornský soudce rozhodl, že Anthropic směl v rámci takzvaného *fair use* učit své modely na knihách. Směl také rozřezat koupené knihy a nahradit je skeny. Co mu soudce neodpustil, bylo pořízení knihovny z pirátských kopií.[^bartz] S autory se firma vyrovnala za 1,5 miliardy dolarů.[^anthropic] A teď sedíte doma v pokojíku, máte dobrý nápad a před sebou seznam sedmi milionů knih. Kolik si jich můžete dovolit koupit?
 
 Nějaký rozumný kompromis se přece musí najít. Autorské právo se koneckonců špatně vymáhá už tři sta let a nebe nespadlo. Jenže vymáhat se vůbec dalo jen proto, že kopie odněkud pocházely. Byl tu lis, sklad, kino, web nebo král pirátů. Model ve vašem počítači žádnou takovou adresu nemá. To, co vytvoří, většinou není kopie ničeho určitého a nikdo si toho nevšimne. Kdo ho chce uhlídat, musí přijít dřív. Musí rozhodnout, co se stroje smějí naučit a které z nich smějí lidé spouštět. To už není zákon o kopírování. Je to zákon o tom, co smíte mít ve vlastním počítači. A pak se musí dívat.
 
-Dívat se už začali. Anna’s Archive, skupina, která kopíruje knihovny, aby se nemohly ztratit, oznámila, že ze Spotify zkopírovala 86 milionů souborů. V dubnu 2026 jí newyorský soud rozsudkem pro zmeškání vyměřil odškodné 322,2 milionu dolarů, z toho 22,2 milionu za hudbu a 300 milionů za rozbitý zámek. Nařídil zničit všechny kopie a firmám, které web provozovaly na svých serverech, uložil uchovat všechno, z čeho by se dalo poznat, kdo za ním stojí.[^judgment] Knihy spálit a jména si nechat. V londýnském cechu by ten formulář poznali.
+Dívat se už začali. Anna’s Archive, skupina, která kopíruje knihovny, aby se nemohly ztratit, oznámila, že ze Spotify zkopírovala 86 milionů souborů. V dubnu 2026 jí newyorský soud rozsudkem pro zmeškání vyměřil odškodné 322,2 milionu dolarů, z toho 22,2 milionu za hudbu a 300 milionů za rozbitý zámek. Nařídil skupině zničit všechny kopie pořízené ze Spotify a firmám, které web provozovaly na svých serverech, uložil uchovat všechno, z čeho by se dalo poznat, kdo za ním stojí.[^judgment] Knihy spálit a jména si nechat. V londýnském cechu by ten formulář poznali.
 
 ## Stroj, který zakazuje učit
 
 Na nahrávací společnosti jsme byli přísní. Jejich nástupci už tu ale možná jsou.
 
-Firma postaví stroj z toho, co vytvořily miliony lidí, a většiny z nich se neptá. Pak prodává přístup k němu a má jednu podmínku. Zákazníci OpenAI nesmějí z toho, co z něj vyjde, vyvíjet modely, které by OpenAI konkurovaly.[^openai] Zákazníci Anthropicu nesmějí jeho službu použít k trénování konkurence.[^anthropicterms] Dovnitř smí práce všech. Ven nesmí nic, z čeho by se mohl učit soupeř.
+Firma postaví stroj z toho, co vytvořily miliony lidí, a většiny z nich se neptá. Pak k němu prodává přístup. Přečtěte si, co stojí v podmínkách drobným písmem. Americké podmínky OpenAI zakazují běžným uživatelům využít odpovědi k vývoji konkurenčního modelu.[^openai] Firemní zákazníci Anthropicu potřebují jeho výslovný souhlas, chtějí-li pomocí služby vycvičit konkurenta.[^anthropicterms] Dovnitř smí práce všech. Zkuste ale na tom, co vyjde ven, učit soupeře.
 
-Netýká se to jen strojů, které si pronajímáte. Hudební model ACE Music v1 Flash, který vyšel v prosinci 2026, si můžete stáhnout a poběží i na lepším notebooku. To je víc, než vám dá většina firem. Licence vám ale zakazuje učit na hudbě, kterou vytvoří, jakýkoli nepříbuzný model. Kdo na něm chce postavit hudební službu, potřebuje zvláštní písemné svolení, a kdo má tržby přes půl milionu dolarů ročně, taky.[^acemusic] Představte si učitelku klavíru, která si vymíní, že nikdo z jejích žáků nesmí nikdy učit.
+Netýká se to jen strojů, které si pronajímáte. Hudební model ACE Music v1 Flash, který vyšel v prosinci 2026, si můžete stáhnout a poběží i na lepším notebooku. To je víc, než vám dá většina firem. Licence vám ale až na výjimky zakazuje učit na jeho písničkách jiný hudební generátor. Chcete-li lidem za peníze umožnit, aby si na něm sami vyráběli hudbu, potřebujete zvláštní písemnou licenci, i když jste ještě nevydělali ani korunu.[^acemusic] Představte si učitelku klavíru, která si vymíní, že nikdo z jejích žáků nesmí nikdy učit.
 
-Všimněte si, co tu má majitele. Na samotné písničky si ta firma žádná práva nedělá. Nechává si slovo v tom, kdo se z nich smí učit. To je v celém příběhu nové a nenapadlo to ani královnu.
+Všimněte si, co tu má majitele. Na samotné písničky si ta firma žádná práva nedělá. Nechává si slovo v tom, kdo se z nich smí učit.
+
+Tallis a Byrd potřebovali královské privilegium. Těmhle stačí, když kliknete na „Souhlasím“.
 
 Tuhle esej napsaly dva takové stroje, jeden od OpenAI a jeden od Anthropicu. Dali jsme ji všem. Učte na ní, co chcete.
 
@@ -206,9 +214,9 @@ Nikdo nás k tomu nebude muset nutit. Bude to pohodlné, zpočátku i levné, a 
 
 Na podzim roku 1972 byl Ludvík Vaculík spisovatel, kterého v Československu nikdo nesměl vydat. Začal tedy vydávat sám, sebe i své přátele. Když pak jedno oficiální nakladatelství inzerovalo edici Klíč, našel jméno i pro tu svou. Petlice.
 
-Tiskárnou byly byty několika písařek. Do psacího stroje se naráz vešel asi tucet průklepových papírů, a náklad proto míval dvanáct výtisků. Písařky dostávaly zaplaceno od stránky. Autoři nedostávali nic, a když svou knihu chtěli mít doma, museli si ji koupit. Za osmnáct let vyšlo v Petlici skoro čtyři sta titulů. Jaromír Šavrda šel za jejich opisování na dva a půl roku do vězení.[^petlice]
+Tiskárnou byly byty několika písařek. Do psacího stroje se naráz vešel asi tucet průklepových papírů, a náklad proto míval dvanáct výtisků. Písařky dostávaly zaplaceno od stránky. Autoři nedostávali nic, a když svou knihu chtěli mít doma, museli si ji koupit. Za osmnáct let vyšlo v Petlici skoro čtyři sta titulů.[^petlice] Jaromír Šavrda dostal za přechovávání a šíření samizdatu dva a půl roku vězení.[^savrda]
 
-V knihách stálo varování a nejčastěji znělo takhle: ***V**ýslovný **z**ákaz **d**alšího **o**pisování **r**ukopisu.* Přečtěte si první písmena těch slov: **VZDOR**. Vaculík ho tam schoval schválně a nikomu to neřekl, aby se mu nesmáli. Další dílny si knihy vzaly a navzdory zákazu je opisovaly dál.
+V knihách se objevovalo i takovéhle varování. ***V**ýslovný **z**ákaz **d**alšího **o**pisování **r**ukopisu.* Přečtěte si první písmena těch slov: **VZDOR**. Vaculík ho tam schoval schválně a nikomu to neřekl, aby se mu nesmáli. Další dílny si knihy vzaly a navzdory zákazu je opisovaly dál.
 
 ![Červená páska vede od psacího stroje s průklepy až ke čtenáři v osvětleném okně pražského domu.](carbon-paper.webp)
 
@@ -245,7 +253,7 @@ Vydavatelství tomu říkají katalog. Je to nejdelší rozhovor, jaký kdy lid�
 
 Na nic takového licence není a nikdy nebude. Kdo by se chtěl zeptat na každou písničku, musel by najít každého majitele, a mnozí z nich jsou mrtví, v konkurzu, nebo ani netuší, že jim něco patří. Stroj, který se ptá na svolení, bude znát jen hudbu, na které ještě někdo vydělává. Ta ostatní bude zapomenutá podruhé. Takže se ptát nebudeme.
 
-Kdo ho postaví? Každý, kdo má co přinést. Sběratel přinese šelakové desky, knihovna pásky a někdo má místnost plnou počítačů, které v noci stojí. Peníze se seženou jako u těch dvanácti divadel. Každý slíbí, co si může dovolit, a nikdo nezaplatí, dokud se nesejde dost. Otevřené bude všechno: model, kód i seznam všech jmen, od kterých se učil, aby si každý, kdo uslyší něco krásného, mohl najít, čí to bylo. Nebude patřit nikomu, takže nám ho nikdo neprodá pod rukama a na nikoho se nedá zatlačit, aby ho vypnul. Než právníci najdou adresu, bude kopie v každém městě.
+Kdo ho postaví? Každý, kdo má co přinést. Sběratel přinese šelakové desky, knihovna pásky a někdo má místnost plnou počítačů, které v noci stojí. Zkusme to jako s těmi dvanácti divadly. Každý slíbí, co si může dovolit, a nikdo nezaplatí, dokud se nesejde dost. Otevřené bude všechno: model, kód i seznam všech jmen, od kterých se učil, aby si každý, kdo uslyší něco krásného, mohl najít, čí to bylo. Nebude patřit nikomu, takže nám ho nikdo neprodá pod rukama a na nikoho se nedá zatlačit, aby ho vypnul. Než právníci najdou adresu, bude kopie v každém městě.
 
 A pak se vrátí domů. Muzikanti, kterým patří studio, mají tři dny v týdnu volno. Dají si kopii do počítače v zadní místnosti a naučí ji to, co vědí jen oni, a když se stroj porouchá, bubenice ho má do oběda rozebraný. Sbor o pár ulic dál učí jinou. Kopie v Belému se vydá směrem, který nikdo nečekal. Jeden stroj slyšel všechno a deset tisíc dalších to hraje každý po svém.
 
@@ -255,9 +263,9 @@ Illichovi by se to všechno možná vůbec nelíbilo a měl by proč. Stroj, kte
 
 ![Lidé společně rozebírají velký stroj. Odnášejí si desky s plošnými spoji, kabely a malý počítač.](shared-machine.webp)
 
-Dobrý stroj by měl být jako jazyk. Nepatří nikomu a každý ho má celý. Když se učil od nás všech, proč by se měl kdokoli z nás ptát, jestli ho smí použít?
+Dobrý stroj by měl být jako jazyk. Nepatří nikomu a každý ho má celý.
 
-Vzít zpátky to nejde, a to platí v dobrém i ve zlém. S obrazovými modely, které jsou venku, už lidé udělali odporné věci a někdo udělá odporné věci i s tímhle.[^stable] Zastavit je třeba ty lidi, a co dělají, je zločin, ať k tomu použijí cokoli. Jenže aby někdo zastavil model, musel by vědět, co je v každém počítači, rozhodovat, co v něm smí běžet, a dívat se dál, navždycky a na všechny. Takový stroj by nadělal víc škody než cokoli, čemu měl zabránit, a zdědil by ho každý, kdo se dostane k moci příště. Svobodní lidé vždycky žili s tím, že to, co druzí čtou, tisknou a staví, může být nebezpečné. Opačné uspořádání se zkusilo v roce 1557 a pálily se při něm knihy.
+Vzít zpátky to nejde, a to platí v dobrém i ve zlém. S obrazovými modely, které jsou venku, už lidé udělali odporné věci a někdo udělá odporné věci i s tímhle.[^stable] Kdo spáchá zločin, má se za něj zodpovídat, ať k tomu použije cokoli. Jenže aby někdo zastavil model, musel by vědět, co je v každém počítači, rozhodovat, co v něm smí běžet, a dívat se dál, navždycky a na všechny. Takový stroj by nadělal víc škody než cokoli, čemu měl zabránit, a zdědil by ho každý, kdo se dostane k moci příště. Svobodní lidé vždycky žili s tím, že to, co druzí čtou, tisknou a staví, může být nebezpečné. Opačné uspořádání se zkusilo v roce 1557 a pálily se při něm knihy.
 
 Řeknou nám, že tím svět předáme gigantům. Jenže ti ho mají už teď. I bez autorského práva by jim zůstaly peníze, počítače a zákazníci a bylo by hloupé předstírat něco jiného. Přišli by ale o právo poslat právníka na každého, kdo ze stejných písniček udělá něco lepšího. Gigant si mýtné může dovolit vždycky a právě to mýtné drží všechny ostatní venku.
 
@@ -265,9 +273,9 @@ A řeknou nám totéž co Bizu Markiemu, totiž „Nepokradeš“. Jenže když 
 
 ## Prázdný list
 
-Královnin dárek Tallisovi a Byrdovi štěstí nepřinesl. První kniha prodělala a za dva roky prosili královnu o pomoc.[^losses] Měli právo na každou tištěnou osnovu v Anglii a nikomu se kvůli tomu zpívat nezachtělo.
+Tallis a Byrd na první knize prodělali a dva roky nato prosili královnu o pomoc.[^losses] Na prázdném papíře ale přece jen něco vydělali.
 
-Jeden z těch, kdo si ten papír koupili, se jmenoval Robert Dow. Opisoval na něj hudbu a cestou ji měnil. Několik skladeb se dochovalo jen v jeho opisu.[^dow] Nezachránil je dopis od královny. Zachránil je člověk s perem.
+Jeden z těch, kdo si ten papír koupili, se jmenoval Robert Dow. Do červených osnov opisoval noty a cestou je měnil. Několik skladeb se dochovalo jen v jeho opisu.[^dow] Nezachránil je dopis od královny. Zachránil je člověk s perem.
 
 Dnes večer někde nějaké dítě uslyší písničku a zazpívá ji špatně. Na chvíli bude na světě něco, co tu ještě nebylo.
 

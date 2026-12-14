@@ -124,11 +124,11 @@
     "title": "Money from Music",
     "en": {
       "source": "Peter DiCola · Arizona Law Review · 2013",
-      "note": "In aggregate, 12 per cent of the musicians’ revenue was directly related to copyright, 10 per cent had a mixed relationship and 78 per cent was indirectly related or unrelated. In the top income bracket, 68 per cent was directly related. The survey predates the dominance of streaming. PDF."
+      "note": "DiCola averaged the shares of each musician’s income. He counted compositions and recordings as directly related to copyright (12 per cent on average), session work as mixed (10 per cent) and the rest as indirect or unrelated (78 per cent). The figure of 68 per cent is for composers in the top income bracket. See page 305 and figure 3. PDF."
     },
     "cs": {
       "source": "Peter DiCola · Arizona Law Review · 2013",
-      "note": "V souhrnu souviselo s autorským právem přímo 12 procent příjmů hudebníků, 10 procent částečně a 78 procent nepřímo nebo vůbec. U nejvyšší příjmové skupiny to bylo přímo 68 procent. Průzkum je starší než nadvláda streamingu. PDF."
+      "note": "DiCola zprůměroval podíly jednotlivých zdrojů na příjmech hudebníků. Skladby a nahrávky řadil k příjmům přímo spojeným s autorským právem (v průměru 12 procent), práci studiových hráčů ke smíšeným (10 procent) a zbytek k nepřímo souvisejícím či nesouvisejícím (78 procent). Údaj 68 procent platí pro skladatele v nejvyšší příjmové skupině. Viz strana 305 a graf 3. PDF."
     }
   },
   "casio": {
@@ -280,11 +280,11 @@
     "title": "Protection for pre-1972 sound recordings",
     "en": {
       "source": "US Copyright Office",
-      "note": "Recordings first published between 1923 and 1946 are protected for 95 years and five more. For a record from 1939 that means the end of 2039."
+      "note": "The US rule for qualifying recordings first published in 1923–46 adds five years to a 95-year term. The calculation illustrates that rule. It doesn’t establish the status of Linda’s South African recording."
     },
     "cs": {
       "source": "Americký úřad pro autorské právo",
-      "note": "Nahrávky vydané v letech 1923 až 1946 jsou chráněné 95 let a k tomu dalších pět. U desky z roku 1939 to vychází na konec roku 2039."
+      "note": "U nahrávek poprvé vydaných v letech 1923 až 1946, na které se americká ochrana vztahuje, se k 95 letům přičítá dalších pět. Výpočet ilustruje toto pravidlo. O právním postavení Lindovy jihoafrické nahrávky sám o sobě nerozhoduje."
     }
   },
   "sarony": {
@@ -300,15 +300,15 @@
     }
   },
   "courts": {
-    "url": "https://www.osler.com/en/insights/updates/german-and-u-k-courts-diverge-on-whether-ai-models-infringe-copyright/",
-    "title": "German and UK courts diverge on whether AI models infringe copyright",
+    "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2025/11.php",
+    "title": "Urteil GEMA gegen Open AI",
     "en": {
-      "source": "Osler · November 2025",
-      "note": "A law firm’s comparison of the first ruling in Getty Images v. Stability AI in London and GEMA v. OpenAI in Munich."
+      "source": "Munich Regional Court I · 11 November 2025",
+      "note": "The court’s account of its findings on the lyrics at issue, both as memorised in GPT-4 and GPT-4o and as reproduced in their answers. In German."
     },
     "cs": {
-      "source": "Osler · listopad 2025",
-      "note": "Právnická firma srovnává první rozsudek v londýnském sporu Getty Images v. Stability AI a mnichovský spor GEMA v. OpenAI."
+      "source": "Zemský soud Mnichov I · 11. listopadu 2025",
+      "note": "Soud popisuje, jak si modely GPT-4 a GPT-4o zapamatovaly texty písní, o které šlo ve sporu, a jak je reprodukovaly v odpovědích. Německy."
     }
   },
   "anthropic": {
@@ -448,11 +448,11 @@
     "title": "ACE Music v1 Flash Community License",
     "en": {
       "source": "TimeDomain · December 2026",
-      "note": "Sections 4, 5.3 and 6.2. The company claims no rights in the music itself. Its own model, the models derived from it and tools that detect AI music are exempt from the ban on training. The model’s page doesn’t say what it learnt from."
+      "note": "Sections 4, 5.3 and 6.2 cover the downloadable model. Training its derivatives and certain detection and verification tools is allowed. A separate licence is required for a dedicated commercial music generation service. There is also a $500,000 gross revenue threshold with a grace period for existing uses. The company claims no rights in outputs."
     },
     "cs": {
       "source": "TimeDomain · prosinec 2026",
-      "note": "Články 4, 5.3 a 6.2. Na samotnou hudbu si firma práva nedělá. Zákaz trénování se netýká jejího vlastního modelu, modelů z něj odvozených a nástrojů na rozpoznávání umělé hudby. Z čeho se model učil, jeho stránka neuvádí."
+      "note": "Články 4, 5.3 a 6.2 se týkají modelu ke stažení. Učit lze odvozené modely a některé nástroje k rozpoznávání a ověřování původu nahrávek. Samostatná komerční služba na generování hudby vyžaduje zvláštní licenci. Platí také hranice 500 tisíc dolarů hrubých tržeb, u rozběhnutých projektů s přechodnou lhůtou. Na výstupy si firma žádná práva nedělá."
     }
   },
   "illich": {
@@ -520,11 +520,11 @@
     "title": "The Dow Partbooks · An introduction",
     "en": {
       "source": "John Milsom · Digital Image Archive of Medieval Music",
-      "note": "Milsom describes Dow’s changes to the music, the pieces found only in his copies and the printed red staves supplied under the Tallis and Byrd patent. See pages 7 and 12–13 of the PDF."
+      "note": "Milsom describes Dow’s changes and the pieces preserved only in his copies. On page 12 of the PDF he also records the profit Tallis and Byrd made on printed music paper. Dow’s staves were red."
     },
     "cs": {
       "source": "John Milsom · Digital Image Archive of Medieval Music",
-      "note": "Milsom popisuje Dowovy úpravy, skladby dochované jen v jeho opisech a papír s červenými osnovami, na jehož tisk se vztahovalo privilegium Tallise a Byrda. Viz strany 7 a 12–13 v PDF."
+      "note": "Milsom popisuje Dowovy úpravy i skladby dochované jen v jeho opisech. Na straně 12 souboru PDF píše také o zisku, který měli Tallis a Byrd z prodeje notového papíru. Dowovy osnovy byly červené."
     }
   },
   "experiments": {
@@ -592,23 +592,23 @@
     "title": "Getty loses appeal over AI copyright claims",
     "en": {
       "source": "Pinsent Masons · December 2026",
-      "note": "On the Court of Appeal’s ruling in Getty Images v. Stability AI. It concerned secondary infringement: whether the model was itself an “infringing copy” in Britain. Getty had dropped its claim about the training during the trial."
+      "note": "Getty accepted for the purposes of the case that Stable Diffusion did not store its images. The appeal concerned secondary infringement. The judges also held that the provisions at issue applied only to physical articles. Getty had dropped its UK training claim."
     },
     "cs": {
       "source": "Pinsent Masons · prosinec 2026",
-      "note": "O rozsudku odvolacího soudu ve sporu Getty Images v. Stability AI. Šlo jen o takzvané nepřímé porušení, tedy o to, jestli je v Británii sám model „nedovolenou kopií“. Nárok týkající se trénování Getty stáhla už během procesu."
+      "note": "Pro účely sporu Getty uznala, že Stable Diffusion neukládá její obrázky. Odvolání se týkalo nepřímého porušení autorských práv. Soud také rozhodl, že se příslušná ustanovení vztahují jen na hmotné předměty. Nárok týkající se trénování v Británii Getty stáhla."
     }
   },
   "bartz": {
-    "url": "https://www.copyright.gov/fair-use/summaries/Bartz-v-Anthropic-PBC-787-F-Supp-3d-1007-ND-Cal-2025.pdf",
-    "title": "Bartz v. Anthropic PBC",
+    "url": "https://docs.justia.com/cases/federal/district-courts/california/candce/3%3A2024cv05417/434709/231",
+    "title": "Bartz v. Anthropic · Order on Fair Use",
     "en": {
-      "source": "US Copyright Office · ruling of 23 June 2025",
-      "note": "A summary of the ruling. The judge held that training the model was fair use, and so was scanning books the company had bought. Building and keeping a library of pirated copies wasn’t. It’s the view of one district court. PDF."
+      "source": "US District Court, Northern District of California · 23 June 2025",
+      "note": "The court considered training, replacing purchased print books with scans and creating a library of pirated copies separately. It counted over seven million downloaded copies, including duplicates. The shopping list is our thought experiment."
     },
     "cs": {
-      "source": "US Copyright Office · rozhodnutí z 23. června 2025",
-      "note": "Shrnutí rozhodnutí. Trénování modelu podle soudce spadalo pod „fair use“ a skenování koupených knih také. Vybudovat a držet si knihovnu pirátských kopií ne. Je to názor jednoho okresního soudu. PDF."
+      "source": "Federální soud pro severní obvod Kalifornie · 23. června 2025",
+      "note": "Soud odděleně posuzoval trénování, nahrazení koupených knih skeny a pořízení knihovny z pirátských kopií. Uvádí přes sedm milionů stažených kopií včetně duplicit. Nákupní seznam je náš myšlenkový pokus."
     }
   },
   "openai": {
@@ -633,6 +633,42 @@
     "cs": {
       "source": "Anthropic",
       "note": "Článek D.4 zakazuje používat službu k vývoji konkurenčního produktu, včetně trénování konkurenčních modelů, pokud to Anthropic výslovně neschválí. Stav z prosince 2026."
+    }
+  },
+  "register": {
+    "url": "https://shakespearedocumented.folger.edu/resource/playwright-actor-shareholder/plays-stationers-register",
+    "title": "Plays in the Stationers’ Register",
+    "en": {
+      "source": "Folger Shakespeare Library · Shakespeare Documented",
+      "note": "A stationer needed authorisation to publish. Entering it in the register was optional. By the early seventeenth century the right could be passed on indefinitely within the Company."
+    },
+    "cs": {
+      "source": "Folger Shakespeare Library · Shakespeare Documented",
+      "note": "Člen cechu potřeboval k vydání díla svolení. Zápis do rejstříku byl dobrovolný. Počátkem sedmnáctého století se už právo dalo mezi členy cechu předávat bez časového omezení."
+    }
+  },
+  "licensing": {
+    "url": "https://academic.oup.com/ehr/article/137/584/80/6547230",
+    "title": "David Edwards and the Later Stuart Underground Press",
+    "en": {
+      "source": "The English Historical Review · 2022",
+      "note": "Licensing before publication ended in 1695. Printers still risked prosecution for seditious libel and treason."
+    },
+    "cs": {
+      "source": "The English Historical Review · 2022",
+      "note": "V roce 1695 skončila předběžná cenzura. Tiskařům dál hrozilo stíhání za pobuřování či velezradu."
+    }
+  },
+  "savrda": {
+    "url": "https://encyklopedie.ostrava.cz/home-mmo/?acc=profil-osobnosti&load=13",
+    "title": "Jaromír Šavrda",
+    "en": {
+      "source": "Encyclopaedia of the City of Ostrava",
+      "note": "Šavrda’s first prison term was for keeping and distributing samizdat. He later served a second sentence."
+    },
+    "cs": {
+      "source": "Encyklopedie města Ostravy",
+      "note": "Šavrdův první trest za přechovávání a rozšiřování samizdatových tiskovin. Později byl vězněn podruhé."
     }
   }
 }
