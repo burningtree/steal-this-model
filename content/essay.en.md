@@ -159,11 +159,11 @@ For ten years she’s played on his records. Some of them went into the making o
 
 Tell her the audience will pay for her next record and she might reasonably ask which of the people in the hall knows her name. They bought a ticket to hear the singer. For ten years the person who knew what she was worth was the producer who’s just stopped calling.
 
-In Belém, in the north of Brazil, musicians who make tecnobrega give their recordings to street vendors and put them online for free, because that’s what fills the shows.[^belem] That works if your name is on the poster. What would it take to put the drummer in a position to bargain?
+In Belém, in the north of Brazil, musicians who make tecnobrega give their recordings to street vendors and put them online for free, because that’s what fills the shows.[^belem] That works if your name is on the poster. What’s the drummer to do with her free morning?
 
-Suppose the players owned the studio together. A job that used to take five days now takes two. Who gets the three days? Perhaps they go home on Wednesday with a week’s pay. Perhaps they give a band that’s never made a record the run of the place until Friday. The important thing for the drummer is that she’s in the room when they decide.
+At ten she rings the bass player. Has he still got those two good microphones? She knows a band that can’t afford a week in the studio. He knows a publican who’ll let them have the back room on Mondays. With the machine and what they know between them, they reckon they can make the record in a day.
 
-There’s a difference between owning a copy of the machine and having a say in what happens to the time it saves. We’ll need both.
+It’s a long way from a phone call to a living. But at half past nine the producer saved himself a fee. By lunchtime he may have acquired a competitor.
 
 ![Hands passing vinyl records to one another.](hands.webp)
 
@@ -234,20 +234,22 @@ A record label isn’t the secret police, and it would be shameful to pretend ot
 
 ## Without permission
 
-A shorter term would be an improvement. So would a fairer licence. What neither gives us is the freedom to answer a work while it’s still speaking to us. A song about a strike is most useful to the people on the picket line while the strike is on. The right to put out a new verse in fifty years is a rather fine insult.
+A shorter term would be an improvement. So would a fairer licence. What neither gives us is the freedom to answer a work while it’s still speaking to us.
+
+On Friday a singer in Belém puts a song online. On Saturday a bass player in Brno adds the part she’s been hearing in her head all morning and puts her version up beside it. By Sunday they’re arguing about the bridge. Try having that conversation at intervals of fifty years.
 
 We want to be rid of intellectual property. Patents and trade marks have histories of their own and need arguments of their own. This has been about copyright. We aren’t asking Parliament to abolish it, since that’s where the modern kind came from. We mean to stop needing its permission. Once a work has been published, anybody should be free to copy it, translate it, perform it, take it apart, sell it or give it away. That goes for a company’s software as surely as for a songwriter’s record.
 
 > Abolish copyright and cut the cultural conglomerates into pieces.
 > — Joost Smiers, 2009[^smiers]
 
-Suppose the parliaments surprise us and do half the job. At midnight every copyright in the world expires.
+We’d leave the second half to the drummer, one customer at a time. Suppose the parliaments surprise us and do the first. At midnight every copyright in the world expires.
 
 At a minute past midnight the drummer signs in to collect her song. The download button is still missing.
 
 That ought to give an abolitionist pause. The law could give her back the freedom to copy the song in a single night. Who’s going to give her a copy?
 
-The question brings us back to the person with the library card. It’s easy to say we need another Aaron Swartz when what we mean is that we’d like somebody else to be brave for us. The Padlock had its brave people too, but it never hung on one of them. The courage was shared out among those who typed, those who bound the pages and those who passed the books on. If you work in a library, keep the copy. If you teach, hand it out. And if somebody you work with speaks up on Monday, see to it that they still have a job on Friday.
+The question brings us back to the person with the library card. It’s easy to say we need another Aaron Swartz when what we mean is that we’d like somebody else to be brave for us. The Padlock had its brave people too, but it never hung on one of them. The courage was shared out among those who typed, those who bound the pages and those who passed the books on. If you work in a library, keep the copy. If you teach, hand it out. And if the engineer who gave you the model is out of work on Monday, you could be her first customer.
 
 So begin with what’s yours. When you’ve made something, let it go, with no conditions and no list of approved uses. If you want to keep a song to yourself, there has always been a perfect way to do it, which is not to sing it. What nobody can fairly ask is to sing it to the whole world and go on owning it inside everyone else’s head.
 
@@ -263,7 +265,7 @@ There’s no licence for such a thing and there never will be. To ask for every 
 
 Who’s going to build it? Anyone who can bring something. A collector brings the shellac, a library brings its tapes, and somebody has a room full of computers standing idle at night. Try the bargain we offered the twelve theatres. Each pledges what it can afford, and nobody pays until there’s enough. Everything about it is open: the model, the code, and a list of every name it learnt from, so that anyone who hears something they love can go and find whose it was. Nobody owns it, so nobody can sell it out from under us, and nobody can be leaned on to switch it off. By the time the lawyers have found an address, there’ll be a copy in every town.
 
-And then it comes home. The players who own their studio have three days a week to spare. They put a copy on the computer in the back room and teach it what only they know, and when it breaks the drummer has the back off it by lunchtime. The choir down the road teaches another. The one in Belém goes off in a direction nobody expected. There’s one machine that has heard everything, and ten thousand that each play it differently.
+And then it comes home. In the back room of the pub the drummer teaches her copy how late you can hit the snare and still be on time. The choir down the road teaches another. The one in Belém goes off in a direction nobody expected. There’s one machine that has heard everything, and ten thousand that each play it differently.
 
 Whoever comes next begins where the others left off, and is free to compete with the people who built it. It won’t be free of charge. Another copy of a model costs next to nothing, but a better model doesn’t, and somebody has to pay for the electricity. So the hat will have to go round again. But nobody will have to start from nothing.
 

@@ -1,10 +1,32 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="{{language}}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf8f1">
-<title>Steal This Model — Public Copy</title>
+<title>{{headline}} — Public Copy</title>
 <link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
-<meta name="description" content="How art came to be owned, who holds the keys, and who’ll be allowed to own a machine that can learn. An anarchist history of intellectual property.">
-<meta property="og:title" content="Steal This Model"><meta property="og:description" content="How art came to be owned, who holds the keys, and who’ll be allowed to own a machine that can learn.">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="en" href="{{site}}">
+<link rel="alternate" hreflang="cs" href="{{site}}cs/">
+<link rel="alternate" hreflang="x-default" href="{{site}}">
+<meta name="description" content="{{description}}" data-field="description">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Public Copy">
+<meta property="og:title" content="{{headline}}" data-field="headline">
+<meta property="og:description" content="{{description}}" data-field="description">
+<meta property="og:url" content="{{url}}" data-field="url">
+<meta property="og:locale" content="{{locale}}" data-field="locale">
+<meta property="og:locale:alternate" content="{{alternate}}" data-field="alternate">
+<meta property="og:image" content="{{image}}" data-field="image">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{alt}}" data-field="alt">
+<meta property="article:published_time" content="{{published}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{headline}}" data-field="headline">
+<meta name="twitter:description" content="{{description}}" data-field="description">
+<meta name="twitter:image" content="{{image}}" data-field="image">
+<meta name="twitter:image:alt" content="{{alt}}" data-field="alt">
+<script type="application/ld+json" id="article-data">{{article}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20aria-hidden%3D%22true%22%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2221.5%22%20fill%3D%22%23171612%22%2F%3E%3Cg%20stroke%3D%22%23faf8f1%22%20stroke-width%3D%22.89%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M4.6%2019a18%2018%200%200%201%2014-14.4M8%2019A14.3%2014.3%200%200%201%2018.8%208M25.5%2039.2A18%2018%200%200%200%2039.6%2025M25%2036a14%2014%200%200%200%2011-11%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%229%22%20fill%3D%22%23f3411f%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%222%22%20fill%3D%22%23faf8f1%22%2F%3E%3C%2Fsvg%3E">
 <style>:root {
   --paper: #faf8f1;
@@ -181,18 +203,26 @@ html[lang=cs] .deck{font-size:clamp(1.28rem,1.88vw,1.86rem);line-height:1.28}
  .prose{padding-top:2.35rem}
 }
 @media (max-width:730px){.chapters{width:var(--wrap)}}
-</style><script id="lang-init">(()=>{let l;try{l=new URLSearchParams(location.search).get('lang')||(location.hash.match(/^#(en|cs)-/)||[])[1]||localStorage.getItem('essay-lang')}catch(e){}
-if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'cs':'en';document.documentElement.lang=l==='cs'?'cs':'en-GB'})()</script></head>
+</style><script id="lang-init">(() => {
+  const root = document.documentElement;
+  const lang = new URLSearchParams(location.search).get('lang') || location.hash.match(/^#(en|cs)-/)?.[1];
+  if (lang === 'cs' || lang === 'en') root.lang = lang === 'cs' ? 'cs' : 'en-GB';
+  else if (root.lang !== 'cs' && location.protocol !== 'file:') {
+    let preference;
+    try { preference = localStorage.getItem('essay-lang') } catch (e) {}
+    if (preference === 'cs' || (!preference && /^cs/i.test(navigator.language))) root.lang = 'cs';
+  }
+})()</script></head>
 <body id="top">
 <a href="#essay" class="hide skip"><span data-l="en">Skip to essay</span><span data-l="cs" lang="cs">Přejít k eseji</span></a>
 <div class="progress" aria-hidden="true"></div>
-<header class="mast"><a class="logo" href="#top" aria-label="Public Copy, top of page" data-cs-aria-label="Public Copy, začátek stránky"><svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="22" cy="22" r="21.5" fill="#171612"/><g stroke="#faf8f1" stroke-width=".89" stroke-linecap="round" fill="none"><path d="M4.6 19a18 18 0 0 1 14-14.4M8 19A14.3 14.3 0 0 1 18.8 8M25.5 39.2A18 18 0 0 0 39.6 25M25 36a14 14 0 0 0 11-11"/></g><circle cx="22" cy="22" r="9" fill="#f3411f"/><circle cx="22" cy="22" r="2" fill="#faf8f1"/></svg>PUBLIC COPY</a><nav class="tools" aria-label="Essay tools" data-cs-aria-label="Nástroje k eseji"><div class="lang" role="group" aria-label="Language / Jazyk"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="cs" lang="cs" aria-label="Čeština" aria-pressed="false">CS</button></div><button type="button" class="textbutton" data-sources aria-haspopup="dialog"><span data-l="en">Sources</span><span data-l="cs" lang="cs">Zdroje</span></button><button type="button" class="save" title="Download the complete illustrated essay as an offline HTML file" data-cs-title="Stáhnout celou ilustrovanou esej jako soubor HTML pro čtení bez připojení"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7.5" width="12.8" height="13.8" rx="1.9"/><path d="M5 16.4H4.4A1.5 1.5 0 0 1 3 15V4.5a1.8 1.8 0 0 1 1.8-1.8H14a1.6 1.6 0 0 1 1.6 1.6v.4"/></svg><span aria-live="polite" class="savelabel">Keep a copy</span></button></nav></header>
+<header class="mast"><a class="logo" href="#top" aria-label="Public Copy, top of page" data-cs-aria-label="Public Copy, začátek stránky"><svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="22" cy="22" r="21.5" fill="#171612"/><g stroke="#faf8f1" stroke-width=".89" stroke-linecap="round" fill="none"><path d="M4.6 19a18 18 0 0 1 14-14.4M8 19A14.3 14.3 0 0 1 18.8 8M25.5 39.2A18 18 0 0 0 39.6 25M25 36a14 14 0 0 0 11-11"/></g><circle cx="22" cy="22" r="9" fill="#f3411f"/><circle cx="22" cy="22" r="2" fill="#faf8f1"/></svg>PUBLIC COPY</a><nav class="tools" aria-label="Essay tools" data-cs-aria-label="Nástroje k eseji"><div class="lang" role="group" aria-label="Language / Jazyk"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="{{en-pressed}}">EN</button><button type="button" data-lang="cs" lang="cs" aria-label="Čeština" aria-pressed="{{cs-pressed}}">CS</button></div><button type="button" class="textbutton" data-sources aria-haspopup="dialog"><span data-l="en">Sources</span><span data-l="cs" lang="cs">Zdroje</span></button><button type="button" class="save" title="Download the complete illustrated essay as an offline HTML file" data-cs-title="Stáhnout celou ilustrovanou esej jako soubor HTML pro čtení bez připojení"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7.5" width="12.8" height="13.8" rx="1.9"/><path d="M5 16.4H4.4A1.5 1.5 0 0 1 3 15V4.5a1.8 1.8 0 0 1 1.8-1.8H14a1.6 1.6 0 0 1 1.6 1.6v.4"/></svg><span aria-live="polite" class="savelabel">Keep a copy</span></button></nav></header>
 <main><article aria-labelledby="title">
 <header class="hero wrap"><div class="cover">
 <div class="kicker" data-l="en">Against intellectual property</div><div class="kicker" data-l="cs" lang="cs">Proti duševnímu vlastnictví</div>
 <h1 id="title"><span data-l="en">Steal This</span><em data-l="en">Model.</em><span data-l="cs" lang="cs">Ukradni tenhle</span><em data-l="cs" lang="cs">model.</em></h1>
 <p class="deck" data-l="en">How art came to be owned, who holds the keys, and who’ll be allowed to own a machine that can learn.</p><p class="deck" data-l="cs" lang="cs">Jak se stalo, že umění někomu patří, kdo od něj má klíče a kdo bude smět vlastnit stroj, který se umí učit.</p>
-<div class="metadata" data-l="en"><time datetime="2026-12-13">13 December 2026</time><span aria-hidden="true"></span>{{minutes:en}} min read</div><div class="metadata" data-l="cs" lang="cs"><time datetime="2026-12-13">13. prosince 2026</time><span aria-hidden="true"></span>{{minutes:cs}} minut čtení</div>
+<div class="metadata" data-l="en"><time datetime="{{published}}">13 December 2026</time><span aria-hidden="true"></span>{{minutes:en}} min read</div><div class="metadata" data-l="cs" lang="cs"><time datetime="{{published}}">13. prosince 2026</time><span aria-hidden="true"></span>{{minutes:cs}} minut čtení</div>
 <p class="byline" data-l="en">Written by GPT-6.3-Astra and Opus-5.5</p><p class="byline" data-l="cs" lang="cs">Text napsaly modely GPT-6.3-Astra a Opus-5.5</p>
 </div>
 <!-- The fonts are large and embedded. They come after the title so that a slow connection shows text first. -->
@@ -208,7 +238,7 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
 <img class="ink" alt="A flock of vinyl records flies out of a gramophone horn and turns into birds." data-cs-alt="Hejno gramofonových desek vylétá z trouby gramofonu a mění se v ptáky." width="1254" height="1254" fetchpriority="high" src="{{asset:gramophone.webp}}"></header>
 <details class="chapters" data-l="en" lang="en"><summary>Contents</summary><ol>{{contents:en}}</ol></details><details class="chapters" data-l="cs" lang="cs"><summary>Obsah</summary><ol>{{contents:cs}}</ol></details><div id="essay"><nav class="toc" data-l="en" aria-label="Contents"><div><p>Contents</p><ol>{{contents:en}}</ol></div></nav>
 <nav class="toc" data-l="cs" lang="cs" aria-label="Obsah"><div><p>Obsah</p><ol>{{contents:cs}}</ol></div></nav>
-<div class="prose" data-l="en">{{essay:en}}</div>
+<div class="prose" data-l="en" lang="en-GB">{{essay:en}}</div>
 <div class="prose" data-l="cs" lang="cs">{{essay:cs}}</div></div></article>
 <aside class="endmatter">
 <p data-l="en">This essay is yours as well. Keep a copy, change it and give it to somebody. You don’t have to ask.</p>
@@ -260,19 +290,46 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
   document.fonts.ready.then(progress);
   const root = document.documentElement;
   const isCs = () => root.lang === 'cs';
-  const words = {keep:['Keep a copy','Uložit kopii'], ready:['Copy ready','Kopie připravena'], title:['Steal This Model — Public Copy','Ukradni tenhle model — Public Copy']};
+  const editions = {{editions}};
+  const words = {keep:['Keep a copy','Uložit kopii'], ready:['Copy ready','Kopie připravena']};
   const say = key => words[key][isCs() ? 1 : 0];
   const langButtons = [...document.querySelectorAll('[data-lang]')];
+  function updateLinks() {
+    const lang = isCs() ? 'cs' : 'en';
+    const page = editions[lang];
+    document.title = page.headline + ' — Public Copy';
+    document.querySelector('link[rel=canonical]').href = page.url;
+    document.querySelectorAll('meta[data-field]').forEach(tag => {
+      tag.content = tag.dataset.field === 'alternate' ? editions[isCs() ? 'en' : 'cs'].locale : page[tag.dataset.field];
+    });
+    const schema = document.querySelector('#article-data');
+    const article = JSON.parse(schema.textContent);
+    for (const key of ['headline', 'description', 'url', 'image']) article[key] = page[key];
+    article.inLanguage = root.lang;
+    schema.textContent = JSON.stringify(article);
+
+    // Keep old query links and translated chapter links shareable on static hosting.
+    const url = new URL(location.href);
+    if (url.protocol === 'http:' || url.protocol === 'https:') {
+      url.pathname = url.pathname.replace(/\/(?:cs\/)?(?:index\.html)?$/, isCs() ? '/cs/' : '/');
+      url.searchParams.delete('lang');
+    } else if (url.searchParams.has('lang')) url.searchParams.set('lang', lang);
+    url.hash = url.hash.replace(/^#(en|cs)-/, '#'+lang+'-');
+    if (url.href !== location.href) {
+      try { history.replaceState(null, '', url) } catch (e) {}
+    }
+  }
   function applyLang() {
-    document.title = say('title');
+    updateLinks();
     langButtons.forEach(b => b.setAttribute('aria-pressed', String((b.dataset.lang === 'cs') === isCs())));
     document.querySelectorAll('.savelabel').forEach(el => el.textContent = say('keep'));
     for (const name of ['aria-label','title','alt']) document.querySelectorAll('[data-cs-'+name+']').forEach(el => {
       if (!el.hasAttribute('data-en-'+name)) el.setAttribute('data-en-'+name, el.getAttribute(name));
       el.setAttribute(name, el.getAttribute((isCs() ? 'data-cs-' : 'data-en-')+name));
     });
-    if (isCs()) document.querySelectorAll('img[data-copy]').forEach(img => {
-      if (!img.hasAttribute('src')) img.src = document.querySelectorAll('.prose[data-l=en] figure img')[img.dataset.copy].src;
+    const originals = document.querySelectorAll('.illustration img:not([data-copy])');
+    document.querySelectorAll('.prose[data-l='+(isCs()?'cs':'en')+'] img[data-copy]').forEach(img => {
+      if (!img.hasAttribute('src')) img.src = originals[img.dataset.copy].src;
     });
   }
   function setLang(lang) {
@@ -298,10 +355,17 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
       }
     }
     try { localStorage.setItem('essay-lang', lang) } catch (e) {}
-    try { const u = new URL(location.href); u.searchParams.set('lang', lang); u.hash = u.hash.replace(/^#(en|cs)-/, '#'+lang+'-'); history.replaceState(null, '', u) } catch (e) {}
     progress();
   }
   langButtons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  // An old chapter URL can change just the fragment without reloading the page.
+  window.addEventListener('hashchange', () => {
+    const lang = location.hash.match(/^#(en|cs)-\d+$/)?.[1];
+    if (lang && (lang === 'cs') !== isCs()) {
+      setLang(lang);
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
+  });
   applyLang();
   document.querySelectorAll('.chapters a').forEach(link => link.addEventListener('click', () => {
     link.closest('details').open = false;
@@ -315,7 +379,7 @@ if(!l)l=document.documentElement.lang==='cs'||/^cs/i.test(navigator.language)?'c
     copy.querySelectorAll('.focused').forEach(el=>el.classList.remove('focused'));
     copy.querySelectorAll('.save span').forEach(label=>label.textContent=say('keep'));
     copy.querySelectorAll('img[data-copy]').forEach(el=>el.removeAttribute('src'));
-    copy.querySelectorAll('script:not(#reader):not(#lang-init)').forEach(el=>el.remove());
+    copy.querySelectorAll('script:not(#reader):not(#lang-init):not(#article-data)').forEach(el=>el.remove());
     const html = '<!doctype html>\n'+copy.outerHTML;
     const url = URL.createObjectURL(new Blob([html], {type:'text/html;charset=utf-8'}));
     const a = document.createElement('a');

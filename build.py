@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the essay into one self-contained page: dist/index.html.
+"""Build the English and Czech pages and their social preview images.
 
 Needs only Python 3.9 or newer. Run: python3 build.py
 """
@@ -7,9 +7,28 @@ import base64
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+SITE = "https://burningtree.github.io/steal-this-model/"
+PUBLISHED = "2026-12-13"
+EDITIONS = {
+    "en": {
+        "headline": "Steal This Model",
+        "description": "Who owns a machine that has learnt from all of us? An illustrated history of copyright, from Elizabeth I to generative AI.",
+        "alt": "Steal This Model. A flock of vinyl records flies out of a gramophone and turns into birds.",
+        "locale": "en_GB",
+        "url": SITE,
+    },
+    "cs": {
+        "headline": "Ukradni tenhle model",
+        "description": "Komu patří stroj, který se učil od nás všech? Ilustrované dějiny autorského práva od Alžběty I. po generativní umělou inteligenci.",
+        "alt": "Ukradni tenhle model. Z gramofonu vylétá hejno desek a mění se v ptáky.",
+        "locale": "cs_CZ",
+        "url": SITE + "cs/",
+    },
+}
 MIME = {".woff2": "font/woff2", ".webp": "image/webp"}
 WORDS_PER_MINUTE = {"en": 225, "cs": 210}
 STAFF = '<svg viewBox="0 0 680 116" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#cf341c" stroke-linecap="round"><path d="M 1 28 q 155 1.3 316 .1 t 361 -.1" stroke-width="1.4" /><path d="M 4 43 q 155 -0.7 316 .1 t 359 -.1" stroke-width="1.45" /><path d="M 2 58 q 155 1.1 316 .1 t 358 -.1" stroke-width="1.7" /><path d="M 1 73 q 155 -0.6 316 .1 t 362 -.1" stroke-width="1.5" /><path d="M 4 88 q 155 0.8 316 .1 t 357 -.1" stroke-width="1.7" /></svg>'
@@ -58,7 +77,7 @@ def paragraph(text, lang, order):
     return f"<p>{text}</p>"
 
 
-def essay(lang, order):
+def essay(lang, order, primary):
     """Render one language. Returns its HTML, its contents list and reading time in minutes."""
     blocks = (ROOT / f"content/essay.{lang}.md").read_text("utf-8").strip().split("\n\n")
     out, contents, words, pictures = [], [], 0, 0
@@ -66,9 +85,9 @@ def essay(lang, order):
         picture = re.fullmatch(r"!\[(.*)\]\((.+)\)", block)
         if picture:
             alt, name = picture.groups()
-            # The Czech page borrows the English pictures, so each is embedded once.
-            attrs = f'data-copy="{pictures}" ' if lang != "en" else ""
-            tail = "" if lang != "en" else f' loading="lazy" src="{asset(name)}"'
+            # The initial language works without JavaScript. Embed each picture only once.
+            attrs = f'data-copy="{pictures}" ' if lang != primary else ""
+            tail = "" if lang != primary else f' loading="lazy" src="{asset(name)}"'
             out.append(f'<figure class="illustration"><img class="ink" {attrs}alt="{html.escape(alt)}" width="1942" height="809"{tail}></figure>')
             pictures += 1
             continue
@@ -110,6 +129,10 @@ def source_item(number, key):
     )
 
 
+def script_json(value):
+    return json.dumps(value, ensure_ascii=False).replace("<", "\\u003c")
+
+
 def main():
     cited = {
         lang: CITE.findall((ROOT / f"content/essay.{lang}.md").read_text("utf-8"))
@@ -132,24 +155,51 @@ def main():
     if layout("en") != layout("cs"):
         raise SystemExit("Match the paragraphs, headings and illustrations in English and Czech.")
 
-    values = {
+    editions = {
+        lang: {**info, "image": SITE + f"og-{lang}.jpg"}
+        for lang, info in EDITIONS.items()
+    }
+    common = {
+        "editions": script_json(editions),
+        "published": PUBLISHED,
+        "site": SITE,
         "sources": "\n".join(source_item(n, key) for n, key in enumerate(order, 1)),
         "font-licences": html.escape((ROOT / "assets/FONT-LICENCES.txt").read_text("utf-8")),
     }
-    for lang in ("en", "cs"):
-        values[f"essay:{lang}"], values[f"contents:{lang}"], minutes = essay(lang, order)
-        values[f"minutes:{lang}"] = str(minutes)
-
-    page = (ROOT / "template.html").read_text("utf-8")
-    page = re.sub(
-        r"\{\{([\w:.-]+)\}\}",
-        lambda m: asset(m[1][6:]) if m[1].startswith("asset:") else values[m[1]],
-        page,
-    )
+    template = (ROOT / "template.html").read_text("utf-8")
     out = ROOT / "dist"
-    out.mkdir(exist_ok=True)
-    (out / "index.html").write_text(page, "utf-8")
-    print(f"dist/index.html  {len(page) / 1e6:.1f} MB")
+    for primary, info in editions.items():
+        other = "cs" if primary == "en" else "en"
+        values = {**common, **{k: html.escape(v) for k, v in info.items()}}
+        values["language"] = "cs" if primary == "cs" else "en-GB"
+        values["alternate"] = editions[other]["locale"]
+        values["en-pressed"] = str(primary == "en").lower()
+        values["cs-pressed"] = str(primary == "cs").lower()
+        values["article"] = script_json({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "publisher": {"@type": "Organization", "name": "Public Copy"},
+            "creditText": "GPT-6.3-Astra & Opus-5.5",
+            "datePublished": PUBLISHED,
+            "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "inLanguage": values["language"],
+            **{k: info[k] for k in ("headline", "description", "image", "url")},
+        })
+        for lang in editions:
+            body, contents, minutes = essay(lang, order, primary)
+            values[f"essay:{lang}"] = body
+            values[f"contents:{lang}"] = contents
+            values[f"minutes:{lang}"] = str(minutes)
+        page = re.sub(
+            r"\{\{([\w:.-]+)\}\}",
+            lambda m: asset(m[1][6:]) if m[1].startswith("asset:") else values[m[1]],
+            template,
+        )
+        dest = out / info["url"].removeprefix(SITE) / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(page, "utf-8")
+        shutil.copyfile(ROOT / "assets" / f"og-{primary}.jpg", out / f"og-{primary}.jpg")
+        print(f"{dest.relative_to(ROOT)}  {dest.stat().st_size / 1e6:.1f} MB")
 
 
 if __name__ == "__main__":

@@ -159,11 +159,11 @@ Deset let mu hrála na deskách. Z některých se učil i ten nástroj, který j
 
 Řekněte jí, že jí posluchači zaplatí příští desku, a možná se docela po právu zeptá, kdo z těch lidí v sále ví, jak se jmenuje. Lístek si koupili na zpěvačku. Deset let věděl, co v ní je, hlavně ten producent, který jí teď přestal volat.
 
-V Belému na severu Brazílie dávají hudebníci, kteří hrají tecnobrega, své nahrávky pouličním prodejcům a rozdávají je na internetu, protože právě to jim plní koncerty.[^belem] To funguje, když máte jméno na plakátě. Co by muselo být jinak, aby do toho měla co mluvit i bubenice?
+V Belému na severu Brazílie dávají hudebníci, kteří hrají tecnobrega, své nahrávky pouličním prodejcům a rozdávají je na internetu, protože právě to jim plní koncerty.[^belem] To funguje, když máte jméno na plakátě. Co má bubenice dělat s volným dopolednem?
 
-Řekněme, že muzikantům studio patří společně. Práce, která dřív zabrala pět dní, je teď za dva dny hotová. Komu připadnou ty tři dny? Možná půjdou ve středu domů s výplatou za celý týden. Možná nechají studio až do pátku kapele, která ještě nikdy nic nenatočila. Pro bubenici je důležité, že až se o tom bude rozhodovat, bude u toho.
+V deset volá basákovi. Má ještě ty dva dobré mikrofony? Ona zná kapelu, která si nemůže dovolit týden ve studiu. On zná hospodského, který jim v pondělí půjčí zadní sál. Počítají, že s tím strojem a s tím, co oba umějí, zvládnou desku natočit za den.
 
-Jedna věc je mít vlastní kopii stroje. Druhá je rozhodovat o čase, který nám ušetří. Budeme potřebovat obojí.
+Od jednoho telefonátu k živobytí je daleko. Ale v půl desáté producent ušetřil jeden honorář. Do oběda mu možná vyrostla konkurence.
 
 ![Ruce si podávají gramofonové desky.](hands.webp)
 
@@ -234,20 +234,22 @@ Hudební vydavatelství není Státní bezpečnost a bylo by ostudné tvrdit, ž
 
 ## Bez dovolení
 
-Kratší doba ochrany by byla zlepšení. Spravedlivější licence taky. Jenže ani jedno nám nezaručí, že na dílo budeme moct odpovědět ve chvíli, kdy k nám ještě promlouvá. Písnička o stávce se lidem před továrnou nejvíc hodí, dokud stávkují. Dát jim právo vydat ji s novou slokou za padesát let je docela povedená urážka.
+Kratší doba ochrany by byla zlepšení. Spravedlivější licence taky. Jenže ani jedno nám nezaručí, že na dílo budeme moct odpovědět ve chvíli, kdy k nám ještě promlouvá.
+
+V pátek dá zpěvačka z Belému na internet písničku. V sobotu k ní baskytaristka z Brna nahraje linku, která jí celé dopoledne zní v hlavě, a pověsí vedle ní svou verzi. V neděli už se dohadují, jak má znít mezihra. Zkuste si takhle povídat, když na každou odpověď čekáte padesát let.
 
 Chceme se duševního vlastnictví zbavit. Patenty a ochranné známky mají vlastní dějiny a potřebují vlastní argumenty. Tady jde o autorské právo. Neprosíme parlament, aby ho zrušil, protože to dnešní přišlo právě odtamtud. Chceme přestat potřebovat jeho svolení. Jakmile někdo dílo zveřejní, má mít každý právo ho kopírovat, překládat, hrát, rozebrat, prodat nebo rozdat. Pro software velké firmy to platí zrovna tak jako pro desku písničkáře.
 
 > Zrušit autorské právo a rozsekat kulturní konglomeráty na kusy.
 > — Joost Smiers, 2009[^smiers]
 
-Řekněme, že nás parlamenty překvapí a udělají půlku práce. O půlnoci na celém světě zaniknou všechna autorská práva.
+Tu druhou půlku bychom nechali na bubenici. Zákazníka po zákazníkovi. Řekněme, že nás parlamenty překvapí a udělají tu první. O půlnoci na celém světě zaniknou všechna autorská práva.
 
 Minutu po půlnoci se bubenice přihlásí ke svému účtu, aby si vyzvedla písničku. Tlačítko na stažení tam pořád není.
 
 Tady bychom se my, kdo chceme autorské právo zrušit, měli na chvíli zastavit. Zákon jí může přes noc vrátit svobodu udělat si kopii. Kdo jí dá tu kopii?
 
-A jsme zpátky u člověka s průkazkou do knihovny. Snadno se řekne, že potřebujeme dalšího Aarona Swartze, když tím myslíme, že bychom rádi, aby byl někdo statečný za nás. I Petlice měla své statečné, ale nikdy nevisela na jednom z nich. O odvahu se podělili ti, kdo opisovali, ti, kdo vázali, a ti, kdo knihy posílali dál. Jestli pracujete v knihovně, nechte si kopii. Jestli učíte, rozdejte ji. A když se někdo z vašich kolegů v pondělí ozve, postarejte se, aby měl v pátek ještě práci.
+A jsme zpátky u člověka s průkazkou do knihovny. Snadno se řekne, že potřebujeme dalšího Aarona Swartze, když tím myslíme, že bychom rádi, aby byl někdo statečný za nás. I Petlice měla své statečné, ale nikdy nevisela na jednom z nich. O odvahu se podělili ti, kdo opisovali, ti, kdo vázali, a ti, kdo knihy posílali dál. Jestli pracujete v knihovně, nechte si kopii. Jestli učíte, rozdejte ji. A jestli bude programátorka, která vám ten model dala, v pondělí bez práce, můžete být jejím prvním zákazníkem.
 
 Začněte tedy tím, co je vaše. Když něco vytvoříte, pusťte to do světa, bez podmínek a bez seznamu schválených použití. Kdo si chce písničku nechat pro sebe, má k tomu odjakživa dokonalý způsob: nezpívat ji. Co po nás ale nikdo nemůže slušně chtít, je zazpívat ji celému světu a dál ji vlastnit v hlavách všech ostatních.
 
@@ -263,7 +265,7 @@ Na nic takového licence není a nikdy nebude. Kdo by se chtěl zeptat na každo
 
 Kdo ho postaví? Každý, kdo má co přinést. Sběratel přinese šelakové desky, knihovna pásky a někdo má místnost plnou počítačů, které v noci stojí. Zkusme to jako s těmi dvanácti divadly. Každý slíbí, co si může dovolit, a nikdo nezaplatí, dokud se nesejde dost. Otevřené bude všechno: model, kód i seznam všech jmen, od kterých se učil, aby si každý, kdo uslyší něco krásného, mohl najít, čí to bylo. Nebude patřit nikomu, takže nám ho nikdo neprodá pod rukama a na nikoho se nedá zatlačit, aby ho vypnul. Než právníci najdou adresu, bude kopie v každém městě.
 
-A pak se vrátí domů. Muzikanti, kterým patří studio, mají tři dny v týdnu volno. Dají si kopii do počítače v zadní místnosti a naučí ji to, co vědí jen oni, a když se stroj porouchá, bubenice ho má do oběda rozebraný. Sbor o pár ulic dál učí jinou. Kopie v Belému se vydá směrem, který nikdo nečekal. Jeden stroj slyšel všechno a deset tisíc dalších to hraje každý po svém.
+A pak se vrátí domů. V zadním sále hospody učí bubenice svou kopii, jak pozdě se dá udeřit na malý buben, aby to ještě bylo včas. Sbor o pár ulic dál učí jinou. Kopie v Belému se vydá směrem, který nikdo nečekal. Jeden stroj slyšel všechno a deset tisíc dalších to hraje každý po svém.
 
 Kdo přijde po nich, začne tam, kde ti před ním skončili, a může konkurovat i těm, kdo stroj postavili. Zadarmo to nebude. Další kopie modelu nestojí skoro nic, lepší model ano a někdo musí zaplatit i elektřinu. Klobouk tedy půjde kolem znovu. Od nuly už ale nikdo začínat nemusí.
 

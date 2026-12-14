@@ -2,7 +2,7 @@
 
 An illustrated essay on how art came to be owned, who holds the keys, and who'll be allowed to own a machine that can learn. In English and Czech.
 
-**Read it:** https://burningtree.github.io/steal-this-model/ · [česky](https://burningtree.github.io/steal-this-model/?lang=cs)
+**Read it:** https://burningtree.github.io/steal-this-model/ · [česky](https://burningtree.github.io/steal-this-model/cs/)
 
 ## Edit
 
@@ -11,7 +11,8 @@ An illustrated essay on how art came to be owned, who holds the keys, and who'll
 | `content/essay.en.md`, `content/essay.cs.md` | The text. `[^key]` cites a source. |
 | `content/sources.json` | The sources, with notes in both languages |
 | `template.html` | Layout, styles, the language switch, the contents list and the sources panel |
-| `assets/` | Illustrations and fonts |
+| `assets/` | Illustrations, fonts and the 1200 × 630 social cards `og-en.jpg` and `og-cs.jpg` |
+| `build.py` | Site URL, localized descriptions, article metadata and the page builder |
 
 Both languages need the same paragraphs in the same order, so that the switch keeps the reader's place. The build checks that headings, illustrations, paragraphs and citations line up.
 
@@ -30,7 +31,9 @@ A single line beginning with `> ` sets one of the essay’s own lines in red. Fo
 python3 build.py
 ```
 
-This writes `dist/index.html`, a single file with everything embedded. It needs only Python 3.9 or newer. Every push to `main` builds and publishes the page with GitHub Actions.
+The build needs only Python 3.9 or newer. It writes `dist/index.html` and `dist/cs/index.html`. Each file contains both languages, fonts and illustrations for offline reading. The two JPEG cards sit alongside the English page so social platforms can fetch them separately. Every push to `main` publishes `dist/` with GitHub Actions.
+
+Share the root URL for English and `/steal-this-model/cs/` for Czech. Older `?lang=cs` links still work for readers. The dedicated Czech URL also gives link previews the Czech text and artwork without running JavaScript.
 
 ## Licence
 
