@@ -30,3 +30,14 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v5
+      # Pages can report success and still serve an empty file at the root.
+      - name: Check the published page
+        env:
+          URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in $(seq 10); do
+            curl -fsS "$URL?run=$GITHUB_RUN_ID-$attempt" -o live.html && cmp -s live.html dist/index.html && exit 0
+            sleep 15
+          done
+          echo "::error::$URL doesn't match dist/index.html. Run the workflow again."
+          exit 1

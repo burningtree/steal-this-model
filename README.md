@@ -27,4 +27,4 @@ This writes `dist/index.html`, a single file with everything embedded. It needs 
 
 No rights reserved. The text, the translation, the illustrations and the code are dedicated to the public domain under [CC0 1.0](LICENSE). You don't need to ask or give credit.
 
-The fonts belong to their authors and are under the SIL Open Font License; see `assets/FONT-LICENCES.txt`. The illustrations were generated with AI.
+The fonts belong to their authors and are under the SIL Open Font License; see `assets/FONT-LICENCES.txt`. The essay was written by GPT-6.3-Astra and Opus-5.5. The illustrations were generated with AI.
