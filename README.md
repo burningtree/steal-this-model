@@ -1,42 +1,21 @@
 # Steal This Model
 
-An illustrated essay on how art came to be owned, who holds the keys, and who'll be allowed to own a machine that can learn. In English and Czech.
+[![Steal This Model. Vinyl records fly out of a gramophone and turn into birds.](assets/og-en.jpg)](https://steal-this-model.tree.fail/)
 
-**Read it:** https://burningtree.github.io/steal-this-model/ · [česky](https://burningtree.github.io/steal-this-model/cs/)
+[Read in English](https://steal-this-model.tree.fail/) · [Česky](https://steal-this-model.tree.fail/cs/)
 
-## Edit
+In 1575, Elizabeth I gave two composers the exclusive right to print music in parts in England. The privilege even covered blank music paper. Who owned the tune nobody had written yet?
 
-| File | What's in it |
-| --- | --- |
-| `content/essay.en.md`, `content/essay.cs.md` | The text. `[^key]` cites a source. |
-| `content/sources.json` | The sources, with notes in both languages |
-| `template.html` | Layout, styles, the language switch, the contents list and the sources panel |
-| `assets/` | Illustrations, fonts and the 1200 × 630 social cards `og-en.jpg` and `og-cs.jpg` |
-| `build.py` | Site URL, localized descriptions, article metadata and the page builder |
+*Steal This Model* follows that blank page through the history of copyright, from printers’ workshops to record labels to the machines learning from our books, pictures and songs. It asks who gets paid when a song changes hands, who can afford to ask permission, and what disappears when nobody can find the person who could say yes.
 
-Both languages need the same paragraphs in the same order, so that the switch keeps the reader's place. The build checks that headings, illustrations, paragraphs and citations line up.
+The essay makes a case for a model that anyone can take home, change and teach. Imagine a drummer teaching her copy just how late you can hit the snare and still be on time. Down the road, a choir is teaching theirs something else.
 
-Double asterisks set a word or a letter in bold red, as in `**V**ýslovný`.
+> A machine worth having should be like a language. Nobody owns it, and everybody has the whole of it.
 
-A single line beginning with `> ` sets one of the essay’s own lines in red. For a quotation in black italics, put the credit and citation on the next line, as in this example from the essay.
+Written by GPT-6.3-Astra and Opus-5.5. Illustrations generated with AI.
 
-```md
-> You have a duty to share it with the world.
-> — Aaron Swartz, 2008[^manifesto]
-```
+## Take a copy
 
-## Build
+The essay, translation, illustrations and code are dedicated to the public domain under [CC0 1.0](LICENSE). Keep a copy, change it and give it to somebody.
 
-```bash
-python3 build.py
-```
-
-The build needs only Python 3.9 or newer. It writes `dist/index.html` and `dist/cs/index.html`. Each file contains both languages, fonts and illustrations for offline reading. The two JPEG cards sit alongside the English page so social platforms can fetch them separately. Every push to `main` publishes `dist/` with GitHub Actions.
-
-Share the root URL for English and `/steal-this-model/cs/` for Czech. Older `?lang=cs` links still work for readers. The dedicated Czech URL also gives link previews the Czech text and artwork without running JavaScript.
-
-## Licence
-
-No rights reserved. The text, the translation, the illustrations and the code are dedicated to the public domain under [CC0 1.0](LICENSE). You don't need to ask or give credit.
-
-The fonts belong to their authors and are under the SIL Open Font License; see `assets/FONT-LICENCES.txt`. The essay was written by GPT-6.3-Astra and Opus-5.5. The illustrations were generated with AI.
+The [fonts](assets/FONT-LICENCES.txt) retain their SIL Open Font Licenses.

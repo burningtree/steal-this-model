@@ -11,7 +11,7 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SITE = "https://burningtree.github.io/steal-this-model/"
+SITE = "https://steal-this-model.tree.fail/"
 PUBLISHED = "2026-12-13"
 EDITIONS = {
     "en": {
